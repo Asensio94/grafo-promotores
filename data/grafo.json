@@ -1,8 +1,8 @@
 {
- "generado": "2026-12-04",
+ "generado": "2026-12-05",
  "umbral_mw": 50.0,
  "resumen": {
-  "actos_boe": 5505,
+  "actos_boe": 5508,
   "inscripciones_borme": 150905,
   "sociedades": 6657,
   "instalaciones": 2091,
@@ -3582,7 +3582,7 @@
     "Ávila"
    ],
    "desde": "2021-03-23",
-   "hasta": "2026-11-26",
+   "hasta": "2026-12-05",
    "relacion": [
     "misma subestación colectora",
     "mismo anuncio",
@@ -9972,7 +9972,6 @@
     "REPSOL MAIALS",
     "REPSOL PARAMILLOS",
     "REPSOL PUERTOLLANO SUNRISE",
-    "REPSOL RENEWABLE AND CIRCULAR SOLUTIONS",
     "REPSOL RENOVABLES",
     "REPSOL RENOVABLES OLMEDILLA",
     "REPSOL SERVICIOS RENOVABLES",
@@ -17609,6 +17608,17 @@
    ]
   },
   {
+   "id": "G-REPSOL-FUELS-SA-AMPLIACION-DEL-OBJETO-SO",
+   "sociedades": [
+    "REPSOL FUELS SA AMPLIACION DEL OBJETO SOCIAL 2051",
+    "REPSOL INDUSTRIAL TRANSFORMATION",
+    "REPSOL RENEWABLE AND CIRCULAR SOLUTIONS"
+   ],
+   "en_boe": [
+    "REPSOL FUELS SA AMPLIACION DEL OBJETO SOCIAL 2051"
+   ]
+  },
+  {
    "id": "G-ENERGIA-SIERREZUELA",
    "sociedades": [
     "ENERGIA SIERREZUELA",
@@ -17983,16 +17993,6 @@
    ],
    "en_boe": [
     "BIOGASTUR GENERACION NAVIA"
-   ]
-  },
-  {
-   "id": "G-REPSOL-FUELS-SA-AMPLIACION-DEL-OBJETO-SO",
-   "sociedades": [
-    "REPSOL FUELS SA AMPLIACION DEL OBJETO SOCIAL 2051",
-    "REPSOL INDUSTRIAL TRANSFORMATION"
-   ],
-   "en_boe": [
-    "REPSOL FUELS SA AMPLIACION DEL OBJETO SOCIAL 2051"
    ]
   },
   {
@@ -136665,7 +136665,8 @@
    ],
    "actos_boe": [
     "BOE-B-2024-35636",
-    "BOE-A-2026-768"
+    "BOE-A-2026-768",
+    "BOE-A-2026-25620"
    ],
    "borme": [
     {
@@ -142150,7 +142151,11 @@
     "ENERGIA EBISU SOCIEDAD LIMITADA"
    ],
    "nifs": [
-    "B40532624"
+    "B40532624",
+    "G28795961",
+    "G45704129",
+    "G79472643",
+    "G86017274"
    ],
    "domicilios": [
     "calle Leonardo da Vinci, número 2, Parque Científico y Tecnológico Cartuja",
@@ -142164,7 +142169,8 @@
     "BOE-B-2023-31008",
     "BOE-B-2024-24784",
     "BOE-A-2024-17462",
-    "BOE-B-2025-31459"
+    "BOE-B-2025-31459",
+    "BOE-A-2026-25618"
    ],
    "borme": [
     {
@@ -334424,7 +334430,8 @@
     "BOE-A-2026-21938",
     "BOE-B-2026-35162",
     "BOE-B-2026-39757",
-    "BOE-B-2026-40103"
+    "BOE-B-2026-40103",
+    "BOE-A-2026-25619"
    ],
    "borme": [
     {
@@ -421281,7 +421288,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "ALECTORIS ENERGIA SOSTENIBLE 1"
+   "grupo": "REPSOL FUELS SA AMPLIACION DEL OBJETO SOCIAL 2051"
   },
   "REPSOL RENOVABLES": {
    "id": "REPSOL RENOVABLES",
@@ -527587,7 +527594,8 @@
     "PFOT-623",
     "PFOT-633",
     "PFOT-634",
-    "PFOT-1132"
+    "PFOT-1132",
+    "PFOT-447"
    ],
    "acumulacion": true,
    "colectoras": [
@@ -527754,10 +527762,16 @@
      "fecha": "2026-10-30",
      "acto": "informacion_publica",
      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-35476"
+    },
+    {
+     "id": "BOE-A-2026-25618",
+     "fecha": "2026-12-05",
+     "acto": "evaluacion_ambiental",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25618"
     }
    ],
    "primera": "2021-10-16",
-   "ultima": "2026-10-30"
+   "ultima": "2026-12-05"
   },
   "EBISU II": {
    "id": "EBISU II",
@@ -527775,12 +527789,14 @@
    ],
    "expedientes": [
     "PFOT-490",
-    "PFOT-598"
+    "PFOT-598",
+    "PFOT-447"
    ],
    "acumulacion": true,
    "colectoras": [
     "ebisu|220/30",
-    "cedillo leganes|T"
+    "cedillo leganes|T",
+    "carranque|T"
    ],
    "municipios": [
     "La Torre de Esteban Hambrán",
@@ -527847,10 +527863,16 @@
      "fecha": "2026-10-30",
      "acto": "informacion_publica",
      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-35476"
+    },
+    {
+     "id": "BOE-A-2026-25618",
+     "fecha": "2026-12-05",
+     "acto": "evaluacion_ambiental",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25618"
     }
    ],
    "primera": "2021-10-16",
-   "ultima": "2026-10-30"
+   "ultima": "2026-12-05"
   },
   "DALIA": {
    "id": "DALIA",
@@ -589132,7 +589154,7 @@
     "ZAFIRO",
     "Zafiro"
    ],
-   "mw": 44.0,
+   "mw": 51.0,
    "tecnologias": [
     "fotovoltaica"
    ],
@@ -589147,7 +589169,9 @@
    "acumulacion": true,
    "colectoras": [
     "cabra|T",
-    "promotores olivar cabra|400/30"
+    "promotores olivar cabra|400/30",
+    "promotores olivar cabra|30",
+    "seccionadora cabra|T"
    ],
    "municipios": [
     "Cabra",
@@ -589168,10 +589192,16 @@
      "fecha": "2025-10-23",
      "acto": "evaluacion_ambiental",
      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21359"
+    },
+    {
+     "id": "BOE-A-2026-25620",
+     "fecha": "2026-12-05",
+     "acto": "correccion",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25620"
     }
    ],
    "primera": "2024-10-05",
-   "ultima": "2025-10-23"
+   "ultima": "2026-12-05"
   },
   "AGATA (Córdoba)": {
    "id": "AGATA (Córdoba)",
@@ -1229442,13 +1229472,18 @@
   },
   {
    "tipo": "domicilio",
+   "id": "C/ Cardenal Marcelo Spínola 4, 1ºD 28016 Madrid",
+   "sociedades": 45
+  },
+  {
+   "tipo": "domicilio",
    "id": "calle Cardenal Marcelo Spinola 42, planta 5, CP 28016 Madrid",
    "sociedades": 13
   },
   {
    "tipo": "domicilio",
-   "id": "C/ Cardenal Marcelo Spínola 4, 1ºD 28016 Madrid",
-   "sociedades": 45
+   "id": "Paseo Cristóbal Colón, n.º 20, 41001 – Sevilla",
+   "sociedades": 61
   },
   {
    "tipo": "domicilio",
@@ -1229459,11 +1229494,6 @@
    "tipo": "domicilio",
    "id": "PASEO DELICIAS 1 - CP 41001 (SEVILLA)",
    "sociedades": 13
-  },
-  {
-   "tipo": "domicilio",
-   "id": "Paseo Cristóbal Colón, n.º 20, 41001 – Sevilla",
-   "sociedades": 61
   },
   {
    "tipo": "domicilio",
@@ -1229522,13 +1229552,13 @@
   },
   {
    "tipo": "domicilio",
-   "id": "C/ ESPALDILLAS DOS 6 - CP 41500 (ALCALA DE GUADAIRA)",
-   "sociedades": 19
+   "id": "C/ IRLANDA ( 13 - EDIFICIO CHAPARREJO, 41500ALCALA DE GUADAIRA)",
+   "sociedades": 22
   },
   {
    "tipo": "domicilio",
-   "id": "C/ IRLANDA ( 13 - EDIFICIO CHAPARREJO, 41500ALCALA DE GUADAIRA)",
-   "sociedades": 22
+   "id": "C/ ESPALDILLAS DOS 6 - CP 41500 (ALCALA DE GUADAIRA)",
+   "sociedades": 19
   },
   {
    "tipo": "domicilio",
@@ -1229577,13 +1229607,18 @@
   },
   {
    "tipo": "domicilio",
-   "id": "PSAJE LODARES, 3 2º dere 02001 (ALBACETE)",
-   "sociedades": 9
+   "id": "C/ MUELLE, 10 entreplanta dere 02001 (ALBACETE)",
+   "sociedades": 15
   },
   {
    "tipo": "domicilio",
-   "id": "C/ MARQUES DE MOLINS, 13 1º d 02001 (ALBACETE)",
-   "sociedades": 16
+   "id": "C/ MARQUES DE MOLINS, 2 3º iz 02001 (ALBACETE)",
+   "sociedades": 17
+  },
+  {
+   "tipo": "domicilio",
+   "id": "PSAJE LODARES, 3 2º dere 02001 (ALBACETE)",
+   "sociedades": 9
   },
   {
    "tipo": "domicilio",
@@ -1229592,13 +1229627,8 @@
   },
   {
    "tipo": "domicilio",
-   "id": "C/ MUELLE, 10 entreplanta dere 02001 (ALBACETE)",
-   "sociedades": 15
-  },
-  {
-   "tipo": "domicilio",
-   "id": "C/ MARQUES DE MOLINS, 2 3º iz 02001 (ALBACETE)",
-   "sociedades": 17
+   "id": "C/ MARQUES DE MOLINS, 13 1º d 02001 (ALBACETE)",
+   "sociedades": 16
   },
   {
    "tipo": "domicilio",
