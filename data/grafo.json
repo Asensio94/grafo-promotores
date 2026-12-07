@@ -1,13 +1,13 @@
 {
- "generado": "2026-12-05",
+ "generado": "2026-12-07",
  "umbral_mw": 50.0,
  "resumen": {
-  "actos_boe": 5508,
+  "actos_boe": 5513,
   "inscripciones_borme": 150905,
   "sociedades": 6657,
-  "instalaciones": 2091,
+  "instalaciones": 2094,
   "grupos": 280,
-  "indicios": 187
+  "indicios": 188
  },
  "indicios": [
   {
@@ -1628,6 +1628,56 @@
    ]
   },
   {
+   "id": "C-BATEN",
+   "peso": 7,
+   "suma_mw": 148.5,
+   "instalaciones": [
+    "BATEN",
+    "BIANCA",
+    "CANOPUS"
+   ],
+   "titulares": [
+    "ENERGIA INAGOTABLE DE CANOPUS"
+   ],
+   "provincias": [
+    "Huesca"
+   ],
+   "desde": "2026-12-07",
+   "hasta": "2026-12-07",
+   "relacion": [
+    "misma subestación colectora",
+    "mismo anuncio",
+    "mismo municipio"
+   ],
+   "senales": [
+    {
+     "tipo": "suma_supera_umbral",
+     "peso": 2,
+     "texto": "3 instalaciones, ninguna por encima de 50 MW, suman 148.5 MW"
+    },
+    {
+     "tipo": "bajo_umbral",
+     "peso": 2,
+     "texto": "3 con potencia justo por debajo de 50 MW: Baten (49.5 MW), Bianca (49.5 MW), Canopus (49.5 MW)"
+    },
+    {
+     "tipo": "potencias_identicas",
+     "peso": 1,
+     "texto": "3 instalaciones de 49.5 MW exactos"
+    },
+    {
+     "tipo": "tramitacion_conjunta",
+     "peso": 1,
+     "texto": "La Administración acumula o tramita conjuntamente estas instalaciones"
+    },
+    {
+     "tipo": "evacuacion_compartida",
+     "peso": 1,
+     "texto": "Comparten subestación: Bajo Cinca P4 (400/30 kV)"
+    }
+   ]
+  },
+  {
    "id": "C-PORTILLEJO-6",
    "peso": 7,
    "suma_mw": 144.98,
@@ -2282,7 +2332,7 @@
   {
    "id": "C-MAJAS",
    "peso": 6,
-   "suma_mw": 6774.48,
+   "suma_mw": 6788.98,
    "instalaciones": [
     "MAJAS",
     "JAIME I",
@@ -2583,7 +2633,7 @@
     "Zaragoza"
    ],
    "desde": "2018-12-28",
-   "hasta": "2025-11-17",
+   "hasta": "2026-12-07",
    "relacion": [
     "misma subestación colectora",
     "mismo anuncio",
@@ -2593,12 +2643,12 @@
     {
      "tipo": "bajo_umbral",
      "peso": 2,
-     "texto": "82 con potencia justo por debajo de 50 MW: Honos (49 MW), San Vicente (49 MW), Taranis (49.5 MW), Bodega (49.5 MW), Metis (49.5 MW), Nazario (49.5 MW), Epona (49 MW), Hefesto (49.5 MW), ERSA (49.46 MW), Melides (49.5 MW), Oreades (49.5 MW), ALCIONE (49 MW), PROPUS (49 MW), POLARIS (49 MW), VELA (49.5 MW), NEMBUS (49.5 MW), OSA MENOR (49.5 MW), SEXTANS (49.5 MW), LYRA (49.5 MW), MARFIK (49 MW), CANDELA (49.5 MW), EREBO (49.5 MW), HESTIA (49.5 MW), PERSEFONE (49.5 MW), LUPUS (49.5 MW), TEREBELLUM (49.5 MW), ALNITAK (49.5 MW), CORDELIA (49.5 MW), MINTAKA (49.5 MW), VOLANS (49.5 MW), ZIBAL (49.5 MW), ALMAZ (49.5 MW), GOMEISA (49.5 MW), LYNX (49.5 MW), FULU (49.5 MW), TEJAT (49.5 MW), ZOSMA (49.5 MW), Menecio (49.5 MW), Oalas (49.5 MW), Perses (49.5 MW), Odiseo (49.5 MW), Selene (49.5 MW), Cretón (49.5 MW), NAOS (49.5 MW), OGMA (49.5 MW), PISCES (49.5 MW), REGULUS (49.5 MW), MIRAM (49.5 MW), RIGEL (49.5 MW), PEGASUS (49.5 MW), RASTABAN (49.5 MW), WEZEN (49.5 MW), TAURUS (49.5 MW), RAN (49.5 MW), TABIT (49.5 MW), TELESCOPIUM (49.5 MW), VEGA (49.5 MW), VIRGO (49.5 MW), MUSCA (49 MW), Parques eólicos Cerbero (49.5 MW), Parques eólicos Nembus (49.5 MW), Parques eólicos Alcione (49.5 MW), Parques eólicos Terebellum (49.5 MW), Parques eólicos Zibal (49.5 MW), Parques eólicos Naos (49.5 MW), Parques eólicos Maia (49.5 MW), Omega (49 MW), Orión (49.5 MW), Pavo (49.5 MW), Sarín (49.5 MW), Tau (49.5 MW), Escudo (49.5 MW), Perseus (49.5 MW), Sigma (49.5 MW), Teorema (49.5 MW), Norma (49 MW), PEol-525 Omega (49 MW), PEol-530 Iota (49.5 MW), Leo (49.5 MW), Oficus (49.5 MW), Fornax (49.5 MW), Superelipse (49.5 MW)"
+     "texto": "83 con potencia justo por debajo de 50 MW: Honos (49 MW), San Vicente (49 MW), Taranis (49.5 MW), Bodega (49.5 MW), Metis (49.5 MW), Nazario (49.5 MW), Epona (49 MW), Hefesto (49.5 MW), ERSA (49.46 MW), Melides (49.5 MW), Oreades (49.5 MW), ALCIONE (49 MW), PROPUS (49 MW), POLARIS (49 MW), VELA (49.5 MW), OCTANTE (49.5 MW), NEMBUS (49.5 MW), OSA MENOR (49.5 MW), SEXTANS (49.5 MW), LYRA (49.5 MW), MARFIK (49 MW), CANDELA (49.5 MW), EREBO (49.5 MW), HESTIA (49.5 MW), PERSEFONE (49.5 MW), LUPUS (49.5 MW), TEREBELLUM (49.5 MW), ALNITAK (49.5 MW), CORDELIA (49.5 MW), MINTAKA (49.5 MW), VOLANS (49.5 MW), ZIBAL (49.5 MW), ALMAZ (49.5 MW), GOMEISA (49.5 MW), LYNX (49.5 MW), FULU (49.5 MW), TEJAT (49.5 MW), ZOSMA (49.5 MW), Menecio (49.5 MW), Oalas (49.5 MW), Perses (49.5 MW), Odiseo (49.5 MW), Selene (49.5 MW), Cretón (49.5 MW), NAOS (49.5 MW), OGMA (49.5 MW), PISCES (49.5 MW), REGULUS (49.5 MW), MIRAM (49.5 MW), RIGEL (49.5 MW), PEGASUS (49.5 MW), RASTABAN (49.5 MW), WEZEN (49.5 MW), TAURUS (49.5 MW), RAN (49.5 MW), TABIT (49.5 MW), TELESCOPIUM (49.5 MW), VEGA (49.5 MW), VIRGO (49.5 MW), MUSCA (49 MW), Parques eólicos Cerbero (49.5 MW), Parques eólicos Nembus (49.5 MW), Parques eólicos Alcione (49.5 MW), Parques eólicos Terebellum (49.5 MW), Parques eólicos Zibal (49.5 MW), Parques eólicos Naos (49.5 MW), Parques eólicos Maia (49.5 MW), Omega (49 MW), Orión (49.5 MW), Pavo (49.5 MW), Sarín (49.5 MW), Tau (49.5 MW), Escudo (49.5 MW), Perseus (49.5 MW), Sigma (49.5 MW), Teorema (49.5 MW), Norma (49 MW), PEol-525 Omega (49 MW), PEol-530 Iota (49.5 MW), Leo (49.5 MW), Oficus (49.5 MW), Fornax (49.5 MW), Superelipse (49.5 MW)"
     },
     {
      "tipo": "potencias_identicas",
      "peso": 1,
-     "texto": "70 instalaciones de 49.5 MW exactos"
+     "texto": "71 instalaciones de 49.5 MW exactos"
     },
     {
      "tipo": "expedientes_consecutivos",
@@ -12070,6 +12120,7 @@
     "ASTURIAS ECO ENERGIAS",
     "AULIVER SOLAR",
     "AUSTRALIS ENERGIAS",
+    "AVILA ECO ENERGIAS",
     "AXIMA SERVICIOS ENERGETICOS EUSKADI",
     "BELLINGEN INVEST",
     "BENILDE SOLAR",
@@ -12904,38 +12955,6 @@
    ]
   },
   {
-   "id": "G-AVILA-ECO-ENERGIAS",
-   "sociedades": [
-    "AVILA ECO ENERGIAS",
-    "CROWIND",
-    "ENERGIA DE RIANSARES",
-    "ENERGIAS NATURALES MOLINOS DE CASTILLA",
-    "EOLIA WINDCO",
-    "EOLICA DE CARABUENA",
-    "EOLICA DE MEDINACELI",
-    "EXPLOTACIONES EOLICAS SIERRA DE ALCARAZ",
-    "FERGO GALICIA VENTO -P E MONDONEDO",
-    "INICIATIVAS EOLICAS DE ALPERA",
-    "LURIA DE ENERGIAS",
-    "PARC EOLIC SANT ANTONI",
-    "PARQUE EOLICO ALENTISQUE",
-    "PARQUE EOLICO CERRO OLIVA",
-    "PARQUE EOLICO MADRIDEJOS",
-    "SISTEMAS ENERGETICOS FUERTEVENTURA",
-    "TARRACO EOLICA LES GARRIGUES",
-    "TARRACO EOLICA LES GARRIGUES DOS",
-    "TARRACO EOLICA-ASCO",
-    "WIGEP ANDALUCIA"
-   ],
-   "en_boe": [
-    "EOLICA DE MEDINACELI",
-    "PARC EOLIC SANT ANTONI",
-    "PARQUE EOLICO ALENTISQUE",
-    "TARRACO EOLICA LES GARRIGUES",
-    "WIGEP ANDALUCIA"
-   ]
-  },
-  {
    "id": "G-ALDEBARAN-SERVICIOS-DE-MANTENIMIENTO-EOL",
    "sociedades": [
     "ALDEBARAN SERVICIOS DE MANTENIMIENTO EOLICO",
@@ -12964,6 +12983,37 @@
     "ICTIO SOLAR ORION",
     "NAVABUENA SOLAR",
     "SISTEMAS FOTOVOLTAICO DE LEVANTE"
+   ]
+  },
+  {
+   "id": "G-CROWIND",
+   "sociedades": [
+    "CROWIND",
+    "ENERGIA DE RIANSARES",
+    "ENERGIAS NATURALES MOLINOS DE CASTILLA",
+    "EOLIA WINDCO",
+    "EOLICA DE CARABUENA",
+    "EOLICA DE MEDINACELI",
+    "EXPLOTACIONES EOLICAS SIERRA DE ALCARAZ",
+    "FERGO GALICIA VENTO -P E MONDONEDO",
+    "INICIATIVAS EOLICAS DE ALPERA",
+    "LURIA DE ENERGIAS",
+    "PARC EOLIC SANT ANTONI",
+    "PARQUE EOLICO ALENTISQUE",
+    "PARQUE EOLICO CERRO OLIVA",
+    "PARQUE EOLICO MADRIDEJOS",
+    "SISTEMAS ENERGETICOS FUERTEVENTURA",
+    "TARRACO EOLICA LES GARRIGUES",
+    "TARRACO EOLICA LES GARRIGUES DOS",
+    "TARRACO EOLICA-ASCO",
+    "WIGEP ANDALUCIA"
+   ],
+   "en_boe": [
+    "EOLICA DE MEDINACELI",
+    "PARC EOLIC SANT ANTONI",
+    "PARQUE EOLICO ALENTISQUE",
+    "TARRACO EOLICA LES GARRIGUES",
+    "WIGEP ANDALUCIA"
    ]
   },
   {
@@ -14788,7 +14838,6 @@
     "FV CUEVA DEL DUQUE LORCA",
     "GLOBAL TRADE WIND",
     "HENBURY ASSET MANAGEMENT",
-    "IBERICA RENOVABLES",
     "PERFECTA GESTION",
     "POKOK DIRECTORSHIP",
     "PV SUNSHINE FOR TORRE PACHECO",
@@ -50780,7 +50829,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "AVILA ECO ENERGIAS"
+   "grupo": "ALBACETE ECO ENERGIAS"
   },
   "AVINTIA ENERGIA": {
    "id": "AVINTIA ENERGIA",
@@ -96335,7 +96384,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "AVILA ECO ENERGIAS"
+   "grupo": "CROWIND"
   },
   "CRUCERO SOLAR": {
    "id": "CRUCERO SOLAR",
@@ -141793,7 +141842,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "AVILA ECO ENERGIAS"
+   "grupo": "CROWIND"
   },
   "ENERGIA DE SURIA": {
    "id": "ENERGIA DE SURIA",
@@ -147420,6 +147469,45 @@
    ],
    "en_boe": false,
    "grupo": "ADAN SOLAR"
+  },
+  "ENERGIA INAGOTABLE DE CANOPUS": {
+   "id": "ENERGIA INAGOTABLE DE CANOPUS",
+   "nombres": [
+    "Energía Inagotable de Canopus, SL",
+    "ENERGIA INAGOTABLE DE CANOPUS SL"
+   ],
+   "nifs": [],
+   "domicilios": [
+    "C/ JOSE ORTEGA Y GASSET 20 - 2ª PLANTA (MADRID)"
+   ],
+   "actos_boe": [
+    "BOE-A-2026-25714"
+   ],
+   "borme": [
+    {
+     "fecha": "2020-03-30",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-62-28",
+     "num": 135944,
+     "actos": [
+      "Constitución",
+      "Declaración de unipersonalidad",
+      "Socio único",
+      "Nombramientos",
+      "Datos registrales"
+     ]
+    },
+    {
+     "fecha": "2020-05-08",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-88-28",
+     "num": 154148,
+     "actos": [
+      "Sociedad unipersonal",
+      "Datos registrales"
+     ]
+    }
+   ],
+   "en_boe": true,
+   "grupo": "ENERGIA INAGOTABLE DE CANOPUS"
   },
   "ENERGIA INAGOTABLE DE CAPRICORNUS": {
    "id": "ENERGIA INAGOTABLE DE CAPRICORNUS",
@@ -155062,7 +155150,8 @@
    "domicilios": [],
    "actos_boe": [
     "BOE-A-2023-19694",
-    "BOE-A-2023-25272"
+    "BOE-A-2023-25272",
+    "BOE-A-2026-25713"
    ],
    "borme": [
     {
@@ -166282,7 +166371,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "AVILA ECO ENERGIAS"
+   "grupo": "CROWIND"
   },
   "ENERGIAS RENOVABLES AGUIMES": {
    "id": "ENERGIAS RENOVABLES AGUIMES",
@@ -183085,7 +183174,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "AVILA ECO ENERGIAS"
+   "grupo": "CROWIND"
   },
   "EOLICA AIRCAN": {
    "id": "EOLICA AIRCAN",
@@ -183433,7 +183522,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "AVILA ECO ENERGIAS"
+   "grupo": "CROWIND"
   },
   "EOLICA DE CASTIL DE TIERRA": {
    "id": "EOLICA DE CASTIL DE TIERRA",
@@ -183650,7 +183739,7 @@
     }
    ],
    "en_boe": true,
-   "grupo": "AVILA ECO ENERGIAS"
+   "grupo": "CROWIND"
   },
   "EOLICA DE RADONA": {
    "id": "EOLICA DE RADONA",
@@ -197874,7 +197963,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "AVILA ECO ENERGIAS"
+   "grupo": "CROWIND"
   },
   "EXPLOTACIONES EOLICAS SIERRA DE UTRERA": {
    "id": "EXPLOTACIONES EOLICAS SIERRA DE UTRERA",
@@ -201238,7 +201327,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "AVILA ECO ENERGIAS"
+   "grupo": "CROWIND"
   },
   "FERNANDO SOL": {
    "id": "FERNANDO SOL",
@@ -274820,93 +274909,6 @@
    "en_boe": false,
    "grupo": "AMARGUINAS"
   },
-  "IBERICA RENOVABLES": {
-   "id": "IBERICA RENOVABLES",
-   "nombres": [
-    "IBERICA RENOVABLES SOCIEDAD LIMITADA"
-   ],
-   "nifs": [],
-   "domicilios": [
-    "C/ ASTRONOMIA 1 - BLOQUE 4, PLANTA 5ª, MODULO 13, (SEVILLA)",
-    "AVDA ASTRONOMIA 1 - TORRE 1, PLANTA 2ª, MODULO 12, (SEVILLA)",
-    "C/ ASTRONOMIA 1 - TORRE 2, PLANTA 11, MODULO 12, 4 (SEVILLA)"
-   ],
-   "actos_boe": [],
-   "borme": [
-    {
-     "fecha": "2020-07-23",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-141-41",
-     "num": 239067,
-     "actos": [
-      "Modificaciones estatutarias",
-      "Cambio de domicilio social",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2023-03-24",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2023-58-41",
-     "num": 145957,
-     "actos": [
-      "Modificaciones estatutarias",
-      "Cambio de domicilio social",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2023-11-14",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2023-216-41",
-     "num": 482354,
-     "actos": [
-      "Ceses/Dimisiones",
-      "Nombramientos",
-      "Otros conceptos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2023-11-15",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2023-217-41",
-     "num": 484648,
-     "actos": [
-      "Revocaciones",
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2024-01-22",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-15-41",
-     "num": 32967,
-     "actos": [
-      "Modificaciones estatutarias",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2026-10-26",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-206-41",
-     "num": 477817,
-     "actos": [
-      "Nombramientos",
-      "Modificaciones estatutarias",
-      "Cambio de domicilio social",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2026-11-17",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-220-41",
-     "num": 517554,
-     "actos": [
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    }
-   ],
-   "en_boe": false,
-   "grupo": "ATENEA ITG"
-  },
   "IBERICASUNCYCLE": {
    "id": "IBERICASUNCYCLE",
    "nombres": [
@@ -281639,7 +281641,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "AVILA ECO ENERGIAS"
+   "grupo": "CROWIND"
   },
   "INMEDICAL THERAPEUTICS": {
    "id": "INMEDICAL THERAPEUTICS",
@@ -302218,7 +302220,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "AVILA ECO ENERGIAS"
+   "grupo": "CROWIND"
   },
   "LUSIBERIA": {
    "id": "LUSIBERIA",
@@ -347674,7 +347676,8 @@
    ],
    "actos_boe": [
     "BOE-B-2018-28736",
-    "BOE-A-2018-14622"
+    "BOE-A-2018-14622",
+    "BOE-A-2026-25712"
    ],
    "borme": [
     {
@@ -365251,7 +365254,7 @@
     }
    ],
    "en_boe": true,
-   "grupo": "AVILA ECO ENERGIAS"
+   "grupo": "CROWIND"
   },
   "PARC EOLIC SERRA VOLTORERA": {
    "id": "PARC EOLIC SERRA VOLTORERA",
@@ -366196,7 +366199,7 @@
     }
    ],
    "en_boe": true,
-   "grupo": "AVILA ECO ENERGIAS"
+   "grupo": "CROWIND"
   },
   "PARQUE EOLICO ALSA": {
    "id": "PARQUE EOLICO ALSA",
@@ -368578,7 +368581,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "AVILA ECO ENERGIAS"
+   "grupo": "CROWIND"
   },
   "PARQUE EOLICO CINSEIRO": {
    "id": "PARQUE EOLICO CINSEIRO",
@@ -373010,7 +373013,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "AVILA ECO ENERGIAS"
+   "grupo": "CROWIND"
   },
   "PARQUE EOLICO MAGAZ": {
    "id": "PARQUE EOLICO MAGAZ",
@@ -446014,7 +446017,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "AVILA ECO ENERGIAS"
+   "grupo": "CROWIND"
   },
   "SISTEMAS ENERGETICOS GOMERA": {
    "id": "SISTEMAS ENERGETICOS GOMERA",
@@ -455950,7 +455953,9 @@
     "BOE-B-2026-32678",
     "BOE-A-2026-23494",
     "BOE-A-2026-23495",
-    "BOE-A-2026-23496"
+    "BOE-A-2026-23496",
+    "BOE-A-2026-25715",
+    "BOE-A-2026-25716"
    ],
    "borme": [
     {
@@ -468357,7 +468362,7 @@
     }
    ],
    "en_boe": true,
-   "grupo": "AVILA ECO ENERGIAS"
+   "grupo": "CROWIND"
   },
   "TARRACO EOLICA LES GARRIGUES DOS": {
    "id": "TARRACO EOLICA LES GARRIGUES DOS",
@@ -468479,7 +468484,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "AVILA ECO ENERGIAS"
+   "grupo": "CROWIND"
   },
   "TARRACO EOLICA-ASCO": {
    "id": "TARRACO EOLICA-ASCO",
@@ -468638,7 +468643,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "AVILA ECO ENERGIAS"
+   "grupo": "CROWIND"
   },
   "TARRAGONA POWER": {
    "id": "TARRAGONA POWER",
@@ -490850,7 +490855,7 @@
     }
    ],
    "en_boe": true,
-   "grupo": "AVILA ECO ENERGIAS"
+   "grupo": "CROWIND"
   },
   "WILD SUN": {
    "id": "WILD SUN",
@@ -495843,7 +495848,7 @@
    "nombres": [
     "Isla"
    ],
-   "mw": 16.5,
+   "mw": 182.5,
    "tecnologias": [
     "fotovoltaica",
     "almacenamiento",
@@ -495890,10 +495895,16 @@
      "fecha": "2026-04-21",
      "acto": "informacion_publica",
      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-12466"
+    },
+    {
+     "id": "BOE-A-2026-25712",
+     "fecha": "2026-12-07",
+     "acto": "autorizacion",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25712"
     }
    ],
    "primera": "2018-08-15",
-   "ultima": "2026-04-21"
+   "ultima": "2026-12-07"
   },
   "DON RODRIGO": {
    "id": "DON RODRIGO",
@@ -528959,10 +528970,16 @@
      "fecha": "2024-01-04",
      "acto": "autorizacion",
      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-260"
+    },
+    {
+     "id": "BOE-A-2026-25713",
+     "fecha": "2026-12-07",
+     "acto": "desestimacion",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25713"
     }
    ],
    "primera": "2021-10-26",
-   "ultima": "2024-01-04"
+   "ultima": "2026-12-07"
   },
   "VELA": {
    "id": "VELA",
@@ -529047,7 +529064,7 @@
     "OCTANTE",
     "Octante"
    ],
-   "mw": 35.0,
+   "mw": 49.5,
    "tecnologias": [
     "eolica"
    ],
@@ -529120,10 +529137,16 @@
      "fecha": "2023-12-12",
      "acto": "autorizacion",
      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-25272"
+    },
+    {
+     "id": "BOE-A-2026-25713",
+     "fecha": "2026-12-07",
+     "acto": "desestimacion",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25713"
     }
    ],
    "primera": "2021-10-26",
-   "ultima": "2023-12-12"
+   "ultima": "2026-12-07"
   },
   "NEMBUS": {
    "id": "NEMBUS",
@@ -531516,10 +531539,16 @@
      "fecha": "2024-01-04",
      "acto": "autorizacion",
      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-260"
+    },
+    {
+     "id": "BOE-A-2026-25713",
+     "fecha": "2026-12-07",
+     "acto": "desestimacion",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25713"
     }
    ],
    "primera": "2021-11-11",
-   "ultima": "2024-01-04"
+   "ultima": "2026-12-07"
   },
   "PROVIDENTIA": {
    "id": "PROVIDENTIA",
@@ -550924,10 +550953,34 @@
      "fecha": "2026-08-15",
      "acto": "evaluacion_ambiental",
      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-17822"
+    },
+    {
+     "id": "BOE-A-2026-25715",
+     "fecha": "2026-12-07",
+     "acto": "autorizacion",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25715"
+    },
+    {
+     "id": "BOE-A-2026-25715",
+     "fecha": "2026-12-07",
+     "acto": "autorizacion",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25715"
+    },
+    {
+     "id": "BOE-A-2026-25716",
+     "fecha": "2026-12-07",
+     "acto": "autorizacion",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25716"
+    },
+    {
+     "id": "BOE-A-2026-25716",
+     "fecha": "2026-12-07",
+     "acto": "autorizacion",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25716"
     }
    ],
    "primera": "2022-12-23",
-   "ultima": "2026-08-15"
+   "ultima": "2026-12-07"
   },
   "MAIRA GAMMA": {
    "id": "MAIRA GAMMA",
@@ -551095,10 +551148,34 @@
      "fecha": "2026-08-15",
      "acto": "evaluacion_ambiental",
      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-17822"
+    },
+    {
+     "id": "BOE-A-2026-25715",
+     "fecha": "2026-12-07",
+     "acto": "autorizacion",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25715"
+    },
+    {
+     "id": "BOE-A-2026-25715",
+     "fecha": "2026-12-07",
+     "acto": "autorizacion",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25715"
+    },
+    {
+     "id": "BOE-A-2026-25716",
+     "fecha": "2026-12-07",
+     "acto": "autorizacion",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25716"
+    },
+    {
+     "id": "BOE-A-2026-25716",
+     "fecha": "2026-12-07",
+     "acto": "autorizacion",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25716"
     }
    ],
    "primera": "2022-12-23",
-   "ultima": "2026-08-15"
+   "ultima": "2026-12-07"
   },
   "CAPARACENA 400": {
    "id": "CAPARACENA 400",
@@ -573997,10 +574074,16 @@
      "fecha": "2023-12-29",
      "acto": "autorizacion",
      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-26692"
+    },
+    {
+     "id": "BOE-A-2026-25713",
+     "fecha": "2026-12-07",
+     "acto": "desestimacion",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25713"
     }
    ],
    "primera": "2023-12-11",
-   "ultima": "2023-12-29"
+   "ultima": "2026-12-07"
   },
   "FLORIN": {
    "id": "FLORIN",
@@ -611891,6 +611974,117 @@
    ],
    "primera": "2026-12-04",
    "ultima": "2026-12-04"
+  },
+  "BATEN": {
+   "id": "BATEN",
+   "nombres": [
+    "Baten"
+   ],
+   "mw": 49.5,
+   "tecnologias": [
+    "fotovoltaica"
+   ],
+   "titulares": [
+    "ENERGIA INAGOTABLE DE CANOPUS"
+   ],
+   "expedientes": [
+    "PFOT-698",
+    "PFOT-696"
+   ],
+   "acumulacion": true,
+   "colectoras": [
+    "bajo cinca p4|400/30"
+   ],
+   "municipios": [
+    "Fraga"
+   ],
+   "provincias": [
+    "Huesca"
+   ],
+   "actos": [
+    {
+     "id": "BOE-A-2026-25714",
+     "fecha": "2026-12-07",
+     "acto": "desestimacion",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25714"
+    }
+   ],
+   "primera": "2026-12-07",
+   "ultima": "2026-12-07"
+  },
+  "BIANCA": {
+   "id": "BIANCA",
+   "nombres": [
+    "Bianca"
+   ],
+   "mw": 49.5,
+   "tecnologias": [
+    "fotovoltaica"
+   ],
+   "titulares": [
+    "ENERGIA INAGOTABLE DE CANOPUS"
+   ],
+   "expedientes": [
+    "PFOT-698",
+    "PFOT-696"
+   ],
+   "acumulacion": true,
+   "colectoras": [
+    "bajo cinca p4|400/30"
+   ],
+   "municipios": [
+    "Fraga"
+   ],
+   "provincias": [
+    "Huesca"
+   ],
+   "actos": [
+    {
+     "id": "BOE-A-2026-25714",
+     "fecha": "2026-12-07",
+     "acto": "desestimacion",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25714"
+    }
+   ],
+   "primera": "2026-12-07",
+   "ultima": "2026-12-07"
+  },
+  "CANOPUS": {
+   "id": "CANOPUS",
+   "nombres": [
+    "Canopus"
+   ],
+   "mw": 49.5,
+   "tecnologias": [
+    "fotovoltaica"
+   ],
+   "titulares": [
+    "ENERGIA INAGOTABLE DE CANOPUS"
+   ],
+   "expedientes": [
+    "PFOT-698",
+    "PFOT-696"
+   ],
+   "acumulacion": true,
+   "colectoras": [
+    "bajo cinca p4|400/30"
+   ],
+   "municipios": [
+    "Fraga"
+   ],
+   "provincias": [
+    "Huesca"
+   ],
+   "actos": [
+    {
+     "id": "BOE-A-2026-25714",
+     "fecha": "2026-12-07",
+     "acto": "desestimacion",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25714"
+    }
+   ],
+   "primera": "2026-12-07",
+   "ultima": "2026-12-07"
   }
  },
  "evidencias": [
@@ -641482,6 +641676,14 @@
    "tipo": "historico",
    "a": "NEARCO RENOVABLES",
    "b": "ENERGIA INAGOTABLE DE TANIA",
+   "detalle": "Socio único: Socio único",
+   "fecha": "2020-03-30",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-62-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "NEARCO RENOVABLES",
+   "b": "ENERGIA INAGOTABLE DE CANOPUS",
    "detalle": "Socio único: Socio único",
    "fecha": "2020-03-30",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-62-28"
@@ -739745,6 +739947,14 @@
   {
    "tipo": "participa",
    "a": "FERNANDO SOL",
+   "b": "ENERGIA INAGOTABLE DE CANOPUS",
+   "detalle": "Adm. único",
+   "fecha": "2020-03-30",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-62-28"
+  },
+  {
+   "tipo": "participa",
+   "a": "FERNANDO SOL",
    "b": "ENERGIA INAGOTABLE DE CARMENTA",
    "detalle": "Adm. único",
    "fecha": "2020-05-25",
@@ -799986,6 +800196,14 @@
    "tipo": "participa",
    "a": "ENERGIA INAGOTABLE DE FURIA",
    "b": "ENERGIA INAGOTABLE DE BATEN",
+   "detalle": "Socio único",
+   "fecha": "2020-05-08",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-88-28"
+  },
+  {
+   "tipo": "participa",
+   "a": "ENERGIA INAGOTABLE DE FURIA",
+   "b": "ENERGIA INAGOTABLE DE CANOPUS",
    "detalle": "Socio único",
    "fecha": "2020-05-08",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-88-28"
@@ -1110352,14 +1110570,6 @@
   },
   {
    "tipo": "historico",
-   "a": "PF-5144a36842",
-   "b": "IBERICA RENOVABLES",
-   "detalle": "Ceses/Dimisiones: Adm. único",
-   "fecha": "2023-11-14",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2023-216-41"
-  },
-  {
-   "tipo": "historico",
    "a": "PF-a3f77747ad",
    "b": "JORGE ENERGY I",
    "detalle": "Revocaciones: Apoderado",
@@ -1110405,14 +1110615,6 @@
    "detalle": "Revocaciones: Apoderado",
    "fecha": "2023-11-15",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2023-217-28"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-456c8c89d4",
-   "b": "IBERICA RENOVABLES",
-   "detalle": "Revocaciones: Apoderado",
-   "fecha": "2023-11-15",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2023-217-41"
   },
   {
    "tipo": "persona",
@@ -1141497,14 +1141699,6 @@
   {
    "tipo": "persona",
    "a": "PF-14fe3dbed1",
-   "b": "IBERICA RENOVABLES",
-   "detalle": "Apoderado mancomunado",
-   "fecha": "2026-10-26",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-206-41"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-14fe3dbed1",
    "b": "SUSTAINABLE ENERGY ONE",
    "detalle": "Apoderado mancomunado",
    "fecha": "2026-08-14",
@@ -1141513,26 +1141707,10 @@
   {
    "tipo": "persona",
    "a": "PF-06b622e228",
-   "b": "IBERICA RENOVABLES",
-   "detalle": "Apoderado mancomunado",
-   "fecha": "2026-10-26",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-206-41"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-06b622e228",
    "b": "SUSTAINABLE ENERGY ONE",
    "detalle": "Apoderado mancomunado",
    "fecha": "2026-08-14",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-156-28"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-b836e4ae51",
-   "b": "IBERICA RENOVABLES",
-   "detalle": "Apoderado mancomunado",
-   "fecha": "2026-10-26",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-206-41"
   },
   {
    "tipo": "historico",
@@ -1194089,14 +1194267,6 @@
   {
    "tipo": "persona",
    "a": "PF-5f5653eb3c",
-   "b": "IBERICA RENOVABLES",
-   "detalle": "Apoderado mancomunado",
-   "fecha": "2026-10-26",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-206-41"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-5f5653eb3c",
    "b": "SUSTAINABLE ENERGY ONE",
    "detalle": "Apoderado mancomunado",
    "fecha": "2026-08-14",
@@ -1229447,13 +1229617,13 @@
   },
   {
    "tipo": "domicilio",
-   "id": "Paseo de la Castellana 259 D, planta 46, Torre Espacio, 28046 Madrid",
-   "sociedades": 16
+   "id": "Paseo de la Castellana 91, planta 11, 28046 Madrid",
+   "sociedades": 23
   },
   {
    "tipo": "domicilio",
-   "id": "Paseo de la Castellana 91, planta 11, 28046 Madrid",
-   "sociedades": 23
+   "id": "Paseo de la Castellana 259 D, planta 46, Torre Espacio, 28046 Madrid",
+   "sociedades": 16
   },
   {
    "tipo": "domicilio",
@@ -1229472,18 +1229642,13 @@
   },
   {
    "tipo": "domicilio",
-   "id": "C/ Cardenal Marcelo Spínola 4, 1ºD 28016 Madrid",
-   "sociedades": 45
-  },
-  {
-   "tipo": "domicilio",
    "id": "calle Cardenal Marcelo Spinola 42, planta 5, CP 28016 Madrid",
    "sociedades": 13
   },
   {
    "tipo": "domicilio",
-   "id": "Paseo Cristóbal Colón, n.º 20, 41001 – Sevilla",
-   "sociedades": 61
+   "id": "C/ Cardenal Marcelo Spínola 4, 1ºD 28016 Madrid",
+   "sociedades": 45
   },
   {
    "tipo": "domicilio",
@@ -1229497,13 +1229662,18 @@
   },
   {
    "tipo": "domicilio",
-   "id": "AVDA DE LA CONSTITUCION 34 1 - IZQUIERDA, CP 41001 (SEVILLA)",
-   "sociedades": 14
+   "id": "Paseo Cristóbal Colón, n.º 20, 41001 – Sevilla",
+   "sociedades": 61
   },
   {
    "tipo": "domicilio",
    "id": "PASEO DE LAS DELICIAS 3 4º I - CP 41001 (SEVILLA)",
    "sociedades": 15
+  },
+  {
+   "tipo": "domicilio",
+   "id": "AVDA DE LA CONSTITUCION 34 1 - IZQUIERDA, CP 41001 (SEVILLA)",
+   "sociedades": 14
   },
   {
    "tipo": "domicilio",
@@ -1229517,13 +1229687,13 @@
   },
   {
    "tipo": "domicilio",
-   "id": "AVDA REPUBLICA ARGENTINA 9 1º D - CP 41011 (SEVILLA)",
-   "sociedades": 26
+   "id": "AVDA REPUBLICA ARGENTINA 24 4 A - CP 41011 (SEVILLA)",
+   "sociedades": 18
   },
   {
    "tipo": "domicilio",
-   "id": "AVDA REPUBLICA ARGENTINA 24 4 A - CP 41011 (SEVILLA)",
-   "sociedades": 18
+   "id": "AVDA REPUBLICA ARGENTINA 9 1º D - CP 41011 (SEVILLA)",
+   "sociedades": 26
   },
   {
    "tipo": "domicilio",
@@ -1229552,13 +1229722,13 @@
   },
   {
    "tipo": "domicilio",
-   "id": "C/ IRLANDA ( 13 - EDIFICIO CHAPARREJO, 41500ALCALA DE GUADAIRA)",
-   "sociedades": 22
+   "id": "C/ ESPALDILLAS DOS 6 - CP 41500 (ALCALA DE GUADAIRA)",
+   "sociedades": 19
   },
   {
    "tipo": "domicilio",
-   "id": "C/ ESPALDILLAS DOS 6 - CP 41500 (ALCALA DE GUADAIRA)",
-   "sociedades": 19
+   "id": "C/ IRLANDA ( 13 - EDIFICIO CHAPARREJO, 41500ALCALA DE GUADAIRA)",
+   "sociedades": 22
   },
   {
    "tipo": "domicilio",
@@ -1229612,8 +1229782,8 @@
   },
   {
    "tipo": "domicilio",
-   "id": "C/ MARQUES DE MOLINS, 2 3º iz 02001 (ALBACETE)",
-   "sociedades": 17
+   "id": "C/ MARQUES DE VILLORES, 8 2º 02001 (ALBACETE)",
+   "sociedades": 24
   },
   {
    "tipo": "domicilio",
@@ -1229622,8 +1229792,8 @@
   },
   {
    "tipo": "domicilio",
-   "id": "C/ MARQUES DE VILLORES, 8 2º 02001 (ALBACETE)",
-   "sociedades": 24
+   "id": "C/ MARQUES DE MOLINS, 2 3º iz 02001 (ALBACETE)",
+   "sociedades": 17
   },
   {
    "tipo": "domicilio",
@@ -1229652,13 +1229822,13 @@
   },
   {
    "tipo": "domicilio",
-   "id": "CALLE BALBINO MARRON 3 4 - OFICINA 6, C.P 41018 (SEVILLA)",
-   "sociedades": 10
+   "id": "C/ COFIA 6 - ATICO, CP 41018 (SEVILLA)",
+   "sociedades": 9
   },
   {
    "tipo": "domicilio",
-   "id": "C/ COFIA 6 - ATICO, CP 41018 (SEVILLA)",
-   "sociedades": 9
+   "id": "CALLE BALBINO MARRON 3 4 - OFICINA 6, C.P 41018 (SEVILLA)",
+   "sociedades": 10
   },
   {
    "tipo": "domicilio",
