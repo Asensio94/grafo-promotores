@@ -1,11 +1,11 @@
 {
- "generado": "2026-12-08",
+ "generado": "2026-12-09",
  "umbral_mw": 50.0,
  "resumen": {
-  "actos_boe": 5514,
-  "inscripciones_borme": 150905,
-  "sociedades": 6658,
-  "instalaciones": 2094,
+  "actos_boe": 5525,
+  "inscripciones_borme": 150977,
+  "sociedades": 6660,
+  "instalaciones": 2097,
   "grupos": 280,
   "indicios": 188
  },
@@ -144,8 +144,8 @@
   },
   {
    "id": "C-SAN-LORENZO-D",
-   "peso": 9,
-   "suma_mw": 238.731,
+   "peso": 10,
+   "suma_mw": 238.644,
    "instalaciones": [
     "SAN LORENZO D",
     "SAN LORENZO C",
@@ -164,7 +164,7 @@
     "Valladolid"
    ],
    "desde": "2023-03-15",
-   "hasta": "2026-06-30",
+   "hasta": "2026-12-09",
    "relacion": [
     "misma subestación colectora",
     "mismo anuncio",
@@ -174,12 +174,17 @@
     {
      "tipo": "suma_supera_umbral",
      "peso": 2,
-     "texto": "6 instalaciones, ninguna por encima de 50 MW, suman 238.731 MW"
+     "texto": "6 instalaciones, ninguna por encima de 50 MW, suman 238.644 MW"
     },
     {
      "tipo": "bajo_umbral",
      "peso": 2,
      "texto": "2 con potencia justo por debajo de 50 MW: San Lorenzo A (48.75 MW), Hibridación San Lorenzo A (49.11 MW)"
+    },
+    {
+     "tipo": "potencias_identicas",
+     "peso": 1,
+     "texto": "2 instalaciones de 39.29 MW exactos"
     },
     {
      "tipo": "expedientes_consecutivos",
@@ -1114,6 +1119,63 @@
    ]
   },
   {
+   "id": "C-BATEN",
+   "peso": 8,
+   "suma_mw": 148.5,
+   "instalaciones": [
+    "BATEN",
+    "BIANCA",
+    "CANOPUS"
+   ],
+   "titulares": [
+    "ENERGIA INAGOTABLE DE BATEN",
+    "ENERGIA INAGOTABLE DE BIANCA",
+    "ENERGIA INAGOTABLE DE CANOPUS"
+   ],
+   "provincias": [
+    "Huesca"
+   ],
+   "desde": "2026-12-07",
+   "hasta": "2026-12-09",
+   "relacion": [
+    "misma subestación colectora",
+    "mismo anuncio",
+    "mismo municipio"
+   ],
+   "senales": [
+    {
+     "tipo": "suma_supera_umbral",
+     "peso": 2,
+     "texto": "3 instalaciones, ninguna por encima de 50 MW, suman 148.5 MW"
+    },
+    {
+     "tipo": "bajo_umbral",
+     "peso": 2,
+     "texto": "3 con potencia justo por debajo de 50 MW: Baten (49.5 MW), Bianca (49.5 MW), Canopus (49.5 MW)"
+    },
+    {
+     "tipo": "potencias_identicas",
+     "peso": 1,
+     "texto": "3 instalaciones de 49.5 MW exactos"
+    },
+    {
+     "tipo": "expedientes_consecutivos",
+     "peso": 1,
+     "texto": "Expedientes seguidos: PFOT-696, PFOT-697, PFOT-698"
+    },
+    {
+     "tipo": "tramitacion_conjunta",
+     "peso": 1,
+     "texto": "La Administración acumula o tramita conjuntamente estas instalaciones"
+    },
+    {
+     "tipo": "evacuacion_compartida",
+     "peso": 1,
+     "texto": "Comparten subestación: Bajo Cinca P4 (400/30 kV)"
+    }
+   ]
+  },
+  {
    "id": "C-DRACO",
    "peso": 8,
    "suma_mw": 91.2,
@@ -1624,56 +1686,6 @@
      "tipo": "sociedades_vinculadas",
      "peso": 2,
      "texto": "3 sociedades titulares distintas con vínculos documentados entre sí"
-    }
-   ]
-  },
-  {
-   "id": "C-BATEN",
-   "peso": 7,
-   "suma_mw": 148.5,
-   "instalaciones": [
-    "BATEN",
-    "BIANCA",
-    "CANOPUS"
-   ],
-   "titulares": [
-    "ENERGIA INAGOTABLE DE CANOPUS"
-   ],
-   "provincias": [
-    "Huesca"
-   ],
-   "desde": "2026-12-07",
-   "hasta": "2026-12-07",
-   "relacion": [
-    "misma subestación colectora",
-    "mismo anuncio",
-    "mismo municipio"
-   ],
-   "senales": [
-    {
-     "tipo": "suma_supera_umbral",
-     "peso": 2,
-     "texto": "3 instalaciones, ninguna por encima de 50 MW, suman 148.5 MW"
-    },
-    {
-     "tipo": "bajo_umbral",
-     "peso": 2,
-     "texto": "3 con potencia justo por debajo de 50 MW: Baten (49.5 MW), Bianca (49.5 MW), Canopus (49.5 MW)"
-    },
-    {
-     "tipo": "potencias_identicas",
-     "peso": 1,
-     "texto": "3 instalaciones de 49.5 MW exactos"
-    },
-    {
-     "tipo": "tramitacion_conjunta",
-     "peso": 1,
-     "texto": "La Administración acumula o tramita conjuntamente estas instalaciones"
-    },
-    {
-     "tipo": "evacuacion_compartida",
-     "peso": 1,
-     "texto": "Comparten subestación: Bajo Cinca P4 (400/30 kV)"
     }
    ]
   },
@@ -2332,7 +2344,7 @@
   {
    "id": "C-MAJAS",
    "peso": 6,
-   "suma_mw": 6788.98,
+   "suma_mw": 6810.48,
    "instalaciones": [
     "MAJAS",
     "JAIME I",
@@ -2633,7 +2645,7 @@
     "Zaragoza"
    ],
    "desde": "2018-12-28",
-   "hasta": "2026-12-07",
+   "hasta": "2026-12-09",
    "relacion": [
     "misma subestación colectora",
     "mismo anuncio",
@@ -2643,12 +2655,12 @@
     {
      "tipo": "bajo_umbral",
      "peso": 2,
-     "texto": "83 con potencia justo por debajo de 50 MW: Honos (49 MW), San Vicente (49 MW), Taranis (49.5 MW), Bodega (49.5 MW), Metis (49.5 MW), Nazario (49.5 MW), Epona (49 MW), Hefesto (49.5 MW), ERSA (49.46 MW), Melides (49.5 MW), Oreades (49.5 MW), ALCIONE (49 MW), PROPUS (49 MW), POLARIS (49 MW), VELA (49.5 MW), OCTANTE (49.5 MW), NEMBUS (49.5 MW), OSA MENOR (49.5 MW), SEXTANS (49.5 MW), LYRA (49.5 MW), MARFIK (49 MW), CANDELA (49.5 MW), EREBO (49.5 MW), HESTIA (49.5 MW), PERSEFONE (49.5 MW), LUPUS (49.5 MW), TEREBELLUM (49.5 MW), ALNITAK (49.5 MW), CORDELIA (49.5 MW), MINTAKA (49.5 MW), VOLANS (49.5 MW), ZIBAL (49.5 MW), ALMAZ (49.5 MW), GOMEISA (49.5 MW), LYNX (49.5 MW), FULU (49.5 MW), TEJAT (49.5 MW), ZOSMA (49.5 MW), Menecio (49.5 MW), Oalas (49.5 MW), Perses (49.5 MW), Odiseo (49.5 MW), Selene (49.5 MW), Cretón (49.5 MW), NAOS (49.5 MW), OGMA (49.5 MW), PISCES (49.5 MW), REGULUS (49.5 MW), MIRAM (49.5 MW), RIGEL (49.5 MW), PEGASUS (49.5 MW), RASTABAN (49.5 MW), WEZEN (49.5 MW), TAURUS (49.5 MW), RAN (49.5 MW), TABIT (49.5 MW), TELESCOPIUM (49.5 MW), VEGA (49.5 MW), VIRGO (49.5 MW), MUSCA (49 MW), Parques eólicos Cerbero (49.5 MW), Parques eólicos Nembus (49.5 MW), Parques eólicos Alcione (49.5 MW), Parques eólicos Terebellum (49.5 MW), Parques eólicos Zibal (49.5 MW), Parques eólicos Naos (49.5 MW), Parques eólicos Maia (49.5 MW), Omega (49 MW), Orión (49.5 MW), Pavo (49.5 MW), Sarín (49.5 MW), Tau (49.5 MW), Escudo (49.5 MW), Perseus (49.5 MW), Sigma (49.5 MW), Teorema (49.5 MW), Norma (49 MW), PEol-525 Omega (49 MW), PEol-530 Iota (49.5 MW), Leo (49.5 MW), Oficus (49.5 MW), Fornax (49.5 MW), Superelipse (49.5 MW)"
+     "texto": "84 con potencia justo por debajo de 50 MW: Honos (49 MW), San Vicente (49 MW), Taranis (49.5 MW), Bodega (49.5 MW), Metis (49.5 MW), Nazario (49.5 MW), Epona (49 MW), Hefesto (49.5 MW), ERSA (49.46 MW), Melides (49.5 MW), Oreades (49.5 MW), ALCIONE (49 MW), PROPUS (49 MW), POLARIS (49 MW), MAIA (49.5 MW), VELA (49.5 MW), OCTANTE (49.5 MW), NEMBUS (49.5 MW), OSA MENOR (49.5 MW), SEXTANS (49.5 MW), LYRA (49.5 MW), MARFIK (49 MW), CANDELA (49.5 MW), EREBO (49.5 MW), HESTIA (49.5 MW), PERSEFONE (49.5 MW), LUPUS (49.5 MW), TEREBELLUM (49.5 MW), ALNITAK (49.5 MW), CORDELIA (49.5 MW), MINTAKA (49.5 MW), VOLANS (49.5 MW), ZIBAL (49.5 MW), ALMAZ (49.5 MW), GOMEISA (49.5 MW), LYNX (49.5 MW), FULU (49.5 MW), TEJAT (49.5 MW), ZOSMA (49.5 MW), Menecio (49.5 MW), Oalas (49.5 MW), Perses (49.5 MW), Odiseo (49.5 MW), Selene (49.5 MW), Cretón (49.5 MW), NAOS (49.5 MW), OGMA (49.5 MW), PISCES (49.5 MW), REGULUS (49.5 MW), MIRAM (49.5 MW), RIGEL (49.5 MW), PEGASUS (49.5 MW), RASTABAN (49.5 MW), WEZEN (49.5 MW), TAURUS (49.5 MW), RAN (49.5 MW), TABIT (49.5 MW), TELESCOPIUM (49.5 MW), VEGA (49.5 MW), VIRGO (49.5 MW), MUSCA (49 MW), Parques eólicos Cerbero (49.5 MW), Parques eólicos Nembus (49.5 MW), Parques eólicos Alcione (49.5 MW), Parques eólicos Terebellum (49.5 MW), Parques eólicos Zibal (49.5 MW), Parques eólicos Naos (49.5 MW), Parques eólicos Maia (49.5 MW), Omega (49 MW), Orión (49.5 MW), Pavo (49.5 MW), Sarín (49.5 MW), Tau (49.5 MW), Escudo (49.5 MW), Perseus (49.5 MW), Sigma (49.5 MW), Teorema (49.5 MW), Norma (49 MW), PEol-525 Omega (49 MW), PEol-530 Iota (49.5 MW), Leo (49.5 MW), Oficus (49.5 MW), Fornax (49.5 MW), Superelipse (49.5 MW)"
     },
     {
      "tipo": "potencias_identicas",
      "peso": 1,
-     "texto": "71 instalaciones de 49.5 MW exactos"
+     "texto": "72 instalaciones de 49.5 MW exactos"
     },
     {
      "tipo": "expedientes_consecutivos",
@@ -5532,50 +5544,6 @@
    ]
   },
   {
-   "id": "C-ALMENDROS-II",
-   "peso": 5,
-   "suma_mw": 58.199,
-   "instalaciones": [
-    "ALMENDROS II",
-    "REVENTONES"
-   ],
-   "titulares": [
-    "ENERGIAS RENOVABLES DE LA REGION DE MURCIA"
-   ],
-   "provincias": [
-    "Murcia"
-   ],
-   "desde": "2021-11-04",
-   "hasta": "2024-02-21",
-   "relacion": [
-    "misma subestación colectora",
-    "mismo anuncio",
-    "mismo municipio"
-   ],
-   "senales": [
-    {
-     "tipo": "suma_supera_umbral",
-     "peso": 2,
-     "texto": "2 instalaciones, ninguna por encima de 50 MW, suman 58.199 MW"
-    },
-    {
-     "tipo": "expedientes_consecutivos",
-     "peso": 1,
-     "texto": "Expedientes seguidos: 2021-38, 2021-39"
-    },
-    {
-     "tipo": "tramitacion_conjunta",
-     "peso": 1,
-     "texto": "La Administración acumula o tramita conjuntamente estas instalaciones"
-    },
-    {
-     "tipo": "evacuacion_compartida",
-     "peso": 1,
-     "texto": "Comparten subestación: ST Los Almendros-Reventones (132/20 kV), Peñarrubia (400 kV), Almendros-Reventones (20/132 kV)"
-    }
-   ]
-  },
-  {
    "id": "C-PROXIMA-CENTAURI",
    "peso": 5,
    "suma_mw": 56.0,
@@ -5618,6 +5586,50 @@
      "tipo": "evacuacion_compartida",
      "peso": 1,
      "texto": "Comparten subestación: Valsalada (220 kV), Promotores Isona (400/220 kV), Promotores Isona (400/200 kV)"
+    }
+   ]
+  },
+  {
+   "id": "C-ALMENDROS-II",
+   "peso": 5,
+   "suma_mw": 54.02,
+   "instalaciones": [
+    "ALMENDROS II",
+    "REVENTONES"
+   ],
+   "titulares": [
+    "ENERGIAS RENOVABLES DE LA REGION DE MURCIA"
+   ],
+   "provincias": [
+    "Murcia"
+   ],
+   "desde": "2021-11-04",
+   "hasta": "2026-12-09",
+   "relacion": [
+    "misma subestación colectora",
+    "mismo anuncio",
+    "mismo municipio"
+   ],
+   "senales": [
+    {
+     "tipo": "suma_supera_umbral",
+     "peso": 2,
+     "texto": "2 instalaciones, ninguna por encima de 50 MW, suman 54.02 MW"
+    },
+    {
+     "tipo": "expedientes_consecutivos",
+     "peso": 1,
+     "texto": "Expedientes seguidos: 2021-38, 2021-39, PEOL-FV-5, PEOL-FV-6"
+    },
+    {
+     "tipo": "tramitacion_conjunta",
+     "peso": 1,
+     "texto": "La Administración acumula o tramita conjuntamente estas instalaciones"
+    },
+    {
+     "tipo": "evacuacion_compartida",
+     "peso": 1,
+     "texto": "Comparten subestación: ST Los Almendros-Reventones (132/20 kV), Peñarrubia (400 kV), Almendros-Reventones (20/132 kV)"
     }
    ]
   },
@@ -12113,88 +12125,6 @@
    ]
   },
   {
-   "id": "G-ALBACETE-ECO-ENERGIAS",
-   "sociedades": [
-    "ALBACETE ECO ENERGIAS",
-    "ALCALA ECO ENERGIAS",
-    "ALCOBENDAS ECO ENERGIAS",
-    "ASTURIAS ECO ENERGIAS",
-    "AULIVER SOLAR",
-    "AUSTRALIS ENERGIAS",
-    "AXIMA SERVICIOS ENERGETICOS EUSKADI",
-    "BELLINGEN INVEST",
-    "BENILDE SOLAR",
-    "BRUNETE DISTRICT HEATING",
-    "BURGOS ECO ENERGIAS",
-    "CEMENTO SOLAR SPAIN",
-    "CLEAN RENOVABLES DE COSMO",
-    "COFELY ENERGIA MARTORELL",
-    "DISTRICT ECO ENERGIAS",
-    "DISTRICT HEATING ECO ENERGIAS",
-    "ECOENERGY-ING FMH",
-    "ENER ALFA",
-    "ENER BETA",
-    "ENER DELTA",
-    "ENER EPSILON",
-    "ENER GAMMA",
-    "ENERGIA DE FERMAPO",
-    "ENERGIAS RENOVABLES BONETE 4",
-    "ENERGY INVESTMENTS AND POINT CONNEXIONS",
-    "ENGIE CASTELNOU",
-    "ENGIE ESPANA",
-    "ENGIE ESPANA MANAGEMENT COMPANY",
-    "ENGIE ESPANA RENOVABLES",
-    "ENGIE OPERACION Y MANTENIMIENTO DE ENERGIAS RENOVABLES",
-    "ENGIE PROYECTO AS PENIZAS",
-    "ENGIE PROYECTO QUINTOS",
-    "ENGIE PROYECTO RODICIO II",
-    "ENGIE PROYECTO SUIME",
-    "ENGIE PROYECTO TOURINAN",
-    "ENGIE SERVICIOS ENERGETICOS",
-    "EOLICA LAS CALLEJAS",
-    "GREENALIA WIND POWER CABANELAS",
-    "GREENALIA WIND POWER XESTEIRON",
-    "HUESCA ECO ENERGIAS",
-    "ITAMAR SOLAR",
-    "LEGANES ECO ENERGIAS",
-    "LEON ECO ENERGIAS",
-    "LOGRONO ECO ENERGIAS",
-    "LOOP ELECTRICIDAD Y GAS",
-    "LUGO ECO ENERGIAS",
-    "MARCELA SOLAR",
-    "MARTINA SOSTENIBLE",
-    "MERIDION PSFV",
-    "MOSTOLES ECO ENERGIAS",
-    "ORENSE ECO ENERGIAS",
-    "PARQUE EOLICO CERRO CABELLO",
-    "PARQUE SOLAR ENERGY 02",
-    "PARQUE SOLAR ENERGY NODE 03",
-    "PARQUE SOLAR ENERGY NODE 05",
-    "PARQUE SOLAR ENERGY NODE 06",
-    "PONFERRADA ECO ENERGIAS",
-    "POSICION QUINTOS DOS HERMANAS II",
-    "PUERTOLLANO ECO ENERGIAS",
-    "RENOVABLES DE ADEMIA",
-    "SEGOVIA ECO ENERGIAS",
-    "SOBERBINA ENERGIA",
-    "SOFOS ENERGIA",
-    "SOLAR LAS IRUELAS",
-    "TERUEL ECO ENERGIAS",
-    "TORREJON DE ARDOZ ECO ENERGIAS",
-    "VALLADOLID ECO ENERGIAS",
-    "ZARAGOZA ECO ENERGIAS"
-   ],
-   "en_boe": [
-    "BELLINGEN INVEST",
-    "BENILDE SOLAR",
-    "ENER EPSILON",
-    "ENGIE CASTELNOU",
-    "ITAMAR SOLAR",
-    "MARTINA SOSTENIBLE",
-    "PARQUE SOLAR ENERGY 02"
-   ]
-  },
-  {
    "id": "G-CONSTSOLAR-DEVA",
    "sociedades": [
     "CONSTSOLAR DEVA",
@@ -12251,6 +12181,86 @@
     "LINE ENERGY POWER",
     "STAR CAPITAL 2000",
     "SUN CAPITAL 2000"
+   ]
+  },
+  {
+   "id": "G-ALBACETE-ECO-ENERGIAS",
+   "sociedades": [
+    "ALBACETE ECO ENERGIAS",
+    "ALCALA ECO ENERGIAS",
+    "ALCOBENDAS ECO ENERGIAS",
+    "ASTURIAS ECO ENERGIAS",
+    "AULIVER SOLAR",
+    "AUSTRALIS ENERGIAS",
+    "AXIMA SERVICIOS ENERGETICOS EUSKADI",
+    "BELLINGEN INVEST",
+    "BENILDE SOLAR",
+    "BRUNETE DISTRICT HEATING",
+    "BURGOS ECO ENERGIAS",
+    "CEMENTO SOLAR SPAIN",
+    "CLEAN RENOVABLES DE COSMO",
+    "COFELY ENERGIA MARTORELL",
+    "DISTRICT ECO ENERGIAS",
+    "DISTRICT HEATING ECO ENERGIAS",
+    "ECOENERGY-ING FMH",
+    "ENER ALFA",
+    "ENER BETA",
+    "ENER DELTA",
+    "ENER EPSILON",
+    "ENER GAMMA",
+    "ENERGIA DE FERMAPO",
+    "ENERGIAS RENOVABLES BONETE 4",
+    "ENERGY INVESTMENTS AND POINT CONNEXIONS",
+    "ENGIE ESPANA",
+    "ENGIE ESPANA MANAGEMENT COMPANY",
+    "ENGIE ESPANA RENOVABLES",
+    "ENGIE OPERACION Y MANTENIMIENTO DE ENERGIAS RENOVABLES",
+    "ENGIE PROYECTO AS PENIZAS",
+    "ENGIE PROYECTO QUINTOS",
+    "ENGIE PROYECTO RODICIO II",
+    "ENGIE PROYECTO SUIME",
+    "ENGIE PROYECTO TOURINAN",
+    "ENGIE SERVICIOS ENERGETICOS",
+    "EOLICA LAS CALLEJAS",
+    "GREENALIA WIND POWER CABANELAS",
+    "GREENALIA WIND POWER XESTEIRON",
+    "HUESCA ECO ENERGIAS",
+    "ITAMAR SOLAR",
+    "LEGANES ECO ENERGIAS",
+    "LEON ECO ENERGIAS",
+    "LOGRONO ECO ENERGIAS",
+    "LOOP ELECTRICIDAD Y GAS",
+    "LUGO ECO ENERGIAS",
+    "MARCELA SOLAR",
+    "MARTINA SOSTENIBLE",
+    "MERIDION PSFV",
+    "MOSTOLES ECO ENERGIAS",
+    "ORENSE ECO ENERGIAS",
+    "PARQUE EOLICO CERRO CABELLO",
+    "PARQUE SOLAR ENERGY 02",
+    "PARQUE SOLAR ENERGY NODE 03",
+    "PARQUE SOLAR ENERGY NODE 05",
+    "PARQUE SOLAR ENERGY NODE 06",
+    "PONFERRADA ECO ENERGIAS",
+    "POSICION QUINTOS DOS HERMANAS II",
+    "PUERTOLLANO ECO ENERGIAS",
+    "RENOVABLES DE ADEMIA",
+    "SEGOVIA ECO ENERGIAS",
+    "SOBERBINA ENERGIA",
+    "SOFOS ENERGIA",
+    "SOLAR LAS IRUELAS",
+    "TERUEL ECO ENERGIAS",
+    "TORREJON DE ARDOZ ECO ENERGIAS",
+    "VALLADOLID ECO ENERGIAS",
+    "ZARAGOZA ECO ENERGIAS"
+   ],
+   "en_boe": [
+    "BELLINGEN INVEST",
+    "BENILDE SOLAR",
+    "ENER EPSILON",
+    "ITAMAR SOLAR",
+    "MARTINA SOSTENIBLE",
+    "PARQUE SOLAR ENERGY 02"
    ]
   },
   {
@@ -14722,6 +14732,51 @@
    ]
   },
   {
+   "id": "G-AHMON-NH3-PROCESS-STORAGE-DISTRIBUTION",
+   "sociedades": [
+    "AHMON NH3 PROCESS STORAGE DISTRIBUTION",
+    "ALIZA ENERGY",
+    "ARMONIA GREEN AVILES",
+    "ARMONIA GREEN SEVILLA",
+    "ASESORIA ENERGETICA J Y G",
+    "BIOGASVERD",
+    "CANDELA COMERCIALIZADORA",
+    "CENTRAL ENERGY CONSULTORES",
+    "CONSULTORES DE ENERGIA 2021",
+    "CUPULA 6 1",
+    "ENGIE CASTELNOU",
+    "FOTOVOLT2024",
+    "IGNIS BIOFUELS",
+    "IGNIS DATA GAMMA",
+    "IGNIS DATA KAPPA",
+    "IGNIS ENERGIA",
+    "IGNIS ENERGY HOLDINGS",
+    "IGNIS ENERGY INDUSTRIES",
+    "IGNIS GENERACION",
+    "IGNIS HIDROGENO ALFA",
+    "IGNIS HIDROGENO IOTA",
+    "IGNIS HIDROGENO KAPPA",
+    "IGNIS HIDROGENO ZETA",
+    "IGNIS P2X HOLDINGS",
+    "IGNIS PARTNERS",
+    "IGNIS PROPERTIES",
+    "IGNIS SMART SOLUTIONS",
+    "IGNIS VENTURES",
+    "IZACAN 2024",
+    "MARESME ENERGY PLUS",
+    "NAO ENERGIA COMERCIALIZADORA",
+    "NUBE SOLAR 2022",
+    "ROBLASUN 2",
+    "SEVERAL ENERGY",
+    "TEC 94",
+    "TILO SOLAR"
+   ],
+   "en_boe": [
+    "ENGIE CASTELNOU",
+    "IGNIS GENERACION"
+   ]
+  },
+  {
    "id": "G-ACEGAS-DESARROLLOS-FOTOVOLTAICOS",
    "sociedades": [
     "ACEGAS DESARROLLOS FOTOVOLTAICOS",
@@ -15175,6 +15230,22 @@
    ]
   },
   {
+   "id": "G-AYAGAURES-MEDIO-AMBIENTE",
+   "sociedades": [
+    "AYAGAURES MEDIO AMBIENTE",
+    "BELIDIA ENERGY",
+    "BIOENERGIA GRAN CANARIA",
+    "GPM GENERACION",
+    "GRAN CANARIA BIOGAS",
+    "GRUPO PEREZ MORENO",
+    "SMART FARM BIOGAS MADRID"
+   ],
+   "en_boe": [
+    "AYAGAURES MEDIO AMBIENTE",
+    "BELIDIA ENERGY"
+   ]
+  },
+  {
    "id": "G-IM2-ENERGIA-SOLAR-PROYECTO-14",
    "sociedades": [
     "IM2 ENERGIA SOLAR PROYECTO 14",
@@ -15218,20 +15289,6 @@
    "en_boe": [
     "MARSIC SOLAR",
     "MEISSA SOLAR"
-   ]
-  },
-  {
-   "id": "G-AYAGAURES-MEDIO-AMBIENTE",
-   "sociedades": [
-    "AYAGAURES MEDIO AMBIENTE",
-    "BELIDIA ENERGY",
-    "BIOENERGIA GRAN CANARIA",
-    "GPM GENERACION",
-    "GRUPO PEREZ MORENO"
-   ],
-   "en_boe": [
-    "AYAGAURES MEDIO AMBIENTE",
-    "BELIDIA ENERGY"
    ]
   },
   {
@@ -15976,49 +16033,6 @@
    ],
    "en_boe": [
     "RETIRO ENERGIA 5"
-   ]
-  },
-  {
-   "id": "G-AHMON-NH3-PROCESS-STORAGE-DISTRIBUTION",
-   "sociedades": [
-    "AHMON NH3 PROCESS STORAGE DISTRIBUTION",
-    "ALIZA ENERGY",
-    "ARMONIA GREEN AVILES",
-    "ARMONIA GREEN SEVILLA",
-    "ASESORIA ENERGETICA J Y G",
-    "BIOGASVERD",
-    "CANDELA COMERCIALIZADORA",
-    "CENTRAL ENERGY CONSULTORES",
-    "CONSULTORES DE ENERGIA 2021",
-    "CUPULA 6 1",
-    "FOTOVOLT2024",
-    "IGNIS BIOFUELS",
-    "IGNIS DATA GAMMA",
-    "IGNIS DATA KAPPA",
-    "IGNIS ENERGIA",
-    "IGNIS ENERGY HOLDINGS",
-    "IGNIS ENERGY INDUSTRIES",
-    "IGNIS GENERACION",
-    "IGNIS HIDROGENO ALFA",
-    "IGNIS HIDROGENO IOTA",
-    "IGNIS HIDROGENO KAPPA",
-    "IGNIS HIDROGENO ZETA",
-    "IGNIS P2X HOLDINGS",
-    "IGNIS PARTNERS",
-    "IGNIS PROPERTIES",
-    "IGNIS SMART SOLUTIONS",
-    "IGNIS VENTURES",
-    "IZACAN 2024",
-    "MARESME ENERGY PLUS",
-    "NAO ENERGIA COMERCIALIZADORA",
-    "NUBE SOLAR 2022",
-    "ROBLASUN 2",
-    "SEVERAL ENERGY",
-    "TEC 94",
-    "TILO SOLAR"
-   ],
-   "en_boe": [
-    "IGNIS GENERACION"
    ]
   },
   {
@@ -17079,21 +17093,6 @@
    ]
   },
   {
-   "id": "G-COSMO-HIVE",
-   "sociedades": [
-    "COSMO HIVE",
-    "FUSGAR ENERGY",
-    "GLOBAL WINDU",
-    "KAWANHEE VI",
-    "LAMARQUES-AZ",
-    "LAMARQUESAIV",
-    "SPAWER 98"
-   ],
-   "en_boe": [
-    "COSMO HIVE"
-   ]
-  },
-  {
    "id": "G-ENERPARC-SOLAR-INVEST-223",
    "sociedades": [
     "ENERPARC SOLAR INVEST 223",
@@ -17193,6 +17192,20 @@
    ],
    "en_boe": [
     "NICEWIND PARTNERS"
+   ]
+  },
+  {
+   "id": "G-COSMO-HIVE",
+   "sociedades": [
+    "COSMO HIVE",
+    "GLOBAL WINDU",
+    "KAWANHEE VI",
+    "LAMARQUES-AZ",
+    "LAMARQUESAIV",
+    "SPAWER 98"
+   ],
+   "en_boe": [
+    "COSMO HIVE"
    ]
   },
   {
@@ -38957,6 +38970,16 @@
       "Nombramientos",
       "Datos registrales"
      ]
+    },
+    {
+     "fecha": "2026-12-09",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28",
+     "num": 552932,
+     "actos": [
+      "Revocaciones",
+      "Nombramientos",
+      "Datos registrales"
+     ]
     }
    ],
    "en_boe": false,
@@ -46741,14 +46764,18 @@
     "ASTENDONG S.L",
     "ASTENDONG SL"
    ],
-   "nifs": [],
+   "nifs": [
+    "B67517474"
+   ],
    "domicilios": [
+    "la plaza Oculista Buigues 3",
     "CL QUINTANA I MILLARS NUM.2 NAVE A (CORNELLA DE LLOBREGAT)",
     "CL DEL TEMPLE Num.25 (BADALONA)",
     "PLAZA OCULISTA BUIGUES 3 - LOCAL C (DENIA)"
    ],
    "actos_boe": [
-    "BOE-B-2026-11906"
+    "BOE-B-2026-11906",
+    "BOE-B-2026-40375"
    ],
    "borme": [
     {
@@ -83487,6 +83514,15 @@
       "Revocaciones",
       "Datos registrales"
      ]
+    },
+    {
+     "fecha": "2026-12-09",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28",
+     "num": 553159,
+     "actos": [
+      "Nombramientos",
+      "Datos registrales"
+     ]
     }
    ],
    "en_boe": true,
@@ -103370,6 +103406,16 @@
       "Cambio de domicilio social",
       "Datos registrales"
      ]
+    },
+    {
+     "fecha": "2026-12-09",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28",
+     "num": 552967,
+     "actos": [
+      "Revocaciones",
+      "Nombramientos",
+      "Datos registrales"
+     ]
     }
    ],
    "en_boe": true,
@@ -103920,6 +103966,16 @@
      "num": 153427,
      "actos": [
       "Cambio de domicilio social",
+      "Datos registrales"
+     ]
+    },
+    {
+     "fecha": "2026-12-09",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28",
+     "num": 552965,
+     "actos": [
+      "Revocaciones",
+      "Nombramientos",
       "Datos registrales"
      ]
     }
@@ -115229,6 +115285,16 @@
       "Cambio de domicilio social",
       "Datos registrales"
      ]
+    },
+    {
+     "fecha": "2026-12-09",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28",
+     "num": 553148,
+     "actos": [
+      "Revocaciones",
+      "Nombramientos",
+      "Datos registrales"
+     ]
     }
    ],
    "en_boe": false,
@@ -115634,6 +115700,16 @@
       "Cambio de domicilio social",
       "Datos registrales"
      ]
+    },
+    {
+     "fecha": "2026-12-09",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28",
+     "num": 553162,
+     "actos": [
+      "Revocaciones",
+      "Nombramientos",
+      "Datos registrales"
+     ]
     }
    ],
    "en_boe": false,
@@ -115684,6 +115760,16 @@
      "num": 153024,
      "actos": [
       "Cambio de domicilio social",
+      "Datos registrales"
+     ]
+    },
+    {
+     "fecha": "2026-12-09",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28",
+     "num": 552966,
+     "actos": [
+      "Revocaciones",
+      "Nombramientos",
       "Datos registrales"
      ]
     }
@@ -115758,6 +115844,16 @@
      "num": 153384,
      "actos": [
       "Cambio de domicilio social",
+      "Datos registrales"
+     ]
+    },
+    {
+     "fecha": "2026-12-09",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28",
+     "num": 552963,
+     "actos": [
+      "Revocaciones",
+      "Nombramientos",
       "Datos registrales"
      ]
     }
@@ -147083,7 +147179,8 @@
    ],
    "actos_boe": [
     "BOE-B-2022-3548",
-    "BOE-A-2023-18595"
+    "BOE-A-2023-18595",
+    "BOE-A-2026-25906"
    ],
    "borme": [
     {
@@ -147149,6 +147246,45 @@
    ],
    "en_boe": true,
    "grupo": "ENERGIA INAGOTABLE DE BELEROFONTE"
+  },
+  "ENERGIA INAGOTABLE DE BIANCA": {
+   "id": "ENERGIA INAGOTABLE DE BIANCA",
+   "nombres": [
+    "Energía Inagotable de Bianca, SL",
+    "ENERGIA INAGOTABLE DE BIANCA SL"
+   ],
+   "nifs": [],
+   "domicilios": [
+    "C/ JOSE ORTEGA Y GASSET 20 - 2ª PLANTA (MADRID)"
+   ],
+   "actos_boe": [
+    "BOE-A-2026-25909"
+   ],
+   "borme": [
+    {
+     "fecha": "2020-03-30",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-62-28",
+     "num": 135935,
+     "actos": [
+      "Constitución",
+      "Declaración de unipersonalidad",
+      "Socio único",
+      "Nombramientos",
+      "Datos registrales"
+     ]
+    },
+    {
+     "fecha": "2020-05-08",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-88-28",
+     "num": 154155,
+     "actos": [
+      "Sociedad unipersonal",
+      "Datos registrales"
+     ]
+    }
+   ],
+   "en_boe": true,
+   "grupo": "ENERGIA INAGOTABLE DE BIANCA"
   },
   "ENERGIA INAGOTABLE DE BOLIVIANITA": {
    "id": "ENERGIA INAGOTABLE DE BOLIVIANITA",
@@ -152933,7 +153069,8 @@
    "nifs": [],
    "domicilios": [],
    "actos_boe": [
-    "BOE-A-2023-25623"
+    "BOE-A-2023-25623",
+    "BOE-A-2026-25910"
    ],
    "borme": [
     {
@@ -153324,7 +153461,8 @@
    ],
    "actos_boe": [
     "BOE-B-2021-43637",
-    "BOE-A-2023-25260"
+    "BOE-A-2023-25260",
+    "BOE-A-2026-25903"
    ],
    "borme": [
     {
@@ -171699,7 +171837,8 @@
     "BOE-A-2024-3344",
     "BOE-A-2024-5700",
     "BOE-B-2024-15835",
-    "BOE-A-2024-20151"
+    "BOE-A-2024-20151",
+    "BOE-A-2026-25907"
    ],
    "borme": [
     {
@@ -179935,7 +180074,7 @@
     }
    ],
    "en_boe": true,
-   "grupo": "ALBACETE ECO ENERGIAS"
+   "grupo": "AHMON NH3 PROCESS STORAGE DISTRIBUTION"
   },
   "ENGIE ESPANA": {
    "id": "ENGIE ESPANA",
@@ -199586,6 +199725,15 @@
       "Reelecciones",
       "Datos registrales"
      ]
+    },
+    {
+     "fecha": "2026-12-09",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28",
+     "num": 552818,
+     "actos": [
+      "Modificaciones estatutarias",
+      "Datos registrales"
+     ]
     }
    ],
    "en_boe": false,
@@ -209891,6 +210039,16 @@
       "Nombramientos",
       "Datos registrales"
      ]
+    },
+    {
+     "fecha": "2026-12-09",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28",
+     "num": 552797,
+     "actos": [
+      "Revocaciones",
+      "Nombramientos",
+      "Datos registrales"
+     ]
     }
    ],
    "en_boe": false,
@@ -211369,6 +211527,16 @@
       "Nombramientos",
       "Datos registrales"
      ]
+    },
+    {
+     "fecha": "2026-12-09",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28",
+     "num": 552969,
+     "actos": [
+      "Revocaciones",
+      "Nombramientos",
+      "Datos registrales"
+     ]
     }
    ],
    "en_boe": true,
@@ -212716,6 +212884,16 @@
      "num": 435925,
      "actos": [
       "Ceses/Dimisiones",
+      "Nombramientos",
+      "Datos registrales"
+     ]
+    },
+    {
+     "fecha": "2026-12-09",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28",
+     "num": 553314,
+     "actos": [
+      "Revocaciones",
       "Nombramientos",
       "Datos registrales"
      ]
@@ -222672,162 +222850,6 @@
    ],
    "en_boe": false,
    "grupo": "ACACIA POWER"
-  },
-  "FUSGAR ENERGY": {
-   "id": "FUSGAR ENERGY",
-   "nombres": [
-    "FUSGAR ENERGY SL"
-   ],
-   "nifs": [],
-   "domicilios": [
-    "C/ JUAN DE MENA 10 (MADRID)",
-    "C/ NANCLARES DE OCA 1, B (MADRID)"
-   ],
-   "actos_boe": [],
-   "borme": [
-    {
-     "fecha": "2024-04-30",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-84-28",
-     "num": 205022,
-     "actos": [
-      "Constitución",
-      "Declaración de unipersonalidad",
-      "Socio único",
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2024-09-26",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-186-28",
-     "num": 412773,
-     "actos": [
-      "Reducción de capital",
-      "Ampliación de capital",
-      "Otros conceptos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2024-10-15",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-199-28",
-     "num": 439167,
-     "actos": [
-      "Ampliación de capital",
-      "Modificaciones estatutarias",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2024-10-15",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-199-28",
-     "num": 439168,
-     "actos": [
-      "Pérdida del carácter de unipersonalidad",
-      "Ceses/Dimisiones",
-      "Nombramientos",
-      "Otros conceptos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2024-10-15",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-199-28",
-     "num": 439169,
-     "actos": [
-      "Modificaciones estatutarias",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2024-10-15",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-199-28",
-     "num": 439170,
-     "actos": [
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2024-12-02",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-232-28",
-     "num": 518906,
-     "actos": [
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2025-04-03",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-65-28",
-     "num": 158086,
-     "actos": [
-      "Ceses/Dimisiones",
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2025-04-03",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-65-28",
-     "num": 158087,
-     "actos": [
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2025-05-09",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-87-28",
-     "num": 208908,
-     "actos": [
-      "Cambio de domicilio social",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2025-08-07",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-149-28",
-     "num": 359714,
-     "actos": [
-      "Ceses/Dimisiones",
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2025-08-08",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-150-28",
-     "num": 362635,
-     "actos": [
-      "Revocaciones",
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2026-07-09",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-130-28",
-     "num": 324190,
-     "actos": [
-      "Ceses/Dimisiones",
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2026-09-02",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-169-28",
-     "num": 400922,
-     "actos": [
-      "Ceses/Dimisiones",
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    }
-   ],
-   "en_boe": false,
-   "grupo": "COSMO HIVE"
   },
   "FUSION BLANKET TECHNOLOGIES": {
    "id": "FUSION BLANKET TECHNOLOGIES",
@@ -234510,6 +234532,15 @@
       "Nombramientos",
       "Datos registrales"
      ]
+    },
+    {
+     "fecha": "2026-12-09",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-46",
+     "num": 553906,
+     "actos": [
+      "Reelecciones",
+      "Datos registrales"
+     ]
     }
    ],
    "en_boe": true,
@@ -241189,6 +241220,79 @@
    "borme": [],
    "en_boe": true,
    "grupo": "GR TURBON RENOVABLES"
+  },
+  "GRAN CANARIA BIOGAS": {
+   "id": "GRAN CANARIA BIOGAS",
+   "nombres": [
+    "GRAN CANARIA BIOGAS, SOCIEDAD LIMITADA(R.M. LAS PALMAS)"
+   ],
+   "nifs": [],
+   "domicilios": [
+    "C/ JOSE MANUEL MOTA S/N - ECOPARQUE GRAN CANARIA N (PALMAS DE GRAN CANARIA (LAS"
+   ],
+   "actos_boe": [],
+   "borme": [
+    {
+     "fecha": "2021-08-26",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2021-164-35",
+     "num": 397399,
+     "actos": [
+      "Constitución",
+      "Nombramientos",
+      "Datos registrales"
+     ]
+    },
+    {
+     "fecha": "2021-08-26",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2021-164-35",
+     "num": 397400,
+     "actos": [
+      "Nombramientos",
+      "Datos registrales"
+     ]
+    },
+    {
+     "fecha": "2021-10-19",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2021-201-35",
+     "num": 458677,
+     "actos": [
+      "Nombramientos",
+      "Datos registrales"
+     ]
+    },
+    {
+     "fecha": "2022-05-09",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-87-35",
+     "num": 205390,
+     "actos": [
+      "Revocaciones",
+      "Nombramientos",
+      "Datos registrales"
+     ]
+    },
+    {
+     "fecha": "2025-03-11",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-48-35",
+     "num": 116638,
+     "actos": [
+      "Revocaciones",
+      "Nombramientos",
+      "Datos registrales"
+     ]
+    },
+    {
+     "fecha": "2025-03-11",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-48-35",
+     "num": 116639,
+     "actos": [
+      "Ceses/Dimisiones",
+      "Nombramientos",
+      "Datos registrales"
+     ]
+    }
+   ],
+   "en_boe": false,
+   "grupo": "AYAGAURES MEDIO AMBIENTE"
   },
   "GRAN VIA SOLAR": {
    "id": "GRAN VIA SOLAR",
@@ -252975,6 +253079,15 @@
      "actos": [
       "Modificaciones estatutarias",
       "Cambio de domicilio social",
+      "Datos registrales"
+     ]
+    },
+    {
+     "fecha": "2026-12-09",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-41",
+     "num": 553671,
+     "actos": [
+      "Otros conceptos",
       "Datos registrales"
      ]
     }
@@ -270827,7 +270940,10 @@
     "BOE-B-2024-22981",
     "BOE-A-2025-22503",
     "BOE-B-2026-27431",
-    "BOE-A-2026-21858"
+    "BOE-A-2026-21858",
+    "BOE-A-2026-25904",
+    "BOE-A-2026-25905",
+    "BOE-A-2026-25908"
    ],
    "borme": [
     {
@@ -379842,7 +379958,8 @@
     "BOE-A-2026-9584",
     "BOE-A-2026-9585",
     "BOE-A-2026-10811",
-    "BOE-A-2026-10812"
+    "BOE-A-2026-10812",
+    "BOE-B-2026-40352"
    ],
    "borme": [
     {
@@ -410396,6 +410513,15 @@
      "fecha": "2025-06-19",
      "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-115-08",
      "num": 276208,
+     "actos": [
+      "Nombramientos",
+      "Datos registrales"
+     ]
+    },
+    {
+     "fecha": "2026-12-09",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-08",
+     "num": 552130,
      "actos": [
       "Nombramientos",
       "Datos registrales"
@@ -450181,6 +450307,56 @@
    "en_boe": false,
    "grupo": "3E RENEWABLE ENERGY SOFTWARE AND SERVICES IBERICA"
   },
+  "SMART FARM BIOGAS MADRID": {
+   "id": "SMART FARM BIOGAS MADRID",
+   "nombres": [
+    "SMART FARM BIOGAS MADRID SL"
+   ],
+   "nifs": [],
+   "domicilios": [],
+   "actos_boe": [],
+   "borme": [
+    {
+     "fecha": "2025-11-04",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-211-28",
+     "num": 483826,
+     "actos": [
+      "Pérdida del carácter de unipersonalidad",
+      "Datos registrales"
+     ]
+    },
+    {
+     "fecha": "2025-11-12",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28",
+     "num": 496117,
+     "actos": [
+      "Revocaciones",
+      "Nombramientos",
+      "Datos registrales"
+     ]
+    },
+    {
+     "fecha": "2026-06-03",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-104-28",
+     "num": 264566,
+     "actos": [
+      "Nombramientos",
+      "Datos registrales"
+     ]
+    },
+    {
+     "fecha": "2026-09-21",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-182-28",
+     "num": 422499,
+     "actos": [
+      "Nombramientos",
+      "Datos registrales"
+     ]
+    }
+   ],
+   "en_boe": false,
+   "grupo": "AYAGAURES MEDIO AMBIENTE"
+  },
   "SMARTENERGY GROUP AG": {
    "id": "SMARTENERGY GROUP AG",
    "nombres": [
@@ -455969,7 +456145,8 @@
     "BOE-A-2026-23495",
     "BOE-A-2026-23496",
     "BOE-A-2026-25715",
-    "BOE-A-2026-25716"
+    "BOE-A-2026-25716",
+    "BOE-A-2026-25914"
    ],
    "borme": [
     {
@@ -473921,6 +474098,16 @@
      "num": 478439,
      "actos": [
       "Fusión por absorción",
+      "Datos registrales"
+     ]
+    },
+    {
+     "fecha": "2026-12-09",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-33",
+     "num": 551867,
+     "actos": [
+      "Ceses/Dimisiones",
+      "Nombramientos",
       "Datos registrales"
      ]
     }
@@ -528730,7 +528917,7 @@
     "MAIA",
     "Maia"
    ],
-   "mw": 28.0,
+   "mw": 49.5,
    "tecnologias": [
     "eolica"
    ],
@@ -528990,10 +529177,16 @@
      "fecha": "2026-12-07",
      "acto": "desestimacion",
      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25713"
+    },
+    {
+     "id": "BOE-A-2026-25903",
+     "fecha": "2026-12-09",
+     "acto": "desestimacion",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25903"
     }
    ],
    "primera": "2021-10-26",
-   "ultima": "2026-12-07"
+   "ultima": "2026-12-09"
   },
   "VELA": {
    "id": "VELA",
@@ -530764,7 +530957,7 @@
    "nombres": [
     "Almendros II"
    ],
-   "mw": 32.009,
+   "mw": 27.83,
    "tecnologias": [
     "eolica",
     "fotovoltaica",
@@ -530774,7 +530967,8 @@
     "ENERGIAS RENOVABLES DE LA REGION DE MURCIA"
    ],
    "expedientes": [
-    "2021-039"
+    "2021-039",
+    "PEOL-FV-006"
    ],
    "acumulacion": true,
    "colectoras": [
@@ -530806,10 +531000,16 @@
      "fecha": "2024-02-21",
      "acto": "evaluacion_ambiental",
      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-3344"
+    },
+    {
+     "id": "BOE-A-2026-25907",
+     "fecha": "2026-12-09",
+     "acto": "desestimacion",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25907"
     }
    ],
    "primera": "2021-11-04",
-   "ultima": "2024-02-21"
+   "ultima": "2026-12-09"
   },
   "REVENTONES": {
    "id": "REVENTONES",
@@ -531559,10 +531759,22 @@
      "fecha": "2026-12-07",
      "acto": "desestimacion",
      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25713"
+    },
+    {
+     "id": "BOE-A-2026-25903",
+     "fecha": "2026-12-09",
+     "acto": "desestimacion",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25903"
+    },
+    {
+     "id": "BOE-A-2026-25910",
+     "fecha": "2026-12-09",
+     "acto": "desestimacion",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25910"
     }
    ],
    "primera": "2021-11-11",
-   "ultima": "2026-12-07"
+   "ultima": "2026-12-09"
   },
   "PROVIDENTIA": {
    "id": "PROVIDENTIA",
@@ -551002,7 +551214,7 @@
     "Agrupación Maira Gamma",
     "FV Agrupación Maira Gamma"
    ],
-   "mw": 140.127,
+   "mw": 44.998,
    "tecnologias": [
     "fotovoltaica",
     "eolica",
@@ -551020,7 +551232,8 @@
     "PFOT-438",
     "275/23",
     "PEOL-FV-236",
-    "PFOT-438-ALM"
+    "PFOT-438-ALM",
+    "RE-116496"
    ],
    "acumulacion": true,
    "colectoras": [
@@ -551186,10 +551399,16 @@
      "fecha": "2026-12-07",
      "acto": "autorizacion",
      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25716"
+    },
+    {
+     "id": "BOE-A-2026-25914",
+     "fecha": "2026-12-09",
+     "acto": "autorizacion",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25914"
     }
    ],
    "primera": "2022-12-23",
-   "ultima": "2026-12-07"
+   "ultima": "2026-12-09"
   },
   "CAPARACENA 400": {
    "id": "CAPARACENA 400",
@@ -574094,10 +574313,22 @@
      "fecha": "2026-12-07",
      "acto": "desestimacion",
      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25713"
+    },
+    {
+     "id": "BOE-A-2026-25903",
+     "fecha": "2026-12-09",
+     "acto": "desestimacion",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25903"
+    },
+    {
+     "id": "BOE-A-2026-25910",
+     "fecha": "2026-12-09",
+     "acto": "desestimacion",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25910"
     }
    ],
    "primera": "2023-12-11",
-   "ultima": "2026-12-07"
+   "ultima": "2026-12-09"
   },
   "FLORIN": {
    "id": "FLORIN",
@@ -574690,10 +574921,16 @@
      "fecha": "2023-12-18",
      "acto": "autorizacion",
      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-25623"
+    },
+    {
+     "id": "BOE-A-2026-25910",
+     "fecha": "2026-12-09",
+     "acto": "desestimacion",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25910"
     }
    ],
    "primera": "2023-12-18",
-   "ultima": "2023-12-18"
+   "ultima": "2026-12-09"
   },
   "MENKAR": {
    "id": "MENKAR",
@@ -577031,7 +577268,7 @@
    "nombres": [
     "San Lorenzo B"
    ],
-   "mw": 39.375,
+   "mw": 39.288,
    "tecnologias": [
     "eolica",
     "fotovoltaica",
@@ -577055,10 +577292,12 @@
     "Peñaflor de Hornija",
     "Torrelobatón",
     "Torrecilla de la Torre",
-    "San Pelayo"
+    "San Pelayo",
+    "Localidad"
    ],
    "provincias": [
-    "Valladolid"
+    "Valladolid",
+    "León"
    ],
    "actos": [
     {
@@ -577084,10 +577323,16 @@
      "fecha": "2026-05-19",
      "acto": "correccion",
      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-10811"
+    },
+    {
+     "id": "BOE-B-2026-40352",
+     "fecha": "2026-12-09",
+     "acto": "expropiacion",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40352"
     }
    ],
    "primera": "2024-01-23",
-   "ultima": "2026-05-19"
+   "ultima": "2026-12-09"
   },
   "HIB SAN LORENZO B": {
    "id": "HIB SAN LORENZO B",
@@ -605860,7 +606105,9 @@
     "FUE-2026-05021873"
    ],
    "acumulacion": false,
-   "colectoras": [],
+   "colectoras": [
+    "aubals|25"
+   ],
    "municipios": [
     "Garcia",
     "Móra la Nova",
@@ -605873,10 +606120,16 @@
      "fecha": "2026-04-17",
      "acto": "informacion_publica",
      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-11906"
+    },
+    {
+     "id": "BOE-B-2026-40375",
+     "fecha": "2026-12-09",
+     "acto": "autorizacion",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40375"
     }
    ],
    "primera": "2026-04-17",
-   "ultima": "2026-04-17"
+   "ultima": "2026-12-09"
   },
   "PB NAVEGANTES 33": {
    "id": "PB NAVEGANTES 33",
@@ -611999,11 +612252,14 @@
     "fotovoltaica"
    ],
    "titulares": [
-    "ENERGIA INAGOTABLE DE CANOPUS"
+    "ENERGIA INAGOTABLE DE CANOPUS",
+    "ENERGIA INAGOTABLE DE BATEN",
+    "ENERGIA INAGOTABLE DE BIANCA"
    ],
    "expedientes": [
     "PFOT-698",
-    "PFOT-696"
+    "PFOT-696",
+    "PFOT-697"
    ],
    "acumulacion": true,
    "colectoras": [
@@ -612021,10 +612277,22 @@
      "fecha": "2026-12-07",
      "acto": "desestimacion",
      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25714"
+    },
+    {
+     "id": "BOE-A-2026-25906",
+     "fecha": "2026-12-09",
+     "acto": "desestimacion",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25906"
+    },
+    {
+     "id": "BOE-A-2026-25909",
+     "fecha": "2026-12-09",
+     "acto": "desestimacion",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25909"
     }
    ],
    "primera": "2026-12-07",
-   "ultima": "2026-12-07"
+   "ultima": "2026-12-09"
   },
   "BIANCA": {
    "id": "BIANCA",
@@ -612036,11 +612304,14 @@
     "fotovoltaica"
    ],
    "titulares": [
-    "ENERGIA INAGOTABLE DE CANOPUS"
+    "ENERGIA INAGOTABLE DE CANOPUS",
+    "ENERGIA INAGOTABLE DE BATEN",
+    "ENERGIA INAGOTABLE DE BIANCA"
    ],
    "expedientes": [
     "PFOT-698",
-    "PFOT-696"
+    "PFOT-696",
+    "PFOT-697"
    ],
    "acumulacion": true,
    "colectoras": [
@@ -612058,10 +612329,22 @@
      "fecha": "2026-12-07",
      "acto": "desestimacion",
      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25714"
+    },
+    {
+     "id": "BOE-A-2026-25906",
+     "fecha": "2026-12-09",
+     "acto": "desestimacion",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25906"
+    },
+    {
+     "id": "BOE-A-2026-25909",
+     "fecha": "2026-12-09",
+     "acto": "desestimacion",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25909"
     }
    ],
    "primera": "2026-12-07",
-   "ultima": "2026-12-07"
+   "ultima": "2026-12-09"
   },
   "CANOPUS": {
    "id": "CANOPUS",
@@ -612073,11 +612356,14 @@
     "fotovoltaica"
    ],
    "titulares": [
-    "ENERGIA INAGOTABLE DE CANOPUS"
+    "ENERGIA INAGOTABLE DE CANOPUS",
+    "ENERGIA INAGOTABLE DE BATEN",
+    "ENERGIA INAGOTABLE DE BIANCA"
    ],
    "expedientes": [
     "PFOT-698",
-    "PFOT-696"
+    "PFOT-696",
+    "PFOT-697"
    ],
    "acumulacion": true,
    "colectoras": [
@@ -612095,10 +612381,128 @@
      "fecha": "2026-12-07",
      "acto": "desestimacion",
      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25714"
+    },
+    {
+     "id": "BOE-A-2026-25906",
+     "fecha": "2026-12-09",
+     "acto": "desestimacion",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25906"
+    },
+    {
+     "id": "BOE-A-2026-25909",
+     "fecha": "2026-12-09",
+     "acto": "desestimacion",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25909"
     }
    ],
    "primera": "2026-12-07",
-   "ultima": "2026-12-07"
+   "ultima": "2026-12-09"
+  },
+  "ALMENDRALES II": {
+   "id": "ALMENDRALES II",
+   "nombres": [
+    "Almendrales II"
+   ],
+   "mw": 50.4,
+   "tecnologias": [
+    "eolica"
+   ],
+   "titulares": [
+    "IBERDROLA RENOVABLES ARAGON"
+   ],
+   "expedientes": [
+    "PEOL-1034",
+    "PEOL-1033"
+   ],
+   "acumulacion": true,
+   "colectoras": [],
+   "municipios": [
+    "Fabara",
+    "Caspe"
+   ],
+   "provincias": [
+    "Zaragoza"
+   ],
+   "actos": [
+    {
+     "id": "BOE-A-2026-25904",
+     "fecha": "2026-12-09",
+     "acto": "desistimiento",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25904"
+    }
+   ],
+   "primera": "2026-12-09",
+   "ultima": "2026-12-09"
+  },
+  "ALMENDRALES III": {
+   "id": "ALMENDRALES III",
+   "nombres": [
+    "Almendrales III"
+   ],
+   "mw": 50.4,
+   "tecnologias": [
+    "eolica"
+   ],
+   "titulares": [
+    "IBERDROLA RENOVABLES ARAGON"
+   ],
+   "expedientes": [
+    "PEOL-1035",
+    "PEOL-1033"
+   ],
+   "acumulacion": true,
+   "colectoras": [],
+   "municipios": [
+    "Mequinenza"
+   ],
+   "provincias": [
+    "Zaragoza"
+   ],
+   "actos": [
+    {
+     "id": "BOE-A-2026-25905",
+     "fecha": "2026-12-09",
+     "acto": "desistimiento",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25905"
+    }
+   ],
+   "primera": "2026-12-09",
+   "ultima": "2026-12-09"
+  },
+  "ALMENDRALES I": {
+   "id": "ALMENDRALES I",
+   "nombres": [
+    "Almendrales I"
+   ],
+   "mw": 50.4,
+   "tecnologias": [
+    "eolica"
+   ],
+   "titulares": [
+    "IBERDROLA RENOVABLES ARAGON"
+   ],
+   "expedientes": [
+    "PEOL-1033"
+   ],
+   "acumulacion": true,
+   "colectoras": [],
+   "municipios": [
+    "Maella",
+    "Fabara"
+   ],
+   "provincias": [
+    "Zaragoza"
+   ],
+   "actos": [
+    {
+     "id": "BOE-A-2026-25908",
+     "fecha": "2026-12-09",
+     "acto": "desistimiento",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25908"
+    }
+   ],
+   "primera": "2026-12-09",
+   "ultima": "2026-12-09"
   }
  },
  "evidencias": [
@@ -620093,6 +620497,22 @@
    "detalle": "Revocaciones: Apoderado",
    "fecha": "2020-01-07",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-3-46"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-5b0b8a8c3d",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2025-03-11",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-48-35"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-5b0b8a8c3d",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Apo.Man.Soli",
+   "fecha": "2022-05-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-87-35"
   },
   {
    "tipo": "historico",
@@ -641682,6 +642102,14 @@
    "tipo": "historico",
    "a": "NEARCO RENOVABLES",
    "b": "ENERGIA INAGOTABLE DE BATEN",
+   "detalle": "Socio único: Socio único",
+   "fecha": "2020-03-30",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-62-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "NEARCO RENOVABLES",
+   "b": "ENERGIA INAGOTABLE DE BIANCA",
    "detalle": "Socio único: Socio único",
    "fecha": "2020-03-30",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-62-28"
@@ -739911,6 +740339,14 @@
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-62-28"
   },
   {
+   "tipo": "participa",
+   "a": "FERNANDO SOL",
+   "b": "ENERGIA INAGOTABLE DE BIANCA",
+   "detalle": "Adm. único",
+   "fecha": "2020-03-30",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-62-28"
+  },
+  {
    "tipo": "control",
    "a": "FERNANDO SOL",
    "b": "ENERGIA INAGOTABLE DE BOLIVIANITA",
@@ -777241,14 +777677,6 @@
   {
    "tipo": "persona",
    "a": "PF-2206959472",
-   "b": "FUSGAR ENERGY",
-   "detalle": "Apoderado solidario",
-   "fecha": "2025-04-03",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-65-28"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-2206959472",
    "b": "GLOBAL WINDU",
    "detalle": "Apoderado",
    "fecha": "2020-04-02",
@@ -777261,14 +777689,6 @@
    "detalle": "Apoderado solidario",
    "fecha": "2024-12-23",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-246-28"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-9c296f48c1",
-   "b": "FUSGAR ENERGY",
-   "detalle": "Apoderado solidario",
-   "fecha": "2024-12-02",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-232-28"
   },
   {
    "tipo": "persona",
@@ -783698,7 +784118,7 @@
    "tipo": "persona",
    "a": "PF-6a967e5b07",
    "b": "DESARROLLOS EOLICOS ANOIA I SEGARRA II",
-   "detalle": "Adm. mancomunado, Apoderado",
+   "detalle": "Adm. mancomunado, Apo.Man.Soli, Apoderado",
    "fecha": "2020-04-13",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-70-28"
   },
@@ -783714,7 +784134,7 @@
    "tipo": "persona",
    "a": "PF-6a967e5b07",
    "b": "DESARROLLOS EOLICOS TIVISSA I",
-   "detalle": "Apoderado",
+   "detalle": "Apo.Man.Soli, Apoderado",
    "fecha": "2021-11-16",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2021-219-28"
   },
@@ -783826,7 +784246,7 @@
    "tipo": "persona",
    "a": "PF-6a967e5b07",
    "b": "DESARROLLOS RENOVABLES RPG2",
-   "detalle": "Apoderado",
+   "detalle": "Apo.Man.Soli, Apoderado",
    "fecha": "2021-11-16",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2021-219-28"
   },
@@ -783834,7 +784254,7 @@
    "tipo": "persona",
    "a": "PF-6a967e5b07",
    "b": "DESARROLLOS RENOVABLES RPG6",
-   "detalle": "Adm. mancomunado, Apoderado",
+   "detalle": "Adm. mancomunado, Apo.Man.Soli, Apoderado",
    "fecha": "2021-03-31",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2021-61-28"
   },
@@ -783970,7 +784390,7 @@
    "tipo": "persona",
    "a": "PF-e7f75ea0fc",
    "b": "DESARROLLOS EOLICOS ANOIA I SEGARRA II",
-   "detalle": "Adm. mancomunado, Apoderado",
+   "detalle": "Adm. mancomunado, Apo.Man.Soli, Apoderado",
    "fecha": "2020-04-13",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-70-28"
   },
@@ -783986,7 +784406,7 @@
    "tipo": "persona",
    "a": "PF-e7f75ea0fc",
    "b": "DESARROLLOS EOLICOS TIVISSA I",
-   "detalle": "Apoderado",
+   "detalle": "Apo.Man.Soli, Apoderado",
    "fecha": "2021-11-16",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2021-219-28"
   },
@@ -784098,7 +784518,7 @@
    "tipo": "persona",
    "a": "PF-e7f75ea0fc",
    "b": "DESARROLLOS RENOVABLES RPG2",
-   "detalle": "Apoderado",
+   "detalle": "Apo.Man.Soli, Apoderado",
    "fecha": "2021-11-16",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2021-219-28"
   },
@@ -784106,7 +784526,7 @@
    "tipo": "persona",
    "a": "PF-e7f75ea0fc",
    "b": "DESARROLLOS RENOVABLES RPG6",
-   "detalle": "Adm. mancomunado, Apoderado",
+   "detalle": "Adm. mancomunado, Apo.Man.Soli, Apoderado",
    "fecha": "2021-03-31",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2021-61-28"
   },
@@ -784242,7 +784662,7 @@
    "tipo": "persona",
    "a": "PF-fcc2f81d69",
    "b": "DESARROLLOS EOLICOS ANOIA I SEGARRA II",
-   "detalle": "Adm. mancomunado, Apoderado",
+   "detalle": "Adm. mancomunado, Apo.Man.Soli, Apoderado",
    "fecha": "2020-04-13",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-70-28"
   },
@@ -784258,7 +784678,7 @@
    "tipo": "persona",
    "a": "PF-fcc2f81d69",
    "b": "DESARROLLOS EOLICOS TIVISSA I",
-   "detalle": "Apoderado",
+   "detalle": "Apo.Man.Soli, Apoderado",
    "fecha": "2021-11-16",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2021-219-28"
   },
@@ -784370,7 +784790,7 @@
    "tipo": "persona",
    "a": "PF-fcc2f81d69",
    "b": "DESARROLLOS RENOVABLES RPG2",
-   "detalle": "Apoderado",
+   "detalle": "Apo.Man.Soli, Apoderado",
    "fecha": "2021-11-16",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2021-219-28"
   },
@@ -784378,7 +784798,7 @@
    "tipo": "persona",
    "a": "PF-fcc2f81d69",
    "b": "DESARROLLOS RENOVABLES RPG6",
-   "detalle": "Adm. mancomunado, Apoderado",
+   "detalle": "Adm. mancomunado, Apo.Man.Soli, Apoderado",
    "fecha": "2021-03-31",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2021-61-28"
   },
@@ -800217,6 +800637,14 @@
   {
    "tipo": "participa",
    "a": "ENERGIA INAGOTABLE DE FURIA",
+   "b": "ENERGIA INAGOTABLE DE BIANCA",
+   "detalle": "Socio único",
+   "fecha": "2020-05-08",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-88-28"
+  },
+  {
+   "tipo": "participa",
+   "a": "ENERGIA INAGOTABLE DE FURIA",
    "b": "ENERGIA INAGOTABLE DE CANOPUS",
    "detalle": "Socio único",
    "fecha": "2020-05-08",
@@ -812111,20 +812539,100 @@
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-233-28"
   },
   {
+   "tipo": "historico",
+   "a": "PF-fe88ae86cb",
+   "b": "FRV DEVCO ENERGY",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-fe88ae86cb",
+   "b": "AQUILA SOLAR",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-fe88ae86cb",
+   "b": "AQUILA SOLAR",
+   "detalle": "Revocaciones: Apoderado solidario",
+   "fecha": "2026-12-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-fe88ae86cb",
+   "b": "AQUILA SOLAR",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-fe88ae86cb",
+   "b": "AQUILA SOLAR",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-fe88ae86cb",
+   "b": "FRV SEVILLA-ALCORES 1",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-fe88ae86cb",
+   "b": "FRV SEVILLA-ALCORES 1",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-fe88ae86cb",
+   "b": "FRV SOLAR HOLDINGS XVIII",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-fe88ae86cb",
+   "b": "FRV SOLAR HOLDINGS XVIII",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-fe88ae86cb",
+   "b": "FRV SOLAR HOLDINGS XVIII",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-fe88ae86cb",
+   "b": "FRV SOLAR HOLDINGS XVIII",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28"
+  },
+  {
    "tipo": "persona",
    "a": "PF-fe88ae86cb",
    "b": "ABSALON SOLAR",
    "detalle": "Apoderado, Apoderado mancomunado, Apoderado solidario",
    "fecha": "2021-06-21",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2021-116-28"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-fe88ae86cb",
-   "b": "AQUILA SOLAR",
-   "detalle": "Apoderado, Apoderado mancomunado, Apoderado solidario",
-   "fecha": "2021-06-10",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2021-109-28"
   },
   {
    "tipo": "persona",
@@ -812162,9 +812670,9 @@
    "tipo": "persona",
    "a": "PF-fe88ae86cb",
    "b": "FRV DEVCO ENERGY",
-   "detalle": "Apo.Man.Soli, Apoderado",
-   "fecha": "2022-05-13",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-91-28"
+   "detalle": "Apo.Man.Soli",
+   "fecha": "2025-01-22",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-14-28"
   },
   {
    "tipo": "persona",
@@ -812177,24 +812685,8 @@
   {
    "tipo": "persona",
    "a": "PF-fe88ae86cb",
-   "b": "FRV SEVILLA-ALCORES 1",
-   "detalle": "Apoderado",
-   "fecha": "2022-05-30",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-101-28"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-fe88ae86cb",
    "b": "FRV SOLAR HOLDINGS XIII",
    "detalle": "Adm. mancomunado, Apoderado",
-   "fecha": "2020-05-26",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-99-28"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-fe88ae86cb",
-   "b": "FRV SOLAR HOLDINGS XVIII",
-   "detalle": "Apoderado, Apoderado mancomunado",
    "fecha": "2020-05-26",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-99-28"
   },
@@ -816951,6 +817443,46 @@
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-156-41"
   },
   {
+   "tipo": "historico",
+   "a": "PF-33b911a116",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2022-05-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-87-35"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-33b911a116",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Revocaciones: Apoderado solidario",
+   "fecha": "2022-05-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-87-35"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-33b911a116",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2022-05-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-87-35"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-33b911a116",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-03-11",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-48-35"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-33b911a116",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-03-11",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-48-35"
+  },
+  {
    "tipo": "persona",
    "a": "PF-33b911a116",
    "b": "AYAGAURES MEDIO AMBIENTE",
@@ -816973,6 +817505,30 @@
    "detalle": "Apoderado solidario, Consejero, Consejero delegado mancomunado, Presidente",
    "fecha": "2024-08-29",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-166-35"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-33b911a116",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Apo.Man.Soli, Consejero",
+   "fecha": "2021-08-26",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2021-164-35"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-82ad34d466",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2022-05-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-87-35"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-82ad34d466",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-03-11",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-48-35"
   },
   {
    "tipo": "persona",
@@ -817008,6 +817564,14 @@
   },
   {
    "tipo": "persona",
+   "a": "PF-82ad34d466",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Apo.Man.Soli, Consejero",
+   "fecha": "2021-08-26",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2021-164-35"
+  },
+  {
+   "tipo": "persona",
    "a": "PF-db55677457",
    "b": "AYAGAURES MEDIO AMBIENTE",
    "detalle": "Consejero",
@@ -817037,6 +817601,22 @@
    "detalle": "Consejero",
    "fecha": "2025-10-29",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-207-35"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-85735db7ac",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2022-05-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-87-35"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-85735db7ac",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-03-11",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-48-35"
   },
   {
    "tipo": "persona",
@@ -817069,6 +817649,14 @@
    "detalle": "Apoderado solidario, Consejero delegado mancomunado",
    "fecha": "2025-10-29",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-207-35"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-85735db7ac",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Apo.Man.Soli",
+   "fecha": "2022-05-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-87-35"
   },
   {
    "tipo": "persona",
@@ -845045,6 +845633,54 @@
    "detalle": "Adm. mancomunado",
    "fecha": "2021-05-25",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2021-97-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-9a72e7a1d3",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2022-05-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-87-35"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-8deb97aa6a",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2022-05-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-87-35"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-a93a4e1c32",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2022-05-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-87-35"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-154fc7d678",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2022-05-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-87-35"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-544eb96a89",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2022-05-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-87-35"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-76bc948639",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2022-05-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-87-35"
   },
   {
    "tipo": "historico",
@@ -884303,6 +884939,366 @@
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-223-28"
   },
   {
+   "tipo": "historico",
+   "a": "PF-97025ffc18",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Revocaciones: Apoderado solidario",
+   "fecha": "2025-03-11",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-48-35"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-97025ffc18",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado solidario",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-97025ffc18",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado solidario",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-97025ffc18",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado solidario",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-97025ffc18",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Apo.Man.Soli",
+   "fecha": "2022-05-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-87-35"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-032f92fc21",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2022-05-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-87-35"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-9f84c6a1d5",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2022-05-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-87-35"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-aeeb2c33cc",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2022-05-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-87-35"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-aeeb2c33cc",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Revocaciones: Apoderado solidario",
+   "fecha": "2022-05-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-87-35"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-aeeb2c33cc",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2025-03-11",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-48-35"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-d3fdf09acf",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Revocaciones: Apoderado solidario",
+   "fecha": "2025-03-11",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-48-35"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-d3fdf09acf",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-d3fdf09acf",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado solidario",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-d3fdf09acf",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-d3fdf09acf",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Apo.Man.Soli",
+   "fecha": "2022-05-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-87-35"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-d3fdf09acf",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Apo.Man.Soli",
+   "fecha": "2026-09-21",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-182-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-3ed7d27d51",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Revocaciones: Apoderado solidario",
+   "fecha": "2022-05-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-87-35"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-3ed7d27d51",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2025-03-11",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-48-35"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-192ba7f72d",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2022-05-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-87-35"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-5453795263",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2022-05-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-87-35"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-92bad3c2f4",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-92bad3c2f4",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-92bad3c2f4",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-92bad3c2f4",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-12299d34ea",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-12299d34ea",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-12299d34ea",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-12299d34ea",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-12299d34ea",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-5126de7047",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-5126de7047",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-96c56680bd",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-1bfa852bb1",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-1bfa852bb1",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-98587aea66",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-98587aea66",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-c2a9e35a2d",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-c2a9e35a2d",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-578f6a7631",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-578f6a7631",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-a603aec06b",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-a603aec06b",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-f7eeb00b27",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-f7eeb00b27",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-f7eeb00b27",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
    "tipo": "persona",
    "a": "PF-a597ffc43c",
    "b": "UNIVERGY RENOVABLES ERIKA",
@@ -902360,6 +903356,22 @@
   },
   {
    "tipo": "historico",
+   "a": "PF-64d762ed13",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Revocaciones: Apoderado solidario",
+   "fecha": "2025-03-11",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-48-35"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-daa83f9866",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Revocaciones: Apoderado solidario",
+   "fecha": "2025-03-11",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-48-35"
+  },
+  {
+   "tipo": "historico",
    "a": "PF-418e7f1bf7",
    "b": "EXTRESOL 2",
    "detalle": "Revocaciones: Apoderado",
@@ -912440,6 +913452,38 @@
   },
   {
    "tipo": "historico",
+   "a": "PF-6b4c9f0444",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-6b4c9f0444",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Apoderado, Apoderado solidario",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-f2ef3cbd07",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-f2ef3cbd07",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Apoderado, Apoderado solidario",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
    "a": "PF-ca82263605",
    "b": "REDEXIS",
    "detalle": "Ceses/Dimisiones: Consejero",
@@ -912485,6 +913529,158 @@
    "detalle": "Con.Delegado, Consejero, Vicepresidente",
    "fecha": "2024-01-26",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-19-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-33dd4c7ed2",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2025-03-11",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-48-35"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-33dd4c7ed2",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-33dd4c7ed2",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-33dd4c7ed2",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-33dd4c7ed2",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-33dd4c7ed2",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-33dd4c7ed2",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-33dd4c7ed2",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-33dd4c7ed2",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Apo.Man.Soli",
+   "fecha": "2022-05-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-87-35"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-33dd4c7ed2",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Apo.Man.Soli",
+   "fecha": "2026-09-21",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-182-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-c7e5c8e4ca",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Ceses/Dimisiones: Consejero",
+   "fecha": "2025-03-11",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-48-35"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-c7e5c8e4ca",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Ceses/Dimisiones: Presidente",
+   "fecha": "2025-03-11",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-48-35"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-c7e5c8e4ca",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-c7e5c8e4ca",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-c7e5c8e4ca",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Apoderado mancomunado",
+   "fecha": "2021-10-19",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2021-201-35"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-c1dc846de5",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-c1dc846de5",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-c1dc846de5",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-c1dc846de5",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
   },
   {
    "tipo": "historico",
@@ -935567,17 +936763,89 @@
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-233-28"
   },
   {
-   "tipo": "persona",
+   "tipo": "historico",
    "a": "PF-15a8582c88",
-   "b": "DESARROLLOS EOLICOS ANOIA I SEGARRA I",
-   "detalle": "Apoderado, Apoderado mancomunado",
-   "fecha": "2021-11-16",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2021-219-28"
+   "b": "DESARROLLOS RENOVABLES RPG6",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-15a8582c88",
+   "b": "DESARROLLOS RENOVABLES RPG6",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-15a8582c88",
+   "b": "DESARROLLOS EOLICOS TIVISSA I",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-15a8582c88",
+   "b": "DESARROLLOS EOLICOS TIVISSA I",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-15a8582c88",
+   "b": "DESARROLLOS RENOVABLES RPG2",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-15a8582c88",
+   "b": "DESARROLLOS RENOVABLES RPG2",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-15a8582c88",
+   "b": "DESARROLLOS EOLICOS ANOIA I SEGARRA II",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-15a8582c88",
+   "b": "DESARROLLOS EOLICOS ANOIA I SEGARRA II",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-15a8582c88",
+   "b": "DESARROLLOS RENOVABLES RPG10",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-15a8582c88",
+   "b": "DESARROLLOS RENOVABLES RPG17",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28"
   },
   {
    "tipo": "persona",
    "a": "PF-15a8582c88",
-   "b": "DESARROLLOS EOLICOS ANOIA I SEGARRA II",
+   "b": "DESARROLLOS EOLICOS ANOIA I SEGARRA I",
    "detalle": "Apoderado, Apoderado mancomunado",
    "fecha": "2021-11-16",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2021-219-28"
@@ -935589,14 +936857,6 @@
    "detalle": "Apoderado, Apoderado mancomunado",
    "fecha": "2021-11-19",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2021-222-28"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-15a8582c88",
-   "b": "DESARROLLOS EOLICOS TIVISSA I",
-   "detalle": "Apoderado, Apoderado mancomunado",
-   "fecha": "2021-11-16",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2021-219-28"
   },
   {
    "tipo": "persona",
@@ -935621,14 +936881,6 @@
    "detalle": "Apoderado, Apoderado mancomunado",
    "fecha": "2021-11-17",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2021-220-28"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-15a8582c88",
-   "b": "DESARROLLOS RENOVABLES RPG10",
-   "detalle": "Apoderado mancomunado",
-   "fecha": "2022-12-27",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-244-28"
   },
   {
    "tipo": "persona",
@@ -935661,30 +936913,6 @@
    "detalle": "Apoderado mancomunado",
    "fecha": "2022-12-28",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-245-28"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-15a8582c88",
-   "b": "DESARROLLOS RENOVABLES RPG17",
-   "detalle": "Apoderado mancomunado",
-   "fecha": "2022-12-28",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-245-28"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-15a8582c88",
-   "b": "DESARROLLOS RENOVABLES RPG2",
-   "detalle": "Apoderado, Apoderado mancomunado",
-   "fecha": "2021-11-16",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2021-219-28"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-15a8582c88",
-   "b": "DESARROLLOS RENOVABLES RPG6",
-   "detalle": "Apoderado, Apoderado mancomunado",
-   "fecha": "2021-11-16",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2021-219-28"
   },
   {
    "tipo": "persona",
@@ -948653,6 +949881,14 @@
    "detalle": "Revocaciones: Apo.Man.Soli",
    "fecha": "2023-09-25",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2023-183-28"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-1dae3f1c37",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Apoderado, Apoderado solidario",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
   },
   {
    "tipo": "historico",
@@ -977224,6 +978460,14 @@
   },
   {
    "tipo": "historico",
+   "a": "PF-8f2bec8d19",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Ceses/Dimisiones: Consejero",
+   "fecha": "2025-03-11",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-48-35"
+  },
+  {
+   "tipo": "historico",
    "a": "PF-e0760fc3f7",
    "b": "HLS BONETE PV",
    "detalle": "Revocaciones: Apoderado solidario",
@@ -984696,6 +985940,54 @@
   },
   {
    "tipo": "historico",
+   "a": "PF-daaa6d68da",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2022-05-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-87-35"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-2d07207da2",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2022-05-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-87-35"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-2d07207da2",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Revocaciones: Apoderado solidario",
+   "fecha": "2022-05-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-87-35"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-2d07207da2",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-03-11",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-48-35"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-2d07207da2",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-03-11",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-48-35"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-2d07207da2",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Apo.Man.Soli",
+   "fecha": "2022-05-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-87-35"
+  },
+  {
+   "tipo": "historico",
    "a": "PF-d072edf3ae",
    "b": "GAZULES II SOLAR",
    "detalle": "Revocaciones: APOD.SOL/MAN",
@@ -988445,6 +989737,198 @@
    "detalle": "Revocaciones: Apoderado mancomunado",
    "fecha": "2026-11-20",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-223-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-a015824c20",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2025-03-11",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-48-35"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-a015824c20",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-a015824c20",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-a015824c20",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Apo.Man.Soli",
+   "fecha": "2022-05-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-87-35"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-a015824c20",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Apo.Man.Soli",
+   "fecha": "2026-09-21",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-182-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-db3b6492ff",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2025-03-11",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-48-35"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-db3b6492ff",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-db3b6492ff",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-db3b6492ff",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Apo.Man.Soli",
+   "fecha": "2022-05-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-87-35"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-db3b6492ff",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Apo.Man.Soli",
+   "fecha": "2026-09-21",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-182-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-ce202416f1",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2025-03-11",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-48-35"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-ce202416f1",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-ce202416f1",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-ce202416f1",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Apo.Man.Soli",
+   "fecha": "2022-05-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-87-35"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-ce202416f1",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Apo.Man.Soli",
+   "fecha": "2026-09-21",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-182-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-84b81dbf50",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2025-03-11",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-48-35"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-84b81dbf50",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-84b81dbf50",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-84b81dbf50",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Apo.Man.Soli",
+   "fecha": "2022-05-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-87-35"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-84b81dbf50",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Apo.Man.Soli",
+   "fecha": "2026-09-21",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-182-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-1f74a0e984",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-1f74a0e984",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-815caa347c",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-815caa347c",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
   },
   {
    "tipo": "historico",
@@ -996005,14 +997489,6 @@
    "detalle": "Apoderado solidario",
    "fecha": "2024-12-23",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-246-28"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-87ed919bec",
-   "b": "FUSGAR ENERGY",
-   "detalle": "Apoderado solidario",
-   "fecha": "2024-12-02",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-232-28"
   },
   {
    "tipo": "persona",
@@ -1017256,6 +1018732,94 @@
   },
   {
    "tipo": "historico",
+   "a": "PF-1fea5338c1",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2025-03-11",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-48-35"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-1fea5338c1",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-1fea5338c1",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-1fea5338c1",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Apo.Man.Soli",
+   "fecha": "2022-05-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-87-35"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-1fea5338c1",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Apo.Man.Soli",
+   "fecha": "2026-09-21",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-182-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-267cb42bfd",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2025-03-11",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-48-35"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-267cb42bfd",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-267cb42bfd",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-267cb42bfd",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Apo.Man.Soli",
+   "fecha": "2022-05-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-87-35"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-267cb42bfd",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Apo.Man.Soli",
+   "fecha": "2026-09-21",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-182-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-d0ced9d86c",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2025-03-11",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-48-35"
+  },
+  {
+   "tipo": "historico",
    "a": "PF-3be67c165d",
    "b": "ABDA ENERGIA",
    "detalle": "Revocaciones: Adm. único",
@@ -1026938,7 +1028502,7 @@
    "tipo": "persona",
    "a": "PF-de9b5731c1",
    "b": "DESARROLLOS EOLICOS ANOIA I SEGARRA II",
-   "detalle": "Apoderado mancomunado",
+   "detalle": "Apo.Man.Soli, Apoderado mancomunado",
    "fecha": "2022-07-04",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-126-28"
   },
@@ -1026954,7 +1028518,7 @@
    "tipo": "persona",
    "a": "PF-de9b5731c1",
    "b": "DESARROLLOS EOLICOS TIVISSA I",
-   "detalle": "Apoderado mancomunado",
+   "detalle": "Apo.Man.Soli, Apoderado mancomunado",
    "fecha": "2022-07-01",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-125-28"
   },
@@ -1027002,7 +1028566,7 @@
    "tipo": "persona",
    "a": "PF-de9b5731c1",
    "b": "DESARROLLOS RENOVABLES RPG10",
-   "detalle": "Apoderado mancomunado",
+   "detalle": "Apo.Man.Soli, Apoderado mancomunado",
    "fecha": "2022-12-27",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-244-28"
   },
@@ -1027058,7 +1028622,7 @@
    "tipo": "persona",
    "a": "PF-de9b5731c1",
    "b": "DESARROLLOS RENOVABLES RPG17",
-   "detalle": "Apoderado mancomunado",
+   "detalle": "Apo.Man.Soli, Apoderado mancomunado",
    "fecha": "2022-12-28",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-245-28"
   },
@@ -1027066,7 +1028630,7 @@
    "tipo": "persona",
    "a": "PF-de9b5731c1",
    "b": "DESARROLLOS RENOVABLES RPG2",
-   "detalle": "Apoderado mancomunado",
+   "detalle": "Apo.Man.Soli, Apoderado mancomunado",
    "fecha": "2022-07-01",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-125-28"
   },
@@ -1027074,7 +1028638,7 @@
    "tipo": "persona",
    "a": "PF-de9b5731c1",
    "b": "DESARROLLOS RENOVABLES RPG6",
-   "detalle": "Apoderado mancomunado",
+   "detalle": "Apo.Man.Soli, Apoderado mancomunado",
    "fecha": "2022-07-04",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-126-28"
   },
@@ -1040407,6 +1041971,14 @@
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2023-86-38"
   },
   {
+   "tipo": "persona",
+   "a": "PF-13322de638",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Apo.Man.Soli, Apoderado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
    "tipo": "control",
    "a": "BRO Y PIKY ENERGY",
    "b": "ATENEA ENERGY",
@@ -1046015,6 +1047587,14 @@
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-30-28"
   },
   {
+   "tipo": "persona",
+   "a": "PF-813320cdf5",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Apo.Man.Soli",
+   "fecha": "2026-09-21",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-182-28"
+  },
+  {
    "tipo": "historico",
    "a": "PF-5a53a868bd",
    "b": "ROBLASUN 2",
@@ -1046085,6 +1047665,14 @@
    "detalle": "Revocaciones: Apoderado",
    "fecha": "2025-02-13",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-30-28"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-09927fb028",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Apo.Man.Soli",
+   "fecha": "2026-09-21",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-182-28"
   },
   {
    "tipo": "historico",
@@ -1060319,6 +1061907,70 @@
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-245-48"
   },
   {
+   "tipo": "historico",
+   "a": "PF-4ef49ef101",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-4ef49ef101",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-4ef49ef101",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Apo.Man.Soli, Consejero",
+   "fecha": "2025-03-11",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-48-35"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-4ef49ef101",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Apo.Man.Soli",
+   "fecha": "2026-09-21",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-182-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-c15d681a53",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-c15d681a53",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-c15d681a53",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Apo.Man.Soli",
+   "fecha": "2025-03-11",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-48-35"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-c15d681a53",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Apo.Man.Soli",
+   "fecha": "2026-09-21",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-182-28"
+  },
+  {
    "tipo": "persona",
    "a": "PF-af97f6513a",
    "b": "AL-ANDALUS WIND POWER",
@@ -1060333,6 +1061985,14 @@
    "detalle": "Apoderado",
    "fecha": "2024-07-17",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-137-28"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-af97f6513a",
+   "b": "GRAN CANARIA BIOGAS",
+   "detalle": "Apo.Man.Soli",
+   "fecha": "2025-03-11",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-48-35"
   },
   {
    "tipo": "persona",
@@ -1062791,28 +1064451,12 @@
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-124-14"
   },
   {
-   "tipo": "historico",
-   "a": "PF-10168ffb18",
-   "b": "FUSGAR ENERGY",
-   "detalle": "Ceses/Dimisiones: Adm. único",
-   "fecha": "2024-10-15",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-199-28"
-  },
-  {
    "tipo": "persona",
    "a": "PF-10168ffb18",
    "b": "COSMO HIVE",
    "detalle": "Consejero",
    "fecha": "2024-11-28",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-230-50"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-10168ffb18",
-   "b": "FUSGAR ENERGY",
-   "detalle": "Consejero",
-   "fecha": "2024-10-15",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-199-28"
   },
   {
    "tipo": "persona",
@@ -1069469,6 +1071113,142 @@
    "detalle": "Apoderado",
    "fecha": "2023-03-23",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2023-57-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-5adf46a04f",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-f94ce741a6",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-f94ce741a6",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-f94ce741a6",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-f94ce741a6",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-df7025aef1",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-df7025aef1",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-df7025aef1",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-df7025aef1",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-77a710f6e4",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-77a710f6e4",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-77a710f6e4",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-77a710f6e4",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-f0c1cbd3b3",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-f0c1cbd3b3",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-f0c1cbd3b3",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-f0c1cbd3b3",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
   },
   {
    "tipo": "historico",
@@ -1148200,59 +1149980,11 @@
   },
   {
    "tipo": "persona",
-   "a": "PF-75259a36e1",
-   "b": "FUSGAR ENERGY",
-   "detalle": "Consejero",
-   "fecha": "2024-10-15",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-199-28"
-  },
-  {
-   "tipo": "persona",
    "a": "PF-7b66df6fab",
    "b": "COSMO HIVE",
    "detalle": "Consejero, Presidente",
    "fecha": "2024-11-28",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-230-50"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-7b66df6fab",
-   "b": "FUSGAR ENERGY",
-   "detalle": "Apoderado solidario, Consejero, Presidente",
-   "fecha": "2024-10-15",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-199-28"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-87a55268a7",
-   "b": "FUSGAR ENERGY",
-   "detalle": "Ceses/Dimisiones: Consejero",
-   "fecha": "2026-07-09",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-130-28"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-87a55268a7",
-   "b": "FUSGAR ENERGY",
-   "detalle": "Apoderado solidario",
-   "fecha": "2024-10-15",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-199-28"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-4f705979cc",
-   "b": "FUSGAR ENERGY",
-   "detalle": "Ceses/Dimisiones: Consejero",
-   "fecha": "2025-08-07",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-149-28"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-4f705979cc",
-   "b": "FUSGAR ENERGY",
-   "detalle": "Revocaciones: Apoderado solidario",
-   "fecha": "2025-08-08",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-150-28"
   },
   {
    "tipo": "historico",
@@ -1155149,6 +1156881,38 @@
    "detalle": "Apoderado",
    "fecha": "2024-12-03",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-233-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-24a4d1cc46",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-60aaa900b1",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-60aaa900b1",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-60aaa900b1",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Apo.Man.Soli",
+   "fecha": "2026-09-21",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-182-28"
   },
   {
    "tipo": "persona",
@@ -1162712,6 +1164476,30 @@
   },
   {
    "tipo": "historico",
+   "a": "PF-95cfe066cb",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apoderado solidario",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-95cfe066cb",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-95cfe066cb",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Apo.Man.Soli",
+   "fecha": "2026-09-21",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-182-28"
+  },
+  {
+   "tipo": "historico",
    "a": "PF-547e81c421",
    "b": "ROBLASUN 2",
    "detalle": "Revocaciones: Apoderado",
@@ -1165320,14 +1167108,6 @@
   },
   {
    "tipo": "persona",
-   "a": "PF-e467fcaae2",
-   "b": "FUSGAR ENERGY",
-   "detalle": "Apoderado solidario",
-   "fecha": "2025-04-03",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-65-28"
-  },
-  {
-   "tipo": "persona",
    "a": "PF-fd460c8f28",
    "b": "COSMO HIVE",
    "detalle": "Apoderado solidario",
@@ -1165336,27 +1167116,11 @@
   },
   {
    "tipo": "persona",
-   "a": "PF-fd460c8f28",
-   "b": "FUSGAR ENERGY",
-   "detalle": "Apoderado solidario",
-   "fecha": "2025-04-03",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-65-28"
-  },
-  {
-   "tipo": "persona",
    "a": "PF-994222f25d",
    "b": "COSMO HIVE",
    "detalle": "Apoderado solidario",
    "fecha": "2025-04-11",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-71-28"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-994222f25d",
-   "b": "FUSGAR ENERGY",
-   "detalle": "Apoderado solidario",
-   "fecha": "2025-04-03",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-65-28"
   },
   {
    "tipo": "historico",
@@ -1178879,14 +1180643,6 @@
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-149-28"
   },
   {
-   "tipo": "persona",
-   "a": "PF-8ee037e4fb",
-   "b": "FUSGAR ENERGY",
-   "detalle": "Apoderado solidario, Consejero",
-   "fecha": "2025-08-07",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-149-28"
-  },
-  {
    "tipo": "control",
    "a": "PXOG MUIRHILL LIMITED",
    "b": "TARBA ENERGIA",
@@ -1181311,6 +1183067,30 @@
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-210-28"
   },
   {
+   "tipo": "historico",
+   "a": "PF-f666f83547",
+   "b": "TOTALENERGIES CLIENTES",
+   "detalle": "Ceses/Dimisiones: Consejero",
+   "fecha": "2026-12-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-33"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-f666f83547",
+   "b": "TOTALENERGIES CLIENTES",
+   "detalle": "Ceses/Dimisiones: Presidente",
+   "fecha": "2026-12-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-33"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-f666f83547",
+   "b": "TOTALENERGIES CLIENTES",
+   "detalle": "Ceses/Dimisiones: Con.Delegado",
+   "fecha": "2026-12-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-33"
+  },
+  {
    "tipo": "persona",
    "a": "PF-f666f83547",
    "b": "ANDROMEDA SOLARBAY HP",
@@ -1181378,7 +1183158,7 @@
    "tipo": "persona",
    "a": "PF-f666f83547",
    "b": "TOTALENERGIES CLIENTES",
-   "detalle": "Apoderado mancomunado, Apoderado solidario, Con.Delegado, Consejero, Presidente",
+   "detalle": "Apoderado mancomunado, Apoderado solidario",
    "fecha": "2025-10-21",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-201-33"
   },
@@ -1181613,6 +1183393,14 @@
    "detalle": "Apoderado",
    "fecha": "2026-06-17",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-114-28"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-e6fc6c6b9f",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Apoderado, Apoderado solidario",
+   "fecha": "2025-11-12",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-216-28"
   },
   {
    "tipo": "historico",
@@ -1183095,17 +1184883,41 @@
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-233-28"
   },
   {
-   "tipo": "persona",
+   "tipo": "historico",
    "a": "PF-887d45589d",
-   "b": "ABSALON SOLAR",
-   "detalle": "Apoderado",
-   "fecha": "2025-11-28",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-228-28"
+   "b": "FRV DEVCO ENERGY",
+   "detalle": "Revocaciones: Apoderado solidario",
+   "fecha": "2026-12-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-887d45589d",
+   "b": "AQUILA SOLAR",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-887d45589d",
+   "b": "FRV SEVILLA-ALCORES 1",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-887d45589d",
+   "b": "FRV SOLAR HOLDINGS XVIII",
+   "detalle": "Revocaciones: Apoderado solidario",
+   "fecha": "2026-12-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28"
   },
   {
    "tipo": "persona",
    "a": "PF-887d45589d",
-   "b": "AQUILA SOLAR",
+   "b": "ABSALON SOLAR",
    "detalle": "Apoderado",
    "fecha": "2025-11-28",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-228-28"
@@ -1183125,14 +1184937,6 @@
    "detalle": "Sol",
    "fecha": "2025-12-05",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-233-28"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-887d45589d",
-   "b": "FRV SEVILLA-ALCORES 1",
-   "detalle": "Apoderado",
-   "fecha": "2025-12-11",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-236-28"
   },
   {
    "tipo": "persona",
@@ -1187776,6 +1189580,14 @@
   },
   {
    "tipo": "persona",
+   "a": "PF-905462f769",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Apo.Man.Soli",
+   "fecha": "2026-06-03",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-104-28"
+  },
+  {
+   "tipo": "persona",
    "a": "PF-a41969abd3",
    "b": "ATLANTICA ENERGIA SOSTENIBLE ESPANA",
    "detalle": "Apoderado mancomunado",
@@ -1190711,6 +1192523,14 @@
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-99-18"
   },
   {
+   "tipo": "persona",
+   "a": "PF-26ac194b82",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Apo.Man.Soli",
+   "fecha": "2026-09-21",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-182-28"
+  },
+  {
    "tipo": "control",
    "a": "ALTERNATIVAS RIOJANAS EOLICAS Y SOLARES SL UNIPERS",
    "b": "DESARROLLO PROYECTO FOTOVOLTAICO VIII",
@@ -1191149,6 +1192969,14 @@
    "detalle": "Apoderado mancomunado",
    "fecha": "2026-06-11",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-110-28"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-b990690196",
+   "b": "SMART FARM BIOGAS MADRID",
+   "detalle": "Apo.Man.Soli",
+   "fecha": "2026-09-21",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-182-28"
   },
   {
    "tipo": "persona",
@@ -1193277,14 +1195105,6 @@
    "detalle": "Adm. solidario",
    "fecha": "2026-07-07",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-128-28"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-8ac4d87a3c",
-   "b": "FUSGAR ENERGY",
-   "detalle": "Consejero",
-   "fecha": "2026-07-09",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-130-28"
   },
   {
    "tipo": "persona",
@@ -1195672,22 +1197492,6 @@
   },
   {
    "tipo": "persona",
-   "a": "PF-aaa2275b51",
-   "b": "FUSGAR ENERGY",
-   "detalle": "Representante",
-   "fecha": "2026-09-02",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-169-28"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-3f50c28f47",
-   "b": "FUSGAR ENERGY",
-   "detalle": "Representante",
-   "fecha": "2026-09-02",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-169-28"
-  },
-  {
-   "tipo": "persona",
    "a": "PF-475a4ce40e",
    "b": "BOMBARDA SOLAR",
    "detalle": "Apoderado",
@@ -1197001,6 +1198805,14 @@
   {
    "tipo": "persona",
    "a": "PF-e8ccabc7e3",
+   "b": "AQUILA SOLAR",
+   "detalle": "Apoderado solidario",
+   "fecha": "2026-12-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-e8ccabc7e3",
    "b": "AUREA SOLAR",
    "detalle": "Apoderado solidario",
    "fecha": "2026-12-01",
@@ -1197045,6 +1198857,14 @@
    "detalle": "Apoderado",
    "fecha": "2026-12-04",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-233-28"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-e8ccabc7e3",
+   "b": "FRV DEVCO ENERGY",
+   "detalle": "Apoderado solidario",
+   "fecha": "2026-12-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28"
   },
   {
    "tipo": "persona",
@@ -1197097,6 +1198917,14 @@
   {
    "tipo": "persona",
    "a": "PF-e8ccabc7e3",
+   "b": "FRV SEVILLA-ALCORES 1",
+   "detalle": "Apoderado solidario",
+   "fecha": "2026-12-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-e8ccabc7e3",
    "b": "FRV SOLAR HOLDINGS 24",
    "detalle": "Apoderado solidario",
    "fecha": "2026-11-30",
@@ -1197141,6 +1198969,14 @@
    "detalle": "Apoderado solidario",
    "fecha": "2026-12-01",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-230-28"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-e8ccabc7e3",
+   "b": "FRV SOLAR HOLDINGS XVIII",
+   "detalle": "Apoderado",
+   "fecha": "2026-12-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28"
   },
   {
    "tipo": "persona",
@@ -1197217,6 +1199053,14 @@
   {
    "tipo": "persona",
    "a": "PF-4e35d845e1",
+   "b": "AQUILA SOLAR",
+   "detalle": "Apoderado solidario",
+   "fecha": "2026-12-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-4e35d845e1",
    "b": "AUREA SOLAR",
    "detalle": "Apoderado solidario",
    "fecha": "2026-12-01",
@@ -1197261,6 +1199105,14 @@
    "detalle": "Apoderado",
    "fecha": "2026-12-04",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-233-28"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-4e35d845e1",
+   "b": "FRV DEVCO ENERGY",
+   "detalle": "Apoderado solidario",
+   "fecha": "2026-12-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28"
   },
   {
    "tipo": "persona",
@@ -1197313,6 +1199165,14 @@
   {
    "tipo": "persona",
    "a": "PF-4e35d845e1",
+   "b": "FRV SEVILLA-ALCORES 1",
+   "detalle": "Apoderado solidario",
+   "fecha": "2026-12-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-4e35d845e1",
    "b": "FRV SOLAR HOLDINGS 24",
    "detalle": "Apoderado solidario",
    "fecha": "2026-11-30",
@@ -1197357,6 +1199217,14 @@
    "detalle": "Apoderado solidario",
    "fecha": "2026-12-01",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-230-28"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-4e35d845e1",
+   "b": "FRV SOLAR HOLDINGS XVIII",
+   "detalle": "Apoderado",
+   "fecha": "2026-12-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28"
   },
   {
    "tipo": "persona",
@@ -1197473,6 +1199341,22 @@
   {
    "tipo": "persona",
    "a": "PF-17a36a0b7f",
+   "b": "DESARROLLOS EOLICOS ANOIA I SEGARRA II",
+   "detalle": "Apo.Man.Soli",
+   "fecha": "2026-12-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-17a36a0b7f",
+   "b": "DESARROLLOS EOLICOS TIVISSA I",
+   "detalle": "Apo.Man.Soli",
+   "fecha": "2026-12-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-17a36a0b7f",
    "b": "DESARROLLOS EOLICOS TIVISSA V",
    "detalle": "Apo.Man.Soli",
    "fecha": "2026-12-04",
@@ -1197489,6 +1199373,14 @@
   {
    "tipo": "persona",
    "a": "PF-17a36a0b7f",
+   "b": "DESARROLLOS RENOVABLES RPG10",
+   "detalle": "Apo.Man.Soli",
+   "fecha": "2026-12-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-17a36a0b7f",
    "b": "DESARROLLOS RENOVABLES RPG15",
    "detalle": "Apo.Man.Soli",
    "fecha": "2026-12-04",
@@ -1197501,6 +1199393,30 @@
    "detalle": "Apo.Man.Soli",
    "fecha": "2026-12-04",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-233-28"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-17a36a0b7f",
+   "b": "DESARROLLOS RENOVABLES RPG17",
+   "detalle": "Apo.Man.Soli",
+   "fecha": "2026-12-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-17a36a0b7f",
+   "b": "DESARROLLOS RENOVABLES RPG2",
+   "detalle": "Apo.Man.Soli",
+   "fecha": "2026-12-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-17a36a0b7f",
+   "b": "DESARROLLOS RENOVABLES RPG6",
+   "detalle": "Apo.Man.Soli",
+   "fecha": "2026-12-09",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-28"
   },
   {
    "tipo": "domicilio",
@@ -1208916,21 +1210832,6 @@
   },
   {
    "tipo": "conjunta",
-   "id": "ARENA GREEN POWER REN 204",
-   "sociedades": 2
-  },
-  {
-   "tipo": "conjunta",
-   "id": "ARENA GREEN POWER REN 205",
-   "sociedades": 2
-  },
-  {
-   "tipo": "conjunta",
-   "id": "ARENA GREEN POWER REN 206",
-   "sociedades": 2
-  },
-  {
-   "tipo": "conjunta",
    "id": "ARENA GREEN POWER REN 21",
    "sociedades": 2
   },
@@ -1211167,6 +1213068,11 @@
   {
    "tipo": "conjunta",
    "id": "BUDERM FOREST PARK",
+   "sociedades": 2
+  },
+  {
+   "tipo": "conjunta",
+   "id": "BUDORES ENERGIA",
    "sociedades": 2
   },
   {
@@ -1217607,6 +1219513,11 @@
   {
    "tipo": "conjunta",
    "id": "GRUPO ALUMBRA ENERGIA",
+   "sociedades": 3
+  },
+  {
+   "tipo": "conjunta",
+   "id": "GRUPO CIVENTIA SCR-PYME",
    "sociedades": 3
   },
   {
@@ -1226102,12 +1228013,12 @@
   {
    "tipo": "persona",
    "id": "PF-0a6614fb6c",
-   "sociedades": 294
+   "sociedades": 295
   },
   {
    "tipo": "sociedad",
    "id": "IGNIS EQUITY HOLDINGS",
-   "sociedades": 192
+   "sociedades": 193
   },
   {
    "tipo": "sociedad",
@@ -1227482,12 +1229393,12 @@
   {
    "tipo": "sociedad",
    "id": "INTI-ENERGY",
-   "sociedades": 3
+   "sociedades": 4
   },
   {
    "tipo": "persona",
    "id": "PF-f3b3ad2987",
-   "sociedades": 149
+   "sociedades": 150
   },
   {
    "tipo": "persona",
@@ -1227557,7 +1229468,7 @@
   {
    "tipo": "sociedad",
    "id": "ARENA GREEN POWER",
-   "sociedades": 323
+   "sociedades": 320
   },
   {
    "tipo": "sociedad",
@@ -1229561,12 +1231472,12 @@
   },
   {
    "tipo": "domicilio",
-   "id": "calle Ribera del Loira, 28, 28042, Madrid",
+   "id": "C/ Ribera del Loira, 60, 28042 Madrid",
    "sociedades": 9
   },
   {
    "tipo": "domicilio",
-   "id": "C/ Ribera del Loira, 60, 28042 Madrid",
+   "id": "calle Ribera del Loira, 28, 28042, Madrid",
    "sociedades": 9
   },
   {
@@ -1229631,13 +1231542,13 @@
   },
   {
    "tipo": "domicilio",
-   "id": "Paseo de la Castellana 259 D, planta 46, Torre Espacio, 28046 Madrid",
-   "sociedades": 16
+   "id": "Paseo de la Castellana 91, planta 11, 28046 Madrid",
+   "sociedades": 23
   },
   {
    "tipo": "domicilio",
-   "id": "Paseo de la Castellana 91, planta 11, 28046 Madrid",
-   "sociedades": 23
+   "id": "Paseo de la Castellana 259 D, planta 46, Torre Espacio, 28046 Madrid",
+   "sociedades": 16
   },
   {
    "tipo": "domicilio",
@@ -1229666,11 +1231577,6 @@
   },
   {
    "tipo": "domicilio",
-   "id": "AVDA DE LA CONSTITUCION 34 1 - IZQUIERDA, CP 41001 (SEVILLA)",
-   "sociedades": 14
-  },
-  {
-   "tipo": "domicilio",
    "id": "C/ RIOJA 25 1 - IZQUIERDA, CODIGO POSTAL 41001 (SEVILLA)",
    "sociedades": 95
   },
@@ -1229681,13 +1231587,18 @@
   },
   {
    "tipo": "domicilio",
-   "id": "PASEO DE LAS DELICIAS 3 4º I - CP 41001 (SEVILLA)",
-   "sociedades": 15
+   "id": "PASEO DELICIAS 1 - CP 41001 (SEVILLA)",
+   "sociedades": 13
   },
   {
    "tipo": "domicilio",
-   "id": "PASEO DELICIAS 1 - CP 41001 (SEVILLA)",
-   "sociedades": 13
+   "id": "AVDA DE LA CONSTITUCION 34 1 - IZQUIERDA, CP 41001 (SEVILLA)",
+   "sociedades": 14
+  },
+  {
+   "tipo": "domicilio",
+   "id": "PASEO DE LAS DELICIAS 3 4º I - CP 41001 (SEVILLA)",
+   "sociedades": 15
   },
   {
    "tipo": "domicilio",
@@ -1229701,13 +1231612,13 @@
   },
   {
    "tipo": "domicilio",
-   "id": "AVDA REPUBLICA ARGENTINA 9 1º D - CP 41011 (SEVILLA)",
-   "sociedades": 26
+   "id": "AVDA REPUBLICA ARGENTINA 24 4 A - CP 41011 (SEVILLA)",
+   "sociedades": 18
   },
   {
    "tipo": "domicilio",
-   "id": "AVDA REPUBLICA ARGENTINA 24 4 A - CP 41011 (SEVILLA)",
-   "sociedades": 18
+   "id": "AVDA REPUBLICA ARGENTINA 9 1º D - CP 41011 (SEVILLA)",
+   "sociedades": 26
   },
   {
    "tipo": "domicilio",
@@ -1229736,13 +1231647,13 @@
   },
   {
    "tipo": "domicilio",
-   "id": "C/ IRLANDA ( 13 - EDIFICIO CHAPARREJO, 41500ALCALA DE GUADAIRA)",
-   "sociedades": 22
+   "id": "C/ ESPALDILLAS DOS 6 - CP 41500 (ALCALA DE GUADAIRA)",
+   "sociedades": 19
   },
   {
    "tipo": "domicilio",
-   "id": "C/ ESPALDILLAS DOS 6 - CP 41500 (ALCALA DE GUADAIRA)",
-   "sociedades": 19
+   "id": "C/ IRLANDA ( 13 - EDIFICIO CHAPARREJO, 41500ALCALA DE GUADAIRA)",
+   "sociedades": 22
   },
   {
    "tipo": "domicilio",
@@ -1229791,11 +1231702,6 @@
   },
   {
    "tipo": "domicilio",
-   "id": "C/ MARQUES DE MOLINS, 13 1º d 02001 (ALBACETE)",
-   "sociedades": 16
-  },
-  {
-   "tipo": "domicilio",
    "id": "C/ MARQUES DE MOLINS, 2 3º iz 02001 (ALBACETE)",
    "sociedades": 17
   },
@@ -1229806,13 +1231712,18 @@
   },
   {
    "tipo": "domicilio",
+   "id": "C/ MUELLE, 10 entreplanta dere 02001 (ALBACETE)",
+   "sociedades": 15
+  },
+  {
+   "tipo": "domicilio",
    "id": "PSAJE LODARES, 3 2º dere 02001 (ALBACETE)",
    "sociedades": 9
   },
   {
    "tipo": "domicilio",
-   "id": "C/ MUELLE, 10 entreplanta dere 02001 (ALBACETE)",
-   "sociedades": 15
+   "id": "C/ MARQUES DE MOLINS, 13 1º d 02001 (ALBACETE)",
+   "sociedades": 16
   },
   {
    "tipo": "domicilio",
