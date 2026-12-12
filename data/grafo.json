@@ -2,7 +2,7 @@
  "generado": "2026-12-12",
  "umbral_mw": 50.0,
  "resumen": {
-  "actos_boe": 5537,
+  "actos_boe": 5541,
   "inscripciones_borme": 151096,
   "sociedades": 6691,
   "instalaciones": 2098,
@@ -164,7 +164,7 @@
     "Valladolid"
    ],
    "desde": "2023-03-15",
-   "hasta": "2026-12-09",
+   "hasta": "2026-12-12",
    "relacion": [
     "misma subestación colectora",
     "mismo anuncio",
@@ -2645,7 +2645,7 @@
     "Zaragoza"
    ],
    "desde": "2018-12-28",
-   "hasta": "2026-12-10",
+   "hasta": "2026-12-12",
    "relacion": [
     "misma subestación colectora",
     "mismo anuncio",
@@ -12134,7 +12134,6 @@
     "ASTURIAS ECO ENERGIAS",
     "AULIVER SOLAR",
     "AUSTRALIS ENERGIAS",
-    "AVILA ECO ENERGIAS",
     "AXIMA SERVICIOS ENERGETICOS EUSKADI",
     "BELLINGEN INVEST",
     "BENILDE SOLAR",
@@ -12969,6 +12968,38 @@
    ]
   },
   {
+   "id": "G-AVILA-ECO-ENERGIAS",
+   "sociedades": [
+    "AVILA ECO ENERGIAS",
+    "CROWIND",
+    "ENERGIA DE RIANSARES",
+    "ENERGIAS NATURALES MOLINOS DE CASTILLA",
+    "EOLIA WINDCO",
+    "EOLICA DE CARABUENA",
+    "EOLICA DE MEDINACELI",
+    "EXPLOTACIONES EOLICAS SIERRA DE ALCARAZ",
+    "FERGO GALICIA VENTO -P E MONDONEDO",
+    "INICIATIVAS EOLICAS DE ALPERA",
+    "LURIA DE ENERGIAS",
+    "PARC EOLIC SANT ANTONI",
+    "PARQUE EOLICO ALENTISQUE",
+    "PARQUE EOLICO CERRO OLIVA",
+    "PARQUE EOLICO MADRIDEJOS",
+    "SISTEMAS ENERGETICOS FUERTEVENTURA",
+    "TARRACO EOLICA LES GARRIGUES",
+    "TARRACO EOLICA LES GARRIGUES DOS",
+    "TARRACO EOLICA-ASCO",
+    "WIGEP ANDALUCIA"
+   ],
+   "en_boe": [
+    "EOLICA DE MEDINACELI",
+    "PARC EOLIC SANT ANTONI",
+    "PARQUE EOLICO ALENTISQUE",
+    "TARRACO EOLICA LES GARRIGUES",
+    "WIGEP ANDALUCIA"
+   ]
+  },
+  {
    "id": "G-ALDEBARAN-SERVICIOS-DE-MANTENIMIENTO-EOL",
    "sociedades": [
     "ALDEBARAN SERVICIOS DE MANTENIMIENTO EOLICO",
@@ -12997,37 +13028,6 @@
     "ICTIO SOLAR ORION",
     "NAVABUENA SOLAR",
     "SISTEMAS FOTOVOLTAICO DE LEVANTE"
-   ]
-  },
-  {
-   "id": "G-CROWIND",
-   "sociedades": [
-    "CROWIND",
-    "ENERGIA DE RIANSARES",
-    "ENERGIAS NATURALES MOLINOS DE CASTILLA",
-    "EOLIA WINDCO",
-    "EOLICA DE CARABUENA",
-    "EOLICA DE MEDINACELI",
-    "EXPLOTACIONES EOLICAS SIERRA DE ALCARAZ",
-    "FERGO GALICIA VENTO -P E MONDONEDO",
-    "INICIATIVAS EOLICAS DE ALPERA",
-    "LURIA DE ENERGIAS",
-    "PARC EOLIC SANT ANTONI",
-    "PARQUE EOLICO ALENTISQUE",
-    "PARQUE EOLICO CERRO OLIVA",
-    "PARQUE EOLICO MADRIDEJOS",
-    "SISTEMAS ENERGETICOS FUERTEVENTURA",
-    "TARRACO EOLICA LES GARRIGUES",
-    "TARRACO EOLICA LES GARRIGUES DOS",
-    "TARRACO EOLICA-ASCO",
-    "WIGEP ANDALUCIA"
-   ],
-   "en_boe": [
-    "EOLICA DE MEDINACELI",
-    "PARC EOLIC SANT ANTONI",
-    "PARQUE EOLICO ALENTISQUE",
-    "TARRACO EOLICA LES GARRIGUES",
-    "WIGEP ANDALUCIA"
    ]
   },
   {
@@ -14878,6 +14878,7 @@
     "FV CUEVA DEL DUQUE LORCA",
     "GLOBAL TRADE WIND",
     "HENBURY ASSET MANAGEMENT",
+    "IBERICA RENOVABLES",
     "PERFECTA GESTION",
     "POKOK DIRECTORSHIP",
     "PV SUNSHINE FOR TORRE PACHECO",
@@ -17134,21 +17135,6 @@
    ]
   },
   {
-   "id": "G-COSMO-HIVE",
-   "sociedades": [
-    "COSMO HIVE",
-    "FUSGAR ENERGY",
-    "GLOBAL WINDU",
-    "KAWANHEE VI",
-    "LAMARQUES-AZ",
-    "LAMARQUESAIV",
-    "SPAWER 98"
-   ],
-   "en_boe": [
-    "COSMO HIVE"
-   ]
-  },
-  {
    "id": "G-ENERPARC-SOLAR-INVEST-223",
    "sociedades": [
     "ENERPARC SOLAR INVEST 223",
@@ -17248,6 +17234,20 @@
    ],
    "en_boe": [
     "NICEWIND PARTNERS"
+   ]
+  },
+  {
+   "id": "G-COSMO-HIVE",
+   "sociedades": [
+    "COSMO HIVE",
+    "GLOBAL WINDU",
+    "KAWANHEE VI",
+    "LAMARQUES-AZ",
+    "LAMARQUESAIV",
+    "SPAWER 98"
+   ],
+   "en_boe": [
+    "COSMO HIVE"
    ]
   },
   {
@@ -51926,7 +51926,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "ALBACETE ECO ENERGIAS"
+   "grupo": "AVILA ECO ENERGIAS"
   },
   "AVINTIA ENERGIA": {
    "id": "AVINTIA ENERGIA",
@@ -53886,7 +53886,8 @@
     "BOE-B-2023-10072",
     "BOE-A-2024-18706",
     "BOE-A-2024-26677",
-    "BOE-B-2026-22307"
+    "BOE-B-2026-22307",
+    "BOE-A-2026-26161"
    ],
    "borme": [
     {
@@ -98048,7 +98049,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "CROWIND"
+   "grupo": "AVILA ECO ENERGIAS"
   },
   "CRUCERO SOLAR": {
    "id": "CRUCERO SOLAR",
@@ -143683,7 +143684,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "CROWIND"
+   "grupo": "AVILA ECO ENERGIAS"
   },
   "ENERGIA DE SURIA": {
    "id": "ENERGIA DE SURIA",
@@ -156106,7 +156107,8 @@
    "domicilios": [],
    "actos_boe": [
     "BOE-A-2023-19639",
-    "BOE-A-2023-25270"
+    "BOE-A-2023-25270",
+    "BOE-A-2026-26162"
    ],
    "borme": [
     {
@@ -158544,7 +158546,8 @@
    "nifs": [],
    "domicilios": [],
    "actos_boe": [
-    "BOE-A-2023-25274"
+    "BOE-A-2023-25274",
+    "BOE-A-2026-26163"
    ],
    "borme": [
     {
@@ -168269,7 +168272,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "CROWIND"
+   "grupo": "AVILA ECO ENERGIAS"
   },
   "ENERGIAS RENOVABLES AGUIMES": {
    "id": "ENERGIAS RENOVABLES AGUIMES",
@@ -185074,7 +185077,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "CROWIND"
+   "grupo": "AVILA ECO ENERGIAS"
   },
   "EOLICA AIRCAN": {
    "id": "EOLICA AIRCAN",
@@ -185422,7 +185425,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "CROWIND"
+   "grupo": "AVILA ECO ENERGIAS"
   },
   "EOLICA DE CASTIL DE TIERRA": {
    "id": "EOLICA DE CASTIL DE TIERRA",
@@ -185639,7 +185642,7 @@
     }
    ],
    "en_boe": true,
-   "grupo": "CROWIND"
+   "grupo": "AVILA ECO ENERGIAS"
   },
   "EOLICA DE RADONA": {
    "id": "EOLICA DE RADONA",
@@ -199883,7 +199886,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "CROWIND"
+   "grupo": "AVILA ECO ENERGIAS"
   },
   "EXPLOTACIONES EOLICAS SIERRA DE UTRERA": {
    "id": "EXPLOTACIONES EOLICAS SIERRA DE UTRERA",
@@ -203256,7 +203259,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "CROWIND"
+   "grupo": "AVILA ECO ENERGIAS"
   },
   "FERNANDO SOL": {
    "id": "FERNANDO SOL",
@@ -224632,162 +224635,6 @@
    ],
    "en_boe": false,
    "grupo": "ACACIA POWER"
-  },
-  "FUSGAR ENERGY": {
-   "id": "FUSGAR ENERGY",
-   "nombres": [
-    "FUSGAR ENERGY SL"
-   ],
-   "nifs": [],
-   "domicilios": [
-    "C/ JUAN DE MENA 10 (MADRID)",
-    "C/ NANCLARES DE OCA 1, B (MADRID)"
-   ],
-   "actos_boe": [],
-   "borme": [
-    {
-     "fecha": "2024-04-30",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-84-28",
-     "num": 205022,
-     "actos": [
-      "Constitución",
-      "Declaración de unipersonalidad",
-      "Socio único",
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2024-09-26",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-186-28",
-     "num": 412773,
-     "actos": [
-      "Reducción de capital",
-      "Ampliación de capital",
-      "Otros conceptos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2024-10-15",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-199-28",
-     "num": 439167,
-     "actos": [
-      "Ampliación de capital",
-      "Modificaciones estatutarias",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2024-10-15",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-199-28",
-     "num": 439168,
-     "actos": [
-      "Pérdida del carácter de unipersonalidad",
-      "Ceses/Dimisiones",
-      "Nombramientos",
-      "Otros conceptos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2024-10-15",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-199-28",
-     "num": 439169,
-     "actos": [
-      "Modificaciones estatutarias",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2024-10-15",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-199-28",
-     "num": 439170,
-     "actos": [
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2024-12-02",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-232-28",
-     "num": 518906,
-     "actos": [
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2025-04-03",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-65-28",
-     "num": 158086,
-     "actos": [
-      "Ceses/Dimisiones",
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2025-04-03",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-65-28",
-     "num": 158087,
-     "actos": [
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2025-05-09",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-87-28",
-     "num": 208908,
-     "actos": [
-      "Cambio de domicilio social",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2025-08-07",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-149-28",
-     "num": 359714,
-     "actos": [
-      "Ceses/Dimisiones",
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2025-08-08",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-150-28",
-     "num": 362635,
-     "actos": [
-      "Revocaciones",
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2026-07-09",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-130-28",
-     "num": 324190,
-     "actos": [
-      "Ceses/Dimisiones",
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2026-09-02",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-169-28",
-     "num": 400922,
-     "actos": [
-      "Ceses/Dimisiones",
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    }
-   ],
-   "en_boe": false,
-   "grupo": "COSMO HIVE"
   },
   "FUSION BLANKET TECHNOLOGIES": {
    "id": "FUSION BLANKET TECHNOLOGIES",
@@ -277243,6 +277090,93 @@
    "en_boe": false,
    "grupo": "AMARGUINAS"
   },
+  "IBERICA RENOVABLES": {
+   "id": "IBERICA RENOVABLES",
+   "nombres": [
+    "IBERICA RENOVABLES SOCIEDAD LIMITADA"
+   ],
+   "nifs": [],
+   "domicilios": [
+    "C/ ASTRONOMIA 1 - BLOQUE 4, PLANTA 5ª, MODULO 13, (SEVILLA)",
+    "AVDA ASTRONOMIA 1 - TORRE 1, PLANTA 2ª, MODULO 12, (SEVILLA)",
+    "C/ ASTRONOMIA 1 - TORRE 2, PLANTA 11, MODULO 12, 4 (SEVILLA)"
+   ],
+   "actos_boe": [],
+   "borme": [
+    {
+     "fecha": "2020-07-23",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-141-41",
+     "num": 239067,
+     "actos": [
+      "Modificaciones estatutarias",
+      "Cambio de domicilio social",
+      "Datos registrales"
+     ]
+    },
+    {
+     "fecha": "2023-03-24",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2023-58-41",
+     "num": 145957,
+     "actos": [
+      "Modificaciones estatutarias",
+      "Cambio de domicilio social",
+      "Datos registrales"
+     ]
+    },
+    {
+     "fecha": "2023-11-14",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2023-216-41",
+     "num": 482354,
+     "actos": [
+      "Ceses/Dimisiones",
+      "Nombramientos",
+      "Otros conceptos",
+      "Datos registrales"
+     ]
+    },
+    {
+     "fecha": "2023-11-15",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2023-217-41",
+     "num": 484648,
+     "actos": [
+      "Revocaciones",
+      "Nombramientos",
+      "Datos registrales"
+     ]
+    },
+    {
+     "fecha": "2024-01-22",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-15-41",
+     "num": 32967,
+     "actos": [
+      "Modificaciones estatutarias",
+      "Datos registrales"
+     ]
+    },
+    {
+     "fecha": "2026-10-26",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-206-41",
+     "num": 477817,
+     "actos": [
+      "Nombramientos",
+      "Modificaciones estatutarias",
+      "Cambio de domicilio social",
+      "Datos registrales"
+     ]
+    },
+    {
+     "fecha": "2026-11-17",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-220-41",
+     "num": 517554,
+     "actos": [
+      "Nombramientos",
+      "Datos registrales"
+     ]
+    }
+   ],
+   "en_boe": false,
+   "grupo": "ATENEA ITG"
+  },
   "IBERICASUNCYCLE": {
    "id": "IBERICASUNCYCLE",
    "nombres": [
@@ -283975,7 +283909,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "CROWIND"
+   "grupo": "AVILA ECO ENERGIAS"
   },
   "INITEC ENERGIA": {
    "id": "INITEC ENERGIA",
@@ -304691,7 +304625,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "CROWIND"
+   "grupo": "AVILA ECO ENERGIAS"
   },
   "LUSIBERIA": {
    "id": "LUSIBERIA",
@@ -332375,7 +332309,8 @@
     "BOE-B-2026-2200",
     "BOE-A-2026-13197",
     "BOE-B-2026-24460",
-    "BOE-A-2026-21226"
+    "BOE-A-2026-21226",
+    "BOE-A-2026-26165"
    ],
    "borme": [
     {
@@ -367800,7 +367735,7 @@
     }
    ],
    "en_boe": true,
-   "grupo": "CROWIND"
+   "grupo": "AVILA ECO ENERGIAS"
   },
   "PARC EOLIC SERRA VOLTORERA": {
    "id": "PARC EOLIC SERRA VOLTORERA",
@@ -368745,7 +368680,7 @@
     }
    ],
    "en_boe": true,
-   "grupo": "CROWIND"
+   "grupo": "AVILA ECO ENERGIAS"
   },
   "PARQUE EOLICO ALSA": {
    "id": "PARQUE EOLICO ALSA",
@@ -371127,7 +371062,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "CROWIND"
+   "grupo": "AVILA ECO ENERGIAS"
   },
   "PARQUE EOLICO CINSEIRO": {
    "id": "PARQUE EOLICO CINSEIRO",
@@ -375568,7 +375503,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "CROWIND"
+   "grupo": "AVILA ECO ENERGIAS"
   },
   "PARQUE EOLICO MAGAZ": {
    "id": "PARQUE EOLICO MAGAZ",
@@ -448606,7 +448541,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "CROWIND"
+   "grupo": "AVILA ECO ENERGIAS"
   },
   "SISTEMAS ENERGETICOS GOMERA": {
    "id": "SISTEMAS ENERGETICOS GOMERA",
@@ -470988,7 +470923,7 @@
     }
    ],
    "en_boe": true,
-   "grupo": "CROWIND"
+   "grupo": "AVILA ECO ENERGIAS"
   },
   "TARRACO EOLICA LES GARRIGUES DOS": {
    "id": "TARRACO EOLICA LES GARRIGUES DOS",
@@ -471110,7 +471045,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "CROWIND"
+   "grupo": "AVILA ECO ENERGIAS"
   },
   "TARRACO EOLICA-ASCO": {
    "id": "TARRACO EOLICA-ASCO",
@@ -471269,7 +471204,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "CROWIND"
+   "grupo": "AVILA ECO ENERGIAS"
   },
   "TARRAGONA POWER": {
    "id": "TARRAGONA POWER",
@@ -493504,7 +493439,7 @@
     }
    ],
    "en_boe": true,
-   "grupo": "CROWIND"
+   "grupo": "AVILA ECO ENERGIAS"
   },
   "WILD SUN": {
    "id": "WILD SUN",
@@ -534286,10 +534221,22 @@
      "fecha": "2026-12-10",
      "acto": "desestimacion",
      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25989"
+    },
+    {
+     "id": "BOE-A-2026-26162",
+     "fecha": "2026-12-12",
+     "acto": "desestimacion",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26162"
+    },
+    {
+     "id": "BOE-A-2026-26163",
+     "fecha": "2026-12-12",
+     "acto": "desestimacion",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26163"
     }
    ],
    "primera": "2021-11-11",
-   "ultima": "2026-12-10"
+   "ultima": "2026-12-12"
   },
   "PROVIDENTIA": {
    "id": "PROVIDENTIA",
@@ -557215,7 +557162,7 @@
     "Mulhacén Solar",
     "Mulhacén"
    ],
-   "mw": 70.0,
+   "mw": 100.0,
    "tecnologias": [
     "fotovoltaica",
     "almacenamiento",
@@ -557242,7 +557189,8 @@
     "Esquivias",
     "Yeles",
     "Toledo",
-    "Torrejón de Velasco"
+    "Torrejón de Velasco",
+    "La Sagra Alta"
    ],
    "provincias": [
     "Toledo",
@@ -557284,10 +557232,16 @@
      "fecha": "2026-10-12",
      "acto": "autorizacion",
      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21226"
+    },
+    {
+     "id": "BOE-A-2026-26165",
+     "fecha": "2026-12-12",
+     "acto": "utilidad_publica",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26165"
     }
    ],
    "primera": "2023-02-03",
-   "ultima": "2026-10-12"
+   "ultima": "2026-12-12"
   },
   "CARUCEDO": {
    "id": "CARUCEDO",
@@ -560600,10 +560554,16 @@
      "fecha": "2026-06-30",
      "acto": "informacion_publica",
      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-22307"
+    },
+    {
+     "id": "BOE-A-2026-26161",
+     "fecha": "2026-12-12",
+     "acto": "utilidad_publica",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26161"
     }
    ],
    "primera": "2023-04-04",
-   "ultima": "2026-06-30"
+   "ultima": "2026-12-12"
   },
   "CUBILLOS": {
    "id": "CUBILLOS",
@@ -576871,10 +576831,22 @@
      "fecha": "2026-12-10",
      "acto": "desestimacion",
      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25989"
+    },
+    {
+     "id": "BOE-A-2026-26162",
+     "fecha": "2026-12-12",
+     "acto": "desestimacion",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26162"
+    },
+    {
+     "id": "BOE-A-2026-26163",
+     "fecha": "2026-12-12",
+     "acto": "desestimacion",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26163"
     }
    ],
    "primera": "2023-12-11",
-   "ultima": "2026-12-10"
+   "ultima": "2026-12-12"
   },
   "FLORIN": {
    "id": "FLORIN",
@@ -577046,10 +577018,16 @@
      "fecha": "2023-12-12",
      "acto": "autorizacion",
      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-25270"
+    },
+    {
+     "id": "BOE-A-2026-26162",
+     "fecha": "2026-12-12",
+     "acto": "desestimacion",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26162"
     }
    ],
    "primera": "2023-12-12",
-   "ultima": "2023-12-12"
+   "ultima": "2026-12-12"
   },
   "NORMA": {
    "id": "NORMA",
@@ -577180,10 +577158,16 @@
      "fecha": "2023-12-12",
      "acto": "autorizacion",
      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-25274"
+    },
+    {
+     "id": "BOE-A-2026-26163",
+     "fecha": "2026-12-12",
+     "acto": "desestimacion",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26163"
     }
    ],
    "primera": "2023-12-12",
-   "ultima": "2023-12-12"
+   "ultima": "2026-12-12"
   },
   "BIERZO WIND I": {
    "id": "BIERZO WIND I",
@@ -780545,14 +780529,6 @@
   {
    "tipo": "persona",
    "a": "PF-2206959472",
-   "b": "FUSGAR ENERGY",
-   "detalle": "Apoderado solidario",
-   "fecha": "2025-04-03",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-65-28"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-2206959472",
    "b": "GLOBAL WINDU",
    "detalle": "Apoderado",
    "fecha": "2020-04-02",
@@ -780565,14 +780541,6 @@
    "detalle": "Apoderado solidario",
    "fecha": "2024-12-23",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-246-28"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-9c296f48c1",
-   "b": "FUSGAR ENERGY",
-   "detalle": "Apoderado solidario",
-   "fecha": "2024-12-02",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-232-28"
   },
   {
    "tipo": "persona",
@@ -1001833,14 +1001801,6 @@
   {
    "tipo": "persona",
    "a": "PF-87ed919bec",
-   "b": "FUSGAR ENERGY",
-   "detalle": "Apoderado solidario",
-   "fecha": "2024-12-02",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-232-28"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-87ed919bec",
    "b": "GLOBAL WINDU",
    "detalle": "Representante",
    "fecha": "2021-12-30",
@@ -1068983,28 +1068943,12 @@
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-124-14"
   },
   {
-   "tipo": "historico",
-   "a": "PF-10168ffb18",
-   "b": "FUSGAR ENERGY",
-   "detalle": "Ceses/Dimisiones: Adm. único",
-   "fecha": "2024-10-15",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-199-28"
-  },
-  {
    "tipo": "persona",
    "a": "PF-10168ffb18",
    "b": "COSMO HIVE",
    "detalle": "Consejero",
    "fecha": "2024-11-28",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-230-50"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-10168ffb18",
-   "b": "FUSGAR ENERGY",
-   "detalle": "Consejero",
-   "fecha": "2024-10-15",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-199-28"
   },
   {
    "tipo": "persona",
@@ -1116808,6 +1116752,14 @@
   },
   {
    "tipo": "historico",
+   "a": "PF-5144a36842",
+   "b": "IBERICA RENOVABLES",
+   "detalle": "Ceses/Dimisiones: Adm. único",
+   "fecha": "2023-11-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2023-216-41"
+  },
+  {
+   "tipo": "historico",
    "a": "PF-a3f77747ad",
    "b": "JORGE ENERGY I",
    "detalle": "Revocaciones: Apoderado",
@@ -1116853,6 +1116805,14 @@
    "detalle": "Revocaciones: Apoderado",
    "fecha": "2023-11-15",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2023-217-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-456c8c89d4",
+   "b": "IBERICA RENOVABLES",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2023-11-15",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2023-217-41"
   },
   {
    "tipo": "persona",
@@ -1147993,6 +1147953,14 @@
   {
    "tipo": "persona",
    "a": "PF-14fe3dbed1",
+   "b": "IBERICA RENOVABLES",
+   "detalle": "Apoderado mancomunado",
+   "fecha": "2026-10-26",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-206-41"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-14fe3dbed1",
    "b": "SUSTAINABLE ENERGY ONE",
    "detalle": "Apoderado mancomunado",
    "fecha": "2026-08-14",
@@ -1148001,10 +1147969,26 @@
   {
    "tipo": "persona",
    "a": "PF-06b622e228",
+   "b": "IBERICA RENOVABLES",
+   "detalle": "Apoderado mancomunado",
+   "fecha": "2026-10-26",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-206-41"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-06b622e228",
    "b": "SUSTAINABLE ENERGY ONE",
    "detalle": "Apoderado mancomunado",
    "fecha": "2026-08-14",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-156-28"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-b836e4ae51",
+   "b": "IBERICA RENOVABLES",
+   "detalle": "Apoderado mancomunado",
+   "fecha": "2026-10-26",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-206-41"
   },
   {
    "tipo": "historico",
@@ -1154480,59 +1154464,11 @@
   },
   {
    "tipo": "persona",
-   "a": "PF-75259a36e1",
-   "b": "FUSGAR ENERGY",
-   "detalle": "Consejero",
-   "fecha": "2024-10-15",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-199-28"
-  },
-  {
-   "tipo": "persona",
    "a": "PF-7b66df6fab",
    "b": "COSMO HIVE",
    "detalle": "Consejero, Presidente",
    "fecha": "2024-11-28",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-230-50"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-7b66df6fab",
-   "b": "FUSGAR ENERGY",
-   "detalle": "Apoderado solidario, Consejero, Presidente",
-   "fecha": "2024-10-15",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-199-28"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-87a55268a7",
-   "b": "FUSGAR ENERGY",
-   "detalle": "Ceses/Dimisiones: Consejero",
-   "fecha": "2026-07-09",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-130-28"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-87a55268a7",
-   "b": "FUSGAR ENERGY",
-   "detalle": "Apoderado solidario",
-   "fecha": "2024-10-15",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-199-28"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-4f705979cc",
-   "b": "FUSGAR ENERGY",
-   "detalle": "Ceses/Dimisiones: Consejero",
-   "fecha": "2025-08-07",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-149-28"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-4f705979cc",
-   "b": "FUSGAR ENERGY",
-   "detalle": "Revocaciones: Apoderado solidario",
-   "fecha": "2025-08-08",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-150-28"
   },
   {
    "tipo": "historico",
@@ -1171608,14 +1171544,6 @@
   },
   {
    "tipo": "persona",
-   "a": "PF-e467fcaae2",
-   "b": "FUSGAR ENERGY",
-   "detalle": "Apoderado solidario",
-   "fecha": "2025-04-03",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-65-28"
-  },
-  {
-   "tipo": "persona",
    "a": "PF-fd460c8f28",
    "b": "COSMO HIVE",
    "detalle": "Apoderado solidario",
@@ -1171624,27 +1171552,11 @@
   },
   {
    "tipo": "persona",
-   "a": "PF-fd460c8f28",
-   "b": "FUSGAR ENERGY",
-   "detalle": "Apoderado solidario",
-   "fecha": "2025-04-03",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-65-28"
-  },
-  {
-   "tipo": "persona",
    "a": "PF-994222f25d",
    "b": "COSMO HIVE",
    "detalle": "Apoderado solidario",
    "fecha": "2025-04-11",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-71-28"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-994222f25d",
-   "b": "FUSGAR ENERGY",
-   "detalle": "Apoderado solidario",
-   "fecha": "2025-04-03",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-65-28"
   },
   {
    "tipo": "historico",
@@ -1185379,14 +1185291,6 @@
    "a": "PF-5143eddd2b",
    "b": "VALS ENERGY POWER",
    "detalle": "Apoderado solidario",
-   "fecha": "2025-08-07",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-149-28"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-8ee037e4fb",
-   "b": "FUSGAR ENERGY",
-   "detalle": "Apoderado solidario, Consejero",
    "fecha": "2025-08-07",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-149-28"
   },
@@ -1200264,14 +1200168,6 @@
   },
   {
    "tipo": "persona",
-   "a": "PF-8ac4d87a3c",
-   "b": "FUSGAR ENERGY",
-   "detalle": "Consejero",
-   "fecha": "2026-07-09",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-130-28"
-  },
-  {
-   "tipo": "persona",
    "a": "PF-a957e8a489",
    "b": "MOLINOS DEL EBRO",
    "detalle": "Apoderado",
@@ -1201261,6 +1201157,14 @@
    "detalle": "Apoderado solidario",
    "fecha": "2026-08-13",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-155-41"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-5f5653eb3c",
+   "b": "IBERICA RENOVABLES",
+   "detalle": "Apoderado mancomunado",
+   "fecha": "2026-10-26",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-206-41"
   },
   {
    "tipo": "persona",
@@ -1202653,22 +1202557,6 @@
    "detalle": "Ceses/Dimisiones: Representante",
    "fecha": "2026-11-19",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-222-28"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-aaa2275b51",
-   "b": "FUSGAR ENERGY",
-   "detalle": "Representante",
-   "fecha": "2026-09-02",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-169-28"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-3f50c28f47",
-   "b": "FUSGAR ENERGY",
-   "detalle": "Representante",
-   "fecha": "2026-09-02",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-169-28"
   },
   {
    "tipo": "persona",
@@ -1236803,18 +1236691,8 @@
   },
   {
    "tipo": "domicilio",
-   "id": "AVDA DE LA CONSTITUCION 34 1 - IZQUIERDA, CP 41001 (SEVILLA)",
-   "sociedades": 14
-  },
-  {
-   "tipo": "domicilio",
-   "id": "PASEO DELICIAS 1 - CP 41001 (SEVILLA)",
-   "sociedades": 13
-  },
-  {
-   "tipo": "domicilio",
-   "id": "Paseo Cristóbal Colón, n.º 20, 41001 – Sevilla",
-   "sociedades": 61
+   "id": "PASEO DE LAS DELICIAS 3 4º I - CP 41001 (SEVILLA)",
+   "sociedades": 15
   },
   {
    "tipo": "domicilio",
@@ -1236823,18 +1236701,28 @@
   },
   {
    "tipo": "domicilio",
-   "id": "PASEO DE LAS DELICIAS 3 4º I - CP 41001 (SEVILLA)",
-   "sociedades": 15
+   "id": "Paseo Cristóbal Colón, n.º 20, 41001 – Sevilla",
+   "sociedades": 61
   },
   {
    "tipo": "domicilio",
-   "id": "Avda. Diego Martínez Barrio, n.º 4, planta 7, oficina 4B, edificio Viapol Center, 41013 (Sevilla) y NIF B-90475260",
-   "sociedades": 23
+   "id": "PASEO DELICIAS 1 - CP 41001 (SEVILLA)",
+   "sociedades": 13
+  },
+  {
+   "tipo": "domicilio",
+   "id": "AVDA DE LA CONSTITUCION 34 1 - IZQUIERDA, CP 41001 (SEVILLA)",
+   "sociedades": 14
   },
   {
    "tipo": "domicilio",
    "id": "AVDA MANUEL SIUROT 59 1º D - CP 41013 (SEVILLA)",
    "sociedades": 25
+  },
+  {
+   "tipo": "domicilio",
+   "id": "Avda. Diego Martínez Barrio, n.º 4, planta 7, oficina 4B, edificio Viapol Center, 41013 (Sevilla) y NIF B-90475260",
+   "sociedades": 23
   },
   {
    "tipo": "domicilio",
@@ -1236853,13 +1236741,13 @@
   },
   {
    "tipo": "domicilio",
-   "id": "C/ DEL CURA, 7 02002 (ALBACETE)",
-   "sociedades": 22
+   "id": "c/ Teodoro Camino 17, CP 02002 Albacete",
+   "sociedades": 39
   },
   {
    "tipo": "domicilio",
-   "id": "c/ Teodoro Camino 17, CP 02002 Albacete",
-   "sociedades": 39
+   "id": "C/ DEL CURA, 7 02002 (ALBACETE)",
+   "sociedades": 22
   },
   {
    "tipo": "domicilio",
@@ -1236873,13 +1236761,13 @@
   },
   {
    "tipo": "domicilio",
-   "id": "C/ IRLANDA ( 13 - EDIFICIO CHAPARREJO, 41500ALCALA DE GUADAIRA)",
-   "sociedades": 22
+   "id": "C/ ESPALDILLAS DOS 6 - CP 41500 (ALCALA DE GUADAIRA)",
+   "sociedades": 19
   },
   {
    "tipo": "domicilio",
-   "id": "C/ ESPALDILLAS DOS 6 - CP 41500 (ALCALA DE GUADAIRA)",
-   "sociedades": 19
+   "id": "C/ IRLANDA ( 13 - EDIFICIO CHAPARREJO, 41500ALCALA DE GUADAIRA)",
+   "sociedades": 22
   },
   {
    "tipo": "domicilio",
@@ -1236928,18 +1236816,8 @@
   },
   {
    "tipo": "domicilio",
-   "id": "C/ MUELLE, 10 entreplanta dere 02001 (ALBACETE)",
-   "sociedades": 15
-  },
-  {
-   "tipo": "domicilio",
    "id": "C/ MARQUES DE MOLINS, 13 1º d 02001 (ALBACETE)",
    "sociedades": 16
-  },
-  {
-   "tipo": "domicilio",
-   "id": "C/ MARQUES DE MOLINS, 2 3º iz 02001 (ALBACETE)",
-   "sociedades": 17
   },
   {
    "tipo": "domicilio",
@@ -1236948,8 +1236826,18 @@
   },
   {
    "tipo": "domicilio",
+   "id": "C/ MARQUES DE MOLINS, 2 3º iz 02001 (ALBACETE)",
+   "sociedades": 17
+  },
+  {
+   "tipo": "domicilio",
    "id": "PSAJE LODARES, 3 2º dere 02001 (ALBACETE)",
    "sociedades": 9
+  },
+  {
+   "tipo": "domicilio",
+   "id": "C/ MUELLE, 10 entreplanta dere 02001 (ALBACETE)",
+   "sociedades": 15
   },
   {
    "tipo": "domicilio",
@@ -1236973,13 +1236861,13 @@
   },
   {
    "tipo": "domicilio",
-   "id": "CALLE BALBINO MARRON 3 4 - OFICINA 6, C.P 41018 (SEVILLA)",
-   "sociedades": 10
+   "id": "C/ COFIA 6 - ATICO, CP 41018 (SEVILLA)",
+   "sociedades": 9
   },
   {
    "tipo": "domicilio",
-   "id": "C/ COFIA 6 - ATICO, CP 41018 (SEVILLA)",
-   "sociedades": 9
+   "id": "CALLE BALBINO MARRON 3 4 - OFICINA 6, C.P 41018 (SEVILLA)",
+   "sociedades": 10
   },
   {
    "tipo": "domicilio",
