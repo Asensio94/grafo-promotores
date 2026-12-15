@@ -1,11 +1,11 @@
 {
- "generado": "2026-12-12",
+ "generado": "2026-12-15",
  "umbral_mw": 50.0,
  "resumen": {
-  "actos_boe": 5541,
-  "inscripciones_borme": 151096,
-  "sociedades": 6691,
-  "instalaciones": 2098,
+  "actos_boe": 5546,
+  "inscripciones_borme": 151182,
+  "sociedades": 6690,
+  "instalaciones": 2101,
   "grupos": 281,
   "indicios": 188
  },
@@ -145,7 +145,7 @@
   {
    "id": "C-SAN-LORENZO-D",
    "peso": 10,
-   "suma_mw": 238.644,
+   "suma_mw": 239.004,
    "instalaciones": [
     "SAN LORENZO D",
     "SAN LORENZO C",
@@ -164,7 +164,7 @@
     "Valladolid"
    ],
    "desde": "2023-03-15",
-   "hasta": "2026-12-12",
+   "hasta": "2026-12-14",
    "relacion": [
     "misma subestación colectora",
     "mismo anuncio",
@@ -174,12 +174,12 @@
     {
      "tipo": "suma_supera_umbral",
      "peso": 2,
-     "texto": "6 instalaciones, ninguna por encima de 50 MW, suman 238.644 MW"
+     "texto": "6 instalaciones, ninguna por encima de 50 MW, suman 239.004 MW"
     },
     {
      "tipo": "bajo_umbral",
      "peso": 2,
-     "texto": "2 con potencia justo por debajo de 50 MW: San Lorenzo A (48.75 MW), Hibridación San Lorenzo A (49.11 MW)"
+     "texto": "2 con potencia justo por debajo de 50 MW: San Lorenzo A (49.11 MW), Hibridación San Lorenzo A (49.11 MW)"
     },
     {
      "tipo": "potencias_identicas",
@@ -824,6 +824,62 @@
      "tipo": "evacuacion_compartida",
      "peso": 1,
      "texto": "Comparten subestación: Promotores Torrejón (30/220 kV), Fuenlabrada (220 kV), Alameda-Solar (30/220 kV)"
+    }
+   ]
+  },
+  {
+   "id": "C-ALMENARA",
+   "peso": 8,
+   "suma_mw": 224.2,
+   "instalaciones": [
+    "ALMENARA",
+    "MERLOT",
+    "CONCA BARBERA I",
+    "CONCA BARBERA II",
+    "CONCA BARBERA III"
+   ],
+   "titulares": [
+    "ALMENARA SOLAR",
+    "DESARROLLOS EOLICOS CUENCA DE BARBERA",
+    "MERLOT SOLAR"
+   ],
+   "provincias": [
+    "Cuenca",
+    "Lleida",
+    "Madrid",
+    "Tarragona"
+   ],
+   "desde": "2021-11-18",
+   "hasta": "2026-12-14",
+   "relacion": [
+    "misma subestación colectora",
+    "mismo municipio"
+   ],
+   "senales": [
+    {
+     "tipo": "suma_supera_umbral",
+     "peso": 2,
+     "texto": "5 instalaciones, ninguna por encima de 50 MW, suman 224.2 MW"
+    },
+    {
+     "tipo": "bajo_umbral",
+     "peso": 2,
+     "texto": "2 con potencia justo por debajo de 50 MW: FV Almenara Solar (48.29 MW), Parque Eólico Conca de Barberà I (50 MW)"
+    },
+    {
+     "tipo": "potencias_identicas",
+     "peso": 1,
+     "texto": "2 instalaciones de 45 MW exactos"
+    },
+    {
+     "tipo": "sociedades_vinculadas",
+     "peso": 2,
+     "texto": "3 sociedades titulares distintas con vínculos documentados entre sí"
+    },
+    {
+     "tipo": "evacuacion_compartida",
+     "peso": 1,
+     "texto": "Comparten subestación: Forcada (30/220 kV)"
     }
    ]
   },
@@ -1538,56 +1594,6 @@
      "tipo": "evacuacion_compartida",
      "peso": 1,
      "texto": "Comparten subestación: Cortijo Nuevo (30/220 kV), Josmanil (30/220 kV)"
-    }
-   ]
-  },
-  {
-   "id": "C-ALMENARA",
-   "peso": 7,
-   "suma_mw": 179.2,
-   "instalaciones": [
-    "ALMENARA",
-    "MERLOT",
-    "CONCA BARBERA I",
-    "CONCA BARBERA II"
-   ],
-   "titulares": [
-    "ALMENARA SOLAR",
-    "DESARROLLOS EOLICOS CUENCA DE BARBERA",
-    "MERLOT SOLAR"
-   ],
-   "provincias": [
-    "Cuenca",
-    "Lleida",
-    "Madrid",
-    "Tarragona"
-   ],
-   "desde": "2021-11-18",
-   "hasta": "2026-11-27",
-   "relacion": [
-    "misma subestación colectora",
-    "mismo municipio"
-   ],
-   "senales": [
-    {
-     "tipo": "suma_supera_umbral",
-     "peso": 2,
-     "texto": "4 instalaciones, ninguna por encima de 50 MW, suman 179.2 MW"
-    },
-    {
-     "tipo": "bajo_umbral",
-     "peso": 2,
-     "texto": "2 con potencia justo por debajo de 50 MW: FV Almenara Solar (48.29 MW), Parque Eólico Conca de Barberà I (50 MW)"
-    },
-    {
-     "tipo": "sociedades_vinculadas",
-     "peso": 2,
-     "texto": "3 sociedades titulares distintas con vínculos documentados entre sí"
-    },
-    {
-     "tipo": "evacuacion_compartida",
-     "peso": 1,
-     "texto": "Comparten subestación: Forcada (30/220 kV)"
     }
    ]
   },
@@ -3356,7 +3362,7 @@
   {
    "id": "C-TAJUNA",
    "peso": 5,
-   "suma_mw": 14809.235,
+   "suma_mw": 14967.665,
    "instalaciones": [
     "TAJUNA",
     "ABARLOAR",
@@ -3518,7 +3524,8 @@
     "ZEDNEMEN",
     "ENVATIOS XIII CEREAL FASE II",
     "TECNICO ADMINISTRATIVO NITA I",
-    "TECNICO ADMINISTRATIVO NITA II"
+    "TECNICO ADMINISTRATIVO NITA II",
+    "BESS ALMACENAMIENTO SAGRA 1 HBESS"
    ],
    "titulares": [
     "38 INSTALACION SOLAR MAZARRON",
@@ -3644,7 +3651,7 @@
     "Ávila"
    ],
    "desde": "2021-03-23",
-   "hasta": "2026-12-05",
+   "hasta": "2026-12-14",
    "relacion": [
     "misma subestación colectora",
     "mismo anuncio",
@@ -12126,88 +12133,6 @@
    ]
   },
   {
-   "id": "G-ALBACETE-ECO-ENERGIAS",
-   "sociedades": [
-    "ALBACETE ECO ENERGIAS",
-    "ALCALA ECO ENERGIAS",
-    "ALCOBENDAS ECO ENERGIAS",
-    "ASTURIAS ECO ENERGIAS",
-    "AULIVER SOLAR",
-    "AUSTRALIS ENERGIAS",
-    "AXIMA SERVICIOS ENERGETICOS EUSKADI",
-    "BELLINGEN INVEST",
-    "BENILDE SOLAR",
-    "BRUNETE DISTRICT HEATING",
-    "BURGOS ECO ENERGIAS",
-    "CEMENTO SOLAR SPAIN",
-    "CLEAN RENOVABLES DE COSMO",
-    "COFELY ENERGIA MARTORELL",
-    "DISTRICT ECO ENERGIAS",
-    "DISTRICT HEATING ECO ENERGIAS",
-    "ECOENERGY-ING FMH",
-    "ENER ALFA",
-    "ENER BETA",
-    "ENER DELTA",
-    "ENER EPSILON",
-    "ENER GAMMA",
-    "ENERGIA DE FERMAPO",
-    "ENERGIAS RENOVABLES BONETE 4",
-    "ENERGY INVESTMENTS AND POINT CONNEXIONS",
-    "ENGIE CASTELNOU",
-    "ENGIE ESPANA",
-    "ENGIE ESPANA MANAGEMENT COMPANY",
-    "ENGIE ESPANA RENOVABLES",
-    "ENGIE OPERACION Y MANTENIMIENTO DE ENERGIAS RENOVABLES",
-    "ENGIE PROYECTO AS PENIZAS",
-    "ENGIE PROYECTO QUINTOS",
-    "ENGIE PROYECTO RODICIO II",
-    "ENGIE PROYECTO SUIME",
-    "ENGIE PROYECTO TOURINAN",
-    "ENGIE SERVICIOS ENERGETICOS",
-    "EOLICA LAS CALLEJAS",
-    "GREENALIA WIND POWER CABANELAS",
-    "GREENALIA WIND POWER XESTEIRON",
-    "HUESCA ECO ENERGIAS",
-    "ITAMAR SOLAR",
-    "LEGANES ECO ENERGIAS",
-    "LEON ECO ENERGIAS",
-    "LOGRONO ECO ENERGIAS",
-    "LOOP ELECTRICIDAD Y GAS",
-    "LUGO ECO ENERGIAS",
-    "MARCELA SOLAR",
-    "MARTINA SOSTENIBLE",
-    "MERIDION PSFV",
-    "MOSTOLES ECO ENERGIAS",
-    "ORENSE ECO ENERGIAS",
-    "PARQUE EOLICO CERRO CABELLO",
-    "PARQUE SOLAR ENERGY 02",
-    "PARQUE SOLAR ENERGY NODE 03",
-    "PARQUE SOLAR ENERGY NODE 05",
-    "PARQUE SOLAR ENERGY NODE 06",
-    "PONFERRADA ECO ENERGIAS",
-    "POSICION QUINTOS DOS HERMANAS II",
-    "PUERTOLLANO ECO ENERGIAS",
-    "RENOVABLES DE ADEMIA",
-    "SEGOVIA ECO ENERGIAS",
-    "SOBERBINA ENERGIA",
-    "SOFOS ENERGIA",
-    "SOLAR LAS IRUELAS",
-    "TERUEL ECO ENERGIAS",
-    "TORREJON DE ARDOZ ECO ENERGIAS",
-    "VALLADOLID ECO ENERGIAS",
-    "ZARAGOZA ECO ENERGIAS"
-   ],
-   "en_boe": [
-    "BELLINGEN INVEST",
-    "BENILDE SOLAR",
-    "ENER EPSILON",
-    "ENGIE CASTELNOU",
-    "ITAMAR SOLAR",
-    "MARTINA SOSTENIBLE",
-    "PARQUE SOLAR ENERGY 02"
-   ]
-  },
-  {
    "id": "G-CONSTSOLAR-DEVA",
    "sociedades": [
     "CONSTSOLAR DEVA",
@@ -12264,6 +12189,87 @@
     "LINE ENERGY POWER",
     "STAR CAPITAL 2000",
     "SUN CAPITAL 2000"
+   ]
+  },
+  {
+   "id": "G-ALBACETE-ECO-ENERGIAS",
+   "sociedades": [
+    "ALBACETE ECO ENERGIAS",
+    "ALCALA ECO ENERGIAS",
+    "ALCOBENDAS ECO ENERGIAS",
+    "ASTURIAS ECO ENERGIAS",
+    "AULIVER SOLAR",
+    "AUSTRALIS ENERGIAS",
+    "AVILA ECO ENERGIAS",
+    "AXIMA SERVICIOS ENERGETICOS EUSKADI",
+    "BELLINGEN INVEST",
+    "BENILDE SOLAR",
+    "BRUNETE DISTRICT HEATING",
+    "BURGOS ECO ENERGIAS",
+    "CEMENTO SOLAR SPAIN",
+    "CLEAN RENOVABLES DE COSMO",
+    "COFELY ENERGIA MARTORELL",
+    "DISTRICT ECO ENERGIAS",
+    "DISTRICT HEATING ECO ENERGIAS",
+    "ECOENERGY-ING FMH",
+    "ENER ALFA",
+    "ENER BETA",
+    "ENER DELTA",
+    "ENER EPSILON",
+    "ENER GAMMA",
+    "ENERGIA DE FERMAPO",
+    "ENERGIAS RENOVABLES BONETE 4",
+    "ENERGY INVESTMENTS AND POINT CONNEXIONS",
+    "ENGIE ESPANA",
+    "ENGIE ESPANA MANAGEMENT COMPANY",
+    "ENGIE ESPANA RENOVABLES",
+    "ENGIE OPERACION Y MANTENIMIENTO DE ENERGIAS RENOVABLES",
+    "ENGIE PROYECTO AS PENIZAS",
+    "ENGIE PROYECTO QUINTOS",
+    "ENGIE PROYECTO RODICIO II",
+    "ENGIE PROYECTO SUIME",
+    "ENGIE PROYECTO TOURINAN",
+    "ENGIE SERVICIOS ENERGETICOS",
+    "EOLICA LAS CALLEJAS",
+    "GREENALIA WIND POWER CABANELAS",
+    "GREENALIA WIND POWER XESTEIRON",
+    "HUESCA ECO ENERGIAS",
+    "ITAMAR SOLAR",
+    "LEGANES ECO ENERGIAS",
+    "LEON ECO ENERGIAS",
+    "LOGRONO ECO ENERGIAS",
+    "LOOP ELECTRICIDAD Y GAS",
+    "LUGO ECO ENERGIAS",
+    "MARCELA SOLAR",
+    "MARTINA SOSTENIBLE",
+    "MERIDION PSFV",
+    "MOSTOLES ECO ENERGIAS",
+    "ORENSE ECO ENERGIAS",
+    "PARQUE EOLICO CERRO CABELLO",
+    "PARQUE SOLAR ENERGY 02",
+    "PARQUE SOLAR ENERGY NODE 03",
+    "PARQUE SOLAR ENERGY NODE 05",
+    "PARQUE SOLAR ENERGY NODE 06",
+    "PONFERRADA ECO ENERGIAS",
+    "POSICION QUINTOS DOS HERMANAS II",
+    "PUERTOLLANO ECO ENERGIAS",
+    "RENOVABLES DE ADEMIA",
+    "SEGOVIA ECO ENERGIAS",
+    "SOBERBINA ENERGIA",
+    "SOFOS ENERGIA",
+    "SOLAR LAS IRUELAS",
+    "TERUEL ECO ENERGIAS",
+    "TORREJON DE ARDOZ ECO ENERGIAS",
+    "VALLADOLID ECO ENERGIAS",
+    "ZARAGOZA ECO ENERGIAS"
+   ],
+   "en_boe": [
+    "BELLINGEN INVEST",
+    "BENILDE SOLAR",
+    "ENER EPSILON",
+    "ITAMAR SOLAR",
+    "MARTINA SOSTENIBLE",
+    "PARQUE SOLAR ENERGY 02"
    ]
   },
   {
@@ -12968,38 +12974,6 @@
    ]
   },
   {
-   "id": "G-AVILA-ECO-ENERGIAS",
-   "sociedades": [
-    "AVILA ECO ENERGIAS",
-    "CROWIND",
-    "ENERGIA DE RIANSARES",
-    "ENERGIAS NATURALES MOLINOS DE CASTILLA",
-    "EOLIA WINDCO",
-    "EOLICA DE CARABUENA",
-    "EOLICA DE MEDINACELI",
-    "EXPLOTACIONES EOLICAS SIERRA DE ALCARAZ",
-    "FERGO GALICIA VENTO -P E MONDONEDO",
-    "INICIATIVAS EOLICAS DE ALPERA",
-    "LURIA DE ENERGIAS",
-    "PARC EOLIC SANT ANTONI",
-    "PARQUE EOLICO ALENTISQUE",
-    "PARQUE EOLICO CERRO OLIVA",
-    "PARQUE EOLICO MADRIDEJOS",
-    "SISTEMAS ENERGETICOS FUERTEVENTURA",
-    "TARRACO EOLICA LES GARRIGUES",
-    "TARRACO EOLICA LES GARRIGUES DOS",
-    "TARRACO EOLICA-ASCO",
-    "WIGEP ANDALUCIA"
-   ],
-   "en_boe": [
-    "EOLICA DE MEDINACELI",
-    "PARC EOLIC SANT ANTONI",
-    "PARQUE EOLICO ALENTISQUE",
-    "TARRACO EOLICA LES GARRIGUES",
-    "WIGEP ANDALUCIA"
-   ]
-  },
-  {
    "id": "G-ALDEBARAN-SERVICIOS-DE-MANTENIMIENTO-EOL",
    "sociedades": [
     "ALDEBARAN SERVICIOS DE MANTENIMIENTO EOLICO",
@@ -13028,6 +13002,37 @@
     "ICTIO SOLAR ORION",
     "NAVABUENA SOLAR",
     "SISTEMAS FOTOVOLTAICO DE LEVANTE"
+   ]
+  },
+  {
+   "id": "G-CROWIND",
+   "sociedades": [
+    "CROWIND",
+    "ENERGIA DE RIANSARES",
+    "ENERGIAS NATURALES MOLINOS DE CASTILLA",
+    "EOLIA WINDCO",
+    "EOLICA DE CARABUENA",
+    "EOLICA DE MEDINACELI",
+    "EXPLOTACIONES EOLICAS SIERRA DE ALCARAZ",
+    "FERGO GALICIA VENTO -P E MONDONEDO",
+    "INICIATIVAS EOLICAS DE ALPERA",
+    "LURIA DE ENERGIAS",
+    "PARC EOLIC SANT ANTONI",
+    "PARQUE EOLICO ALENTISQUE",
+    "PARQUE EOLICO CERRO OLIVA",
+    "PARQUE EOLICO MADRIDEJOS",
+    "SISTEMAS ENERGETICOS FUERTEVENTURA",
+    "TARRACO EOLICA LES GARRIGUES",
+    "TARRACO EOLICA LES GARRIGUES DOS",
+    "TARRACO EOLICA-ASCO",
+    "WIGEP ANDALUCIA"
+   ],
+   "en_boe": [
+    "EOLICA DE MEDINACELI",
+    "PARC EOLIC SANT ANTONI",
+    "PARQUE EOLICO ALENTISQUE",
+    "TARRACO EOLICA LES GARRIGUES",
+    "WIGEP ANDALUCIA"
    ]
   },
   {
@@ -14761,6 +14766,51 @@
    ]
   },
   {
+   "id": "G-AHMON-NH3-PROCESS-STORAGE-DISTRIBUTION",
+   "sociedades": [
+    "AHMON NH3 PROCESS STORAGE DISTRIBUTION",
+    "ALIZA ENERGY",
+    "ARMONIA GREEN AVILES",
+    "ARMONIA GREEN SEVILLA",
+    "ASESORIA ENERGETICA J Y G",
+    "BIOGASVERD",
+    "CANDELA COMERCIALIZADORA",
+    "CENTRAL ENERGY CONSULTORES",
+    "CONSULTORES DE ENERGIA 2021",
+    "CUPULA 6 1",
+    "ENGIE CASTELNOU",
+    "FOTOVOLT2024",
+    "IGNIS BIOFUELS",
+    "IGNIS DATA GAMMA",
+    "IGNIS DATA KAPPA",
+    "IGNIS ENERGIA",
+    "IGNIS ENERGY HOLDINGS",
+    "IGNIS ENERGY INDUSTRIES",
+    "IGNIS GENERACION",
+    "IGNIS HIDROGENO ALFA",
+    "IGNIS HIDROGENO IOTA",
+    "IGNIS HIDROGENO KAPPA",
+    "IGNIS HIDROGENO ZETA",
+    "IGNIS P2X HOLDINGS",
+    "IGNIS PARTNERS",
+    "IGNIS PROPERTIES",
+    "IGNIS SMART SOLUTIONS",
+    "IGNIS VENTURES",
+    "IZACAN 2024",
+    "MARESME ENERGY PLUS",
+    "NAO ENERGIA COMERCIALIZADORA",
+    "NUBE SOLAR 2022",
+    "ROBLASUN 2",
+    "SEVERAL ENERGY",
+    "TEC 94",
+    "TILO SOLAR"
+   ],
+   "en_boe": [
+    "ENGIE CASTELNOU",
+    "IGNIS GENERACION"
+   ]
+  },
+  {
    "id": "G-ACEGAS-DESARROLLOS-FOTOVOLTAICOS",
    "sociedades": [
     "ACEGAS DESARROLLOS FOTOVOLTAICOS",
@@ -14878,7 +14928,6 @@
     "FV CUEVA DEL DUQUE LORCA",
     "GLOBAL TRADE WIND",
     "HENBURY ASSET MANAGEMENT",
-    "IBERICA RENOVABLES",
     "PERFECTA GESTION",
     "POKOK DIRECTORSHIP",
     "PV SUNSHINE FOR TORRE PACHECO",
@@ -16016,49 +16065,6 @@
    ],
    "en_boe": [
     "RETIRO ENERGIA 5"
-   ]
-  },
-  {
-   "id": "G-AHMON-NH3-PROCESS-STORAGE-DISTRIBUTION",
-   "sociedades": [
-    "AHMON NH3 PROCESS STORAGE DISTRIBUTION",
-    "ALIZA ENERGY",
-    "ARMONIA GREEN AVILES",
-    "ARMONIA GREEN SEVILLA",
-    "ASESORIA ENERGETICA J Y G",
-    "BIOGASVERD",
-    "CANDELA COMERCIALIZADORA",
-    "CENTRAL ENERGY CONSULTORES",
-    "CONSULTORES DE ENERGIA 2021",
-    "CUPULA 6 1",
-    "FOTOVOLT2024",
-    "IGNIS BIOFUELS",
-    "IGNIS DATA GAMMA",
-    "IGNIS DATA KAPPA",
-    "IGNIS ENERGIA",
-    "IGNIS ENERGY HOLDINGS",
-    "IGNIS ENERGY INDUSTRIES",
-    "IGNIS GENERACION",
-    "IGNIS HIDROGENO ALFA",
-    "IGNIS HIDROGENO IOTA",
-    "IGNIS HIDROGENO KAPPA",
-    "IGNIS HIDROGENO ZETA",
-    "IGNIS P2X HOLDINGS",
-    "IGNIS PARTNERS",
-    "IGNIS PROPERTIES",
-    "IGNIS SMART SOLUTIONS",
-    "IGNIS VENTURES",
-    "IZACAN 2024",
-    "MARESME ENERGY PLUS",
-    "NAO ENERGIA COMERCIALIZADORA",
-    "NUBE SOLAR 2022",
-    "ROBLASUN 2",
-    "SEVERAL ENERGY",
-    "TEC 94",
-    "TILO SOLAR"
-   ],
-   "en_boe": [
-    "IGNIS GENERACION"
    ]
   },
   {
@@ -51926,7 +51932,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "AVILA ECO ENERGIAS"
+   "grupo": "ALBACETE ECO ENERGIAS"
   },
   "AVINTIA ENERGIA": {
    "id": "AVINTIA ENERGIA",
@@ -57877,13 +57883,15 @@
    "id": "BENBROS SOLAR 3",
    "nombres": [
     "Benbros Solar 3, SL",
-    "BENBROS SOLAR 3 SL"
+    "BENBROS SOLAR 3 SL",
+    "PLANTA HIBRIDA PRADO NUEVO SL"
    ],
    "nifs": [],
    "domicilios": [
     "C/ GUSTAVO FERNANDEZ BALBUENA 11 - ENTREPLANTA (MADRID)",
     "C/ CASTELLO 128 5º IZ (MADRID)",
-    "C/ CONDE DE SALVATIERRA 21 2º 4ª (VALENCIA)"
+    "C/ CONDE DE SALVATIERRA 21 2º 4ª (VALENCIA)",
+    "C/ VIA DE LOS POBLADOS 1 3 (MADRID)"
    ],
    "actos_boe": [
     "BOE-A-2024-16583",
@@ -57995,6 +58003,16 @@
      "num": 528587,
      "actos": [
       "Cambio de denominación social",
+      "Datos registrales"
+     ]
+    },
+    {
+     "fecha": "2026-12-14",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28",
+     "num": 561059,
+     "actos": [
+      "Modificaciones estatutarias",
+      "Cambio de domicilio social",
       "Datos registrales"
      ]
     }
@@ -85518,6 +85536,15 @@
       "Nombramientos",
       "Datos registrales"
      ]
+    },
+    {
+     "fecha": "2026-12-14",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-29",
+     "num": 561399,
+     "actos": [
+      "Nombramientos",
+      "Datos registrales"
+     ]
     }
    ],
    "en_boe": true,
@@ -98049,7 +98076,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "AVILA ECO ENERGIAS"
+   "grupo": "CROWIND"
   },
   "CRUCERO SOLAR": {
    "id": "CRUCERO SOLAR",
@@ -105172,7 +105199,8 @@
     "BOE-B-2022-4782",
     "BOE-B-2022-13154",
     "BOE-B-2026-31903",
-    "BOE-B-2026-39183"
+    "BOE-B-2026-39183",
+    "BOE-B-2026-40905"
    ],
    "borme": [
     {
@@ -143684,7 +143712,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "AVILA ECO ENERGIAS"
+   "grupo": "CROWIND"
   },
   "ENERGIA DE SURIA": {
    "id": "ENERGIA DE SURIA",
@@ -168272,7 +168300,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "AVILA ECO ENERGIAS"
+   "grupo": "CROWIND"
   },
   "ENERGIAS RENOVABLES AGUIMES": {
    "id": "ENERGIAS RENOVABLES AGUIMES",
@@ -181838,7 +181866,7 @@
     }
    ],
    "en_boe": true,
-   "grupo": "ALBACETE ECO ENERGIAS"
+   "grupo": "AHMON NH3 PROCESS STORAGE DISTRIBUTION"
   },
   "ENGIE ESPANA": {
    "id": "ENGIE ESPANA",
@@ -185077,7 +185105,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "AVILA ECO ENERGIAS"
+   "grupo": "CROWIND"
   },
   "EOLICA AIRCAN": {
    "id": "EOLICA AIRCAN",
@@ -185190,6 +185218,16 @@
      "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-236-08",
      "num": 545360,
      "actos": [
+      "Nombramientos",
+      "Datos registrales"
+     ]
+    },
+    {
+     "fecha": "2026-12-14",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-08",
+     "num": 559941,
+     "actos": [
+      "Revocaciones",
       "Nombramientos",
       "Datos registrales"
      ]
@@ -185425,7 +185463,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "AVILA ECO ENERGIAS"
+   "grupo": "CROWIND"
   },
   "EOLICA DE CASTIL DE TIERRA": {
    "id": "EOLICA DE CASTIL DE TIERRA",
@@ -185642,7 +185680,7 @@
     }
    ],
    "en_boe": true,
-   "grupo": "AVILA ECO ENERGIAS"
+   "grupo": "CROWIND"
   },
   "EOLICA DE RADONA": {
    "id": "EOLICA DE RADONA",
@@ -186055,6 +186093,15 @@
      "num": 497125,
      "actos": [
       "Fe de erratas",
+      "Datos registrales"
+     ]
+    },
+    {
+     "fecha": "2026-12-14",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28",
+     "num": 561098,
+     "actos": [
+      "Revocaciones",
       "Datos registrales"
      ]
     }
@@ -199886,7 +199933,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "AVILA ECO ENERGIAS"
+   "grupo": "CROWIND"
   },
   "EXPLOTACIONES EOLICAS SIERRA DE UTRERA": {
    "id": "EXPLOTACIONES EOLICAS SIERRA DE UTRERA",
@@ -203259,7 +203306,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "AVILA ECO ENERGIAS"
+   "grupo": "CROWIND"
   },
   "FERNANDO SOL": {
    "id": "FERNANDO SOL",
@@ -268459,7 +268506,8 @@
     "BOE-A-2024-18095",
     "BOE-A-2025-2482",
     "BOE-B-2025-29400",
-    "BOE-B-2026-22030"
+    "BOE-B-2026-22030",
+    "BOE-A-2026-26222"
    ],
    "borme": [
     {
@@ -270106,6 +270154,16 @@
      "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-213-46",
      "num": 495981,
      "actos": [
+      "Nombramientos",
+      "Datos registrales"
+     ]
+    },
+    {
+     "fecha": "2026-12-14",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-46",
+     "num": 561639,
+     "actos": [
+      "Revocaciones",
       "Nombramientos",
       "Datos registrales"
      ]
@@ -275020,6 +275078,16 @@
       "Revocaciones",
       "Datos registrales"
      ]
+    },
+    {
+     "fecha": "2026-12-14",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-48",
+     "num": 560042,
+     "actos": [
+      "Revocaciones",
+      "Nombramientos",
+      "Datos registrales"
+     ]
     }
    ],
    "en_boe": true,
@@ -277089,93 +277157,6 @@
    ],
    "en_boe": false,
    "grupo": "AMARGUINAS"
-  },
-  "IBERICA RENOVABLES": {
-   "id": "IBERICA RENOVABLES",
-   "nombres": [
-    "IBERICA RENOVABLES SOCIEDAD LIMITADA"
-   ],
-   "nifs": [],
-   "domicilios": [
-    "C/ ASTRONOMIA 1 - BLOQUE 4, PLANTA 5ª, MODULO 13, (SEVILLA)",
-    "AVDA ASTRONOMIA 1 - TORRE 1, PLANTA 2ª, MODULO 12, (SEVILLA)",
-    "C/ ASTRONOMIA 1 - TORRE 2, PLANTA 11, MODULO 12, 4 (SEVILLA)"
-   ],
-   "actos_boe": [],
-   "borme": [
-    {
-     "fecha": "2020-07-23",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-141-41",
-     "num": 239067,
-     "actos": [
-      "Modificaciones estatutarias",
-      "Cambio de domicilio social",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2023-03-24",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2023-58-41",
-     "num": 145957,
-     "actos": [
-      "Modificaciones estatutarias",
-      "Cambio de domicilio social",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2023-11-14",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2023-216-41",
-     "num": 482354,
-     "actos": [
-      "Ceses/Dimisiones",
-      "Nombramientos",
-      "Otros conceptos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2023-11-15",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2023-217-41",
-     "num": 484648,
-     "actos": [
-      "Revocaciones",
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2024-01-22",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-15-41",
-     "num": 32967,
-     "actos": [
-      "Modificaciones estatutarias",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2026-10-26",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-206-41",
-     "num": 477817,
-     "actos": [
-      "Nombramientos",
-      "Modificaciones estatutarias",
-      "Cambio de domicilio social",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2026-11-17",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-220-41",
-     "num": 517554,
-     "actos": [
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    }
-   ],
-   "en_boe": false,
-   "grupo": "ATENEA ITG"
   },
   "IBERICASUNCYCLE": {
    "id": "IBERICASUNCYCLE",
@@ -283909,7 +283890,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "AVILA ECO ENERGIAS"
+   "grupo": "CROWIND"
   },
   "INITEC ENERGIA": {
    "id": "INITEC ENERGIA",
@@ -296314,6 +296295,15 @@
       "Revocaciones",
       "Datos registrales"
      ]
+    },
+    {
+     "fecha": "2026-12-14",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28",
+     "num": 560669,
+     "actos": [
+      "Reelecciones",
+      "Datos registrales"
+     ]
     }
    ],
    "en_boe": true,
@@ -302421,6 +302411,16 @@
       "Cambio de domicilio social",
       "Datos registrales"
      ]
+    },
+    {
+     "fecha": "2026-12-14",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28",
+     "num": 560694,
+     "actos": [
+      "Revocaciones",
+      "Nombramientos",
+      "Datos registrales"
+     ]
     }
    ],
    "en_boe": false,
@@ -304625,7 +304625,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "AVILA ECO ENERGIAS"
+   "grupo": "CROWIND"
   },
   "LUSIBERIA": {
    "id": "LUSIBERIA",
@@ -358358,6 +358358,7 @@
    "domicilios": [
     "Paseo de la Castellana 91, Planta 4, Oficina 4, 28046 Madrid",
     "Paseo de la Castellana 91.4°-4- 28046 Madrid",
+    "calle Orense 34, Planta 10, Torre Norte, 28020 Madrid",
     "PASEO DE LA CASTELLANA 143 7º (MADRID)",
     "C/ ORENSE 34 10 - TORRE NORTE (MADRID)"
    ],
@@ -358372,7 +358373,8 @@
     "BOE-B-2023-33864",
     "BOE-A-2024-17210",
     "BOE-A-2025-3096",
-    "BOE-B-2025-29401"
+    "BOE-B-2025-29401",
+    "BOE-B-2026-40881"
    ],
    "borme": [
     {
@@ -367735,7 +367737,7 @@
     }
    ],
    "en_boe": true,
-   "grupo": "AVILA ECO ENERGIAS"
+   "grupo": "CROWIND"
   },
   "PARC EOLIC SERRA VOLTORERA": {
    "id": "PARC EOLIC SERRA VOLTORERA",
@@ -368680,7 +368682,7 @@
     }
    ],
    "en_boe": true,
-   "grupo": "AVILA ECO ENERGIAS"
+   "grupo": "CROWIND"
   },
   "PARQUE EOLICO ALSA": {
    "id": "PARQUE EOLICO ALSA",
@@ -371062,7 +371064,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "AVILA ECO ENERGIAS"
+   "grupo": "CROWIND"
   },
   "PARQUE EOLICO CINSEIRO": {
    "id": "PARQUE EOLICO CINSEIRO",
@@ -373545,6 +373547,15 @@
       "Cambio de domicilio social",
       "Datos registrales"
      ]
+    },
+    {
+     "fecha": "2026-12-14",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28",
+     "num": 561138,
+     "actos": [
+      "Revocaciones",
+      "Datos registrales"
+     ]
     }
    ],
    "en_boe": false,
@@ -374056,6 +374067,15 @@
      "num": 440353,
      "actos": [
       "Cambio de domicilio social",
+      "Datos registrales"
+     ]
+    },
+    {
+     "fecha": "2026-12-14",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28",
+     "num": 561032,
+     "actos": [
+      "Revocaciones",
       "Datos registrales"
      ]
     }
@@ -375503,7 +375523,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "AVILA ECO ENERGIAS"
+   "grupo": "CROWIND"
   },
   "PARQUE EOLICO MAGAZ": {
    "id": "PARQUE EOLICO MAGAZ",
@@ -382319,7 +382339,8 @@
     "BOE-A-2026-9585",
     "BOE-A-2026-10811",
     "BOE-A-2026-10812",
-    "BOE-B-2026-40352"
+    "BOE-B-2026-40352",
+    "BOE-B-2026-40880"
    ],
    "borme": [
     {
@@ -416965,7 +416986,8 @@
    ],
    "nifs": [],
    "domicilios": [
-    "C/ CONDE DE SALVATIERRA 21 2 4 (VALENCIA)"
+    "C/ CONDE DE SALVATIERRA 21 2 4 (VALENCIA)",
+    "C/ VIA DE LOS POBLADOS 1 - PLANTA 3 (MADRID)"
    ],
    "actos_boe": [],
    "borme": [
@@ -416996,6 +417018,24 @@
      "num": 246685,
      "actos": [
       "Modificación de poderes",
+      "Datos registrales"
+     ]
+    },
+    {
+     "fecha": "2026-12-14",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28",
+     "num": 560816,
+     "actos": [
+      "Cambio de domicilio social",
+      "Datos registrales"
+     ]
+    },
+    {
+     "fecha": "2026-12-14",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28",
+     "num": 560817,
+     "actos": [
+      "Nombramientos",
       "Datos registrales"
      ]
     }
@@ -432771,6 +432811,15 @@
       "Nombramientos",
       "Datos registrales"
      ]
+    },
+    {
+     "fecha": "2026-12-14",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-08",
+     "num": 560001,
+     "actos": [
+      "Cambio de objeto social",
+      "Datos registrales"
+     ]
     }
    ],
    "en_boe": false,
@@ -448541,7 +448590,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "AVILA ECO ENERGIAS"
+   "grupo": "CROWIND"
   },
   "SISTEMAS ENERGETICOS GOMERA": {
    "id": "SISTEMAS ENERGETICOS GOMERA",
@@ -459503,6 +459552,15 @@
      "fecha": "2026-11-27",
      "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-228-28",
      "num": 537700,
+     "actos": [
+      "Reelecciones",
+      "Datos registrales"
+     ]
+    },
+    {
+     "fecha": "2026-12-14",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28",
+     "num": 561185,
      "actos": [
       "Reelecciones",
       "Datos registrales"
@@ -470923,7 +470981,7 @@
     }
    ],
    "en_boe": true,
-   "grupo": "AVILA ECO ENERGIAS"
+   "grupo": "CROWIND"
   },
   "TARRACO EOLICA LES GARRIGUES DOS": {
    "id": "TARRACO EOLICA LES GARRIGUES DOS",
@@ -471045,7 +471103,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "AVILA ECO ENERGIAS"
+   "grupo": "CROWIND"
   },
   "TARRACO EOLICA-ASCO": {
    "id": "TARRACO EOLICA-ASCO",
@@ -471204,7 +471262,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "AVILA ECO ENERGIAS"
+   "grupo": "CROWIND"
   },
   "TARRAGONA POWER": {
    "id": "TARRAGONA POWER",
@@ -493439,7 +493497,7 @@
     }
    ],
    "en_boe": true,
-   "grupo": "AVILA ECO ENERGIAS"
+   "grupo": "CROWIND"
   },
   "WILD SUN": {
    "id": "WILD SUN",
@@ -518115,11 +518173,14 @@
    "id": "SAGRA 1",
    "nombres": [
     "Sagra 1",
-    "PSFV LA SAGRA 1"
+    "PSFV LA SAGRA 1",
+    "Planta Fotovoltaica La Sagra 1"
    ],
    "mw": 195.024,
    "tecnologias": [
-    "fotovoltaica"
+    "fotovoltaica",
+    "almacenamiento",
+    "hibrida"
    ],
    "titulares": [
     "NUN SUN POWER",
@@ -518132,7 +518193,8 @@
     "PFOT-495",
     "PFOT-483",
     "PFOT-455",
-    "PFOT-490"
+    "PFOT-490",
+    "PFOT-ALM-433"
    ],
    "acumulacion": true,
    "colectoras": [
@@ -518218,10 +518280,22 @@
      "fecha": "2024-08-21",
      "acto": "autorizacion",
      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-17210"
+    },
+    {
+     "id": "BOE-B-2026-40881",
+     "fecha": "2026-12-14",
+     "acto": "informacion_publica",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40881"
+    },
+    {
+     "id": "BOE-B-2026-40881",
+     "fecha": "2026-12-14",
+     "acto": "informacion_publica",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40881"
     }
    ],
    "primera": "2021-05-28",
-   "ultima": "2024-08-21"
+   "ultima": "2026-12-14"
   },
   "MANTIA 2": {
    "id": "MANTIA 2",
@@ -559279,10 +559353,16 @@
      "fecha": "2026-06-27",
      "acto": "informacion_publica",
      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-22030"
+    },
+    {
+     "id": "BOE-A-2026-26222",
+     "fecha": "2026-12-14",
+     "acto": "utilidad_publica",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26222"
     }
    ],
    "primera": "2023-03-15",
-   "ultima": "2026-06-27"
+   "ultima": "2026-12-14"
   },
   "PSF MAS ROIG": {
    "id": "PSF MAS ROIG",
@@ -580212,7 +580292,7 @@
    "nombres": [
     "San Lorenzo A"
    ],
-   "mw": 48.75,
+   "mw": 49.11,
    "tecnologias": [
     "eolica",
     "fotovoltaica",
@@ -580236,10 +580316,12 @@
     "Peñaflor de Hornija",
     "Torrelobatón",
     "Torrecilla de la Torre",
-    "San Pelayo"
+    "San Pelayo",
+    "Localidad"
    ],
    "provincias": [
-    "Valladolid"
+    "Valladolid",
+    "León"
    ],
    "actos": [
     {
@@ -580265,10 +580347,16 @@
      "fecha": "2026-05-19",
      "acto": "correccion",
      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-10812"
+    },
+    {
+     "id": "BOE-B-2026-40880",
+     "fecha": "2026-12-14",
+     "acto": "expropiacion",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40880"
     }
    ],
    "primera": "2024-02-01",
-   "ultima": "2026-05-19"
+   "ultima": "2026-12-14"
   },
   "HIB SAN LORENZO A": {
    "id": "HIB SAN LORENZO A",
@@ -615099,6 +615187,121 @@
    ],
    "primera": "2026-12-11",
    "ultima": "2026-12-11"
+  },
+  "BESS ALMACENAMIENTO SAGRA 1 HBESS": {
+   "id": "BESS ALMACENAMIENTO SAGRA 1 HBESS",
+   "nombres": [
+    "Almacenamiento La Sagra 1 HBESS"
+   ],
+   "mw": 158.43,
+   "tecnologias": [
+    "fotovoltaica",
+    "almacenamiento",
+    "hibrida"
+   ],
+   "titulares": [
+    "NUN SUN POWER"
+   ],
+   "expedientes": [
+    "PFOT-ALM-433"
+   ],
+   "acumulacion": false,
+   "colectoras": [
+    "berrocales|220/30",
+    "parla|T"
+   ],
+   "municipios": [
+    "Recas",
+    "Bargas",
+    "Camarenilla",
+    "Yunclillos"
+   ],
+   "provincias": [
+    "Toledo"
+   ],
+   "actos": [
+    {
+     "id": "BOE-B-2026-40881",
+     "fecha": "2026-12-14",
+     "acto": "informacion_publica",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40881"
+    }
+   ],
+   "primera": "2026-12-14",
+   "ultima": "2026-12-14"
+  },
+  "CONCA BARBERA III": {
+   "id": "CONCA BARBERA III",
+   "nombres": [
+    "PE Conca de Barberà III",
+    "Conca de Barberà III"
+   ],
+   "mw": 45.0,
+   "tecnologias": [
+    "eolica"
+   ],
+   "titulares": [
+    "DESARROLLOS EOLICOS CUENCA DE BARBERA"
+   ],
+   "expedientes": [
+    "FUE-2020-01814439"
+   ],
+   "acumulacion": false,
+   "colectoras": [],
+   "municipios": [
+    "Montoliu de Segarra",
+    "Talavera",
+    "TI Clase CTE"
+   ],
+   "provincias": [
+    "Lleida"
+   ],
+   "actos": [
+    {
+     "id": "BOE-B-2026-40905",
+     "fecha": "2026-12-14",
+     "acto": "informacion_publica",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40905"
+    },
+    {
+     "id": "BOE-B-2026-40905",
+     "fecha": "2026-12-14",
+     "acto": "informacion_publica",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40905"
+    }
+   ],
+   "primera": "2026-12-14",
+   "ultima": "2026-12-14"
+  },
+  "LLANOS BEBEDEROS I": {
+   "id": "LLANOS BEBEDEROS I",
+   "nombres": [
+    "Planta Fotovoltaica Llanos de los Bebederos I"
+   ],
+   "mw": 4.777,
+   "tecnologias": [
+    "fotovoltaica"
+   ],
+   "titulares": [],
+   "expedientes": [
+    "ER-22/5921"
+   ],
+   "acumulacion": false,
+   "colectoras": [],
+   "municipios": [
+    "Arona"
+   ],
+   "provincias": [],
+   "actos": [
+    {
+     "id": "BOE-B-2026-40917",
+     "fecha": "2026-12-14",
+     "acto": "expropiacion",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40917"
+    }
+   ],
+   "primera": "2026-12-14",
+   "ultima": "2026-12-14"
   }
  },
  "evidencias": [
@@ -642448,6 +642651,14 @@
   },
   {
    "tipo": "historico",
+   "a": "PF-45144259b5",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
    "a": "PF-2ace2a59f4",
    "b": "SISTEMAS ENERGETICOS SIERRA DEL ANDEVALO",
    "detalle": "Revocaciones: Apoderado mancomunado",
@@ -642597,6 +642808,22 @@
    "detalle": "Ceses/Dimisiones: Representante",
    "fecha": "2026-08-17",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-157-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-2ace2a59f4",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-2ace2a59f4",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
   },
   {
    "tipo": "historico",
@@ -668576,6 +668803,14 @@
   },
   {
    "tipo": "persona",
+   "a": "PF-8118d35c62",
+   "b": "IBC SOLAR",
+   "detalle": "Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-46"
+  },
+  {
+   "tipo": "persona",
    "a": "PF-23bb3fc006",
    "b": "ADELFA SERVICIOS A INSTALACIONES FOTOVOLTAICAS",
    "detalle": "Apoderado solidario",
@@ -677253,6 +677488,30 @@
    "detalle": "Ceses/Dimisiones: Representante",
    "fecha": "2026-08-17",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-157-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-33b81c4112",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-33b81c4112",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-33b81c4112",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
   },
   {
    "tipo": "persona",
@@ -695872,6 +696131,38 @@
   },
   {
    "tipo": "historico",
+   "a": "PF-b13da05228",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-b13da05228",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-b13da05228",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-b13da05228",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
    "a": "PF-e23f3c61b6",
    "b": "SISTEMAS ENERGETICOS SIERRA DEL ANDEVALO",
    "detalle": "Revocaciones: Apoderado mancomunado",
@@ -695925,6 +696216,38 @@
    "detalle": "Revocaciones: Apoderado",
    "fecha": "2026-01-20",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-12-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-e23f3c61b6",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-e23f3c61b6",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-e23f3c61b6",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-e23f3c61b6",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
   },
   {
    "tipo": "historico",
@@ -696069,6 +696392,86 @@
    "detalle": "Revocaciones: Apoderado mancomunado",
    "fecha": "2026-06-15",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-112-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-231865a7ee",
+   "b": "PARQUE EOLICO HINOJAL",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-231865a7ee",
+   "b": "PARQUE EOLICO HINOJAL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-231865a7ee",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-231865a7ee",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-231865a7ee",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-231865a7ee",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-231865a7ee",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-231865a7ee",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-231865a7ee",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-231865a7ee",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
   },
   {
    "tipo": "historico",
@@ -722301,6 +722704,86 @@
    "detalle": "Revocaciones: Apoderado",
    "fecha": "2026-01-20",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-12-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-923228b5b8",
+   "b": "PARQUE EOLICO HINOJAL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-923228b5b8",
+   "b": "PARQUE EOLICO HINOJAL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-923228b5b8",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-923228b5b8",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-923228b5b8",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-923228b5b8",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-923228b5b8",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-923228b5b8",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-923228b5b8",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-923228b5b8",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
   },
   {
    "tipo": "historico",
@@ -762687,12 +763170,12 @@
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-12-28"
   },
   {
-   "tipo": "persona",
+   "tipo": "historico",
    "a": "PF-c68e47db08",
    "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
-   "detalle": "Apoderado mancomunado",
-   "fecha": "2023-12-19",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2023-239-28"
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
   },
   {
    "tipo": "historico",
@@ -826519,6 +827002,14 @@
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-113-48"
   },
   {
+   "tipo": "historico",
+   "a": "PF-2ddf6add06",
+   "b": "IBERDROLA RENOVABLES ENERGIA",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-48"
+  },
+  {
    "tipo": "persona",
    "a": "PF-2ddf6add06",
    "b": "IBERDROLA ENERGIA ESPANA",
@@ -826533,14 +827024,6 @@
    "detalle": "Apoderado",
    "fecha": "2026-05-28",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-100-48"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-2ddf6add06",
-   "b": "IBERDROLA RENOVABLES ENERGIA",
-   "detalle": "Apoderado",
-   "fecha": "2024-12-12",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-239-48"
   },
   {
    "tipo": "persona",
@@ -857101,6 +857584,22 @@
    "detalle": "Ceses/Dimisiones: Consejero",
    "fecha": "2026-11-03",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-211-46"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-6c0a7bf987",
+   "b": "IBC SOLAR",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-46"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-6c0a7bf987",
+   "b": "IBC SOLAR",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-46"
   },
   {
    "tipo": "historico",
@@ -907312,6 +907811,46 @@
   },
   {
    "tipo": "historico",
+   "a": "PF-e4f5d62f7c",
+   "b": "PARQUE EOLICO HINOJAL",
+   "detalle": "Revocaciones: Apoderado solidario",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-e4f5d62f7c",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-e4f5d62f7c",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado solidario",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-e4f5d62f7c",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-e4f5d62f7c",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado solidario",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
    "a": "PF-fa59f8e268",
    "b": "EXTRESOL 2",
    "detalle": "Revocaciones: Apoderado solidario",
@@ -911759,6 +912298,14 @@
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-233-08"
   },
   {
+   "tipo": "historico",
+   "a": "PF-5df217f0cf",
+   "b": "EOLICA ALTA ANOIA",
+   "detalle": "Revocaciones: ADM.CONJUNTO",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-08"
+  },
+  {
    "tipo": "persona",
    "a": "PF-5df217f0cf",
    "b": "AZAGRA ENERGY QUEL",
@@ -913245,6 +913792,14 @@
    "detalle": "Apoderado solidario",
    "fecha": "2026-11-23",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-224-28"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-3f2112df84",
+   "b": "RENNER ENERGIES HOLDCO ESPANA",
+   "detalle": "Apoderado solidario",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
   },
   {
    "tipo": "historico",
@@ -930629,6 +931184,14 @@
    "detalle": "Apoderado solidario",
    "fecha": "2026-11-23",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-224-28"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-e8f4671354",
+   "b": "RENNER ENERGIES HOLDCO ESPANA",
+   "detalle": "Apoderado solidario",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
   },
   {
    "tipo": "persona",
@@ -980760,6 +981323,14 @@
   },
   {
    "tipo": "historico",
+   "a": "PF-d5a115e2ee",
+   "b": "LOGRONO ECO ENERGIAS",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
    "a": "PF-053adb0476",
    "b": "ENGIE CASTELNOU",
    "detalle": "Revocaciones: Apoderado",
@@ -1000760,6 +1001331,54 @@
   },
   {
    "tipo": "historico",
+   "a": "PF-98292fe9d9",
+   "b": "PARQUE EOLICO HINOJAL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-98292fe9d9",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-98292fe9d9",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-98292fe9d9",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-98292fe9d9",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-98292fe9d9",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
    "a": "PF-acc252ad8b",
    "b": "PARQUE SOLAR ENERGY 02",
    "detalle": "Revocaciones: Apoderado solidario",
@@ -1003834,7 +1004453,7 @@
    "tipo": "persona",
    "a": "PF-8803a05689",
    "b": "RENNER ENERGIES HOLDCO ESPANA",
-   "detalle": "Apoderado",
+   "detalle": "Apoderado, Apoderado solidario",
    "fecha": "2024-02-22",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-38-46"
   },
@@ -1023423,36 +1024042,60 @@
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-89-46"
   },
   {
-   "tipo": "persona",
-   "a": "PF-4a002f737d",
-   "b": "ENCE HUELVA SOLAR 10",
-   "detalle": "Apo.Man.Soli",
-   "fecha": "2024-06-24",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-120-46"
-  },
-  {
-   "tipo": "persona",
+   "tipo": "historico",
    "a": "PF-4a002f737d",
    "b": "IBC SOLAR",
-   "detalle": "Apo.Man.Soli, Apoderado mancomunado",
-   "fecha": "2022-05-11",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-89-46"
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-46"
   },
   {
-   "tipo": "persona",
-   "a": "PF-28d458bce0",
-   "b": "ENCE HUELVA SOLAR 10",
-   "detalle": "Apo.Man.Soli",
-   "fecha": "2024-06-24",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-120-46"
+   "tipo": "historico",
+   "a": "PF-4a002f737d",
+   "b": "IBC SOLAR",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-46"
   },
   {
-   "tipo": "persona",
+   "tipo": "historico",
    "a": "PF-28d458bce0",
    "b": "IBC SOLAR",
-   "detalle": "Apo.Man.Soli, Apoderado mancomunado",
-   "fecha": "2022-05-11",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-89-46"
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-46"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-28d458bce0",
+   "b": "IBC SOLAR",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-46"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-28d458bce0",
+   "b": "IBC SOLAR",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-46"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-28d458bce0",
+   "b": "IBC SOLAR",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-46"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-28d458bce0",
+   "b": "IBC SOLAR",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-46"
   },
   {
    "tipo": "persona",
@@ -1026717,6 +1027360,38 @@
    "detalle": "Revocaciones: Apoderado",
    "fecha": "2026-01-20",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-12-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-bdcb239b9b",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-bdcb239b9b",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-bdcb239b9b",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-bdcb239b9b",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
   },
   {
    "tipo": "persona",
@@ -1069224,6 +1069899,46 @@
   },
   {
    "tipo": "historico",
+   "a": "PF-deccad2984",
+   "b": "PARQUE EOLICO HINOJAL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-deccad2984",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-deccad2984",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-deccad2984",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-deccad2984",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
    "a": "PF-1dd2be208d",
    "b": "SISTEMAS ENERGETICOS ARINAGA",
    "detalle": "Revocaciones: Apo.Man.Soli",
@@ -1087119,6 +1087834,54 @@
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-12-28"
   },
   {
+   "tipo": "historico",
+   "a": "PF-1365df8ec4",
+   "b": "PARQUE EOLICO HINOJAL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-1365df8ec4",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-1365df8ec4",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-1365df8ec4",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-1365df8ec4",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-1365df8ec4",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
    "tipo": "persona",
    "a": "PF-0802251b64",
    "b": "REPSOL FUELS SA AMPLIACION DEL OBJETO SOCIAL 2051",
@@ -1088648,6 +1089411,54 @@
   },
   {
    "tipo": "historico",
+   "a": "PF-80207c3c66",
+   "b": "PARQUE EOLICO HINOJAL",
+   "detalle": "Revocaciones: Apoderado solidario",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-80207c3c66",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-80207c3c66",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado solidario",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-80207c3c66",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-80207c3c66",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-80207c3c66",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado solidario",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
    "a": "PF-a59a29dea6",
    "b": "MONOCEROS SOLAR",
    "detalle": "Revocaciones: Apoderado",
@@ -1088677,6 +1089488,46 @@
    "detalle": "Revocaciones: Apoderado",
    "fecha": "2026-01-20",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-12-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-a59a29dea6",
+   "b": "PARQUE EOLICO HINOJAL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-a59a29dea6",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-a59a29dea6",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-a59a29dea6",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-a59a29dea6",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
   },
   {
    "tipo": "persona",
@@ -1088757,6 +1089608,22 @@
    "detalle": "Revocaciones: Apoderado",
    "fecha": "2026-01-20",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-12-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-26381af405",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-26381af405",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
   },
   {
    "tipo": "historico",
@@ -1099613,6 +1100480,46 @@
    "detalle": "Revocaciones: Apoderado mancomunado",
    "fecha": "2026-06-15",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-112-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-f8dc8c134b",
+   "b": "PARQUE EOLICO HINOJAL",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-f8dc8c134b",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-f8dc8c134b",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-f8dc8c134b",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-f8dc8c134b",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
   },
   {
    "tipo": "control",
@@ -1110856,6 +1111763,22 @@
   },
   {
    "tipo": "historico",
+   "a": "PF-21ed343704",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-21ed343704",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
    "a": "PF-3082a10f0d",
    "b": "ENERFIN RENOVABLES II",
    "detalle": "Revocaciones: Apoderado",
@@ -1111493,6 +1112416,46 @@
    "detalle": "Revocaciones: Apoderado",
    "fecha": "2026-01-20",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-12-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-38bef5f52b",
+   "b": "PARQUE EOLICO HINOJAL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-38bef5f52b",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-38bef5f52b",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-38bef5f52b",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-38bef5f52b",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
   },
   {
    "tipo": "persona",
@@ -1116752,14 +1117715,6 @@
   },
   {
    "tipo": "historico",
-   "a": "PF-5144a36842",
-   "b": "IBERICA RENOVABLES",
-   "detalle": "Ceses/Dimisiones: Adm. único",
-   "fecha": "2023-11-14",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2023-216-41"
-  },
-  {
-   "tipo": "historico",
    "a": "PF-a3f77747ad",
    "b": "JORGE ENERGY I",
    "detalle": "Revocaciones: Apoderado",
@@ -1116805,14 +1117760,6 @@
    "detalle": "Revocaciones: Apoderado",
    "fecha": "2023-11-15",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2023-217-28"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-456c8c89d4",
-   "b": "IBERICA RENOVABLES",
-   "detalle": "Revocaciones: Apoderado",
-   "fecha": "2023-11-15",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2023-217-41"
   },
   {
    "tipo": "persona",
@@ -1119061,6 +1120008,22 @@
    "detalle": "Revocaciones: Apoderado",
    "fecha": "2026-01-20",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-12-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-868c00d762",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-868c00d762",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
   },
   {
    "tipo": "historico",
@@ -1124424,6 +1125387,14 @@
   },
   {
    "tipo": "historico",
+   "a": "PF-d54aedfe74",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
    "a": "PF-d5877df503",
    "b": "DISTRICT HEATING ECO ENERGIAS",
    "detalle": "Revocaciones: Apo.Man.Soli",
@@ -1126045,6 +1127016,22 @@
    "detalle": "Revocaciones: Apoderado",
    "fecha": "2026-01-20",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-12-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-9c6d6404d9",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-9c6d6404d9",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
   },
   {
    "tipo": "historico",
@@ -1129941,6 +1130928,46 @@
    "detalle": "Revocaciones: Apoderado",
    "fecha": "2026-01-20",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-12-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-f356000050",
+   "b": "PARQUE EOLICO HINOJAL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-f356000050",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-f356000050",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-f356000050",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-f356000050",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
   },
   {
    "tipo": "historico",
@@ -1147953,14 +1148980,6 @@
   {
    "tipo": "persona",
    "a": "PF-14fe3dbed1",
-   "b": "IBERICA RENOVABLES",
-   "detalle": "Apoderado mancomunado",
-   "fecha": "2026-10-26",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-206-41"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-14fe3dbed1",
    "b": "SUSTAINABLE ENERGY ONE",
    "detalle": "Apoderado mancomunado",
    "fecha": "2026-08-14",
@@ -1147969,26 +1148988,10 @@
   {
    "tipo": "persona",
    "a": "PF-06b622e228",
-   "b": "IBERICA RENOVABLES",
-   "detalle": "Apoderado mancomunado",
-   "fecha": "2026-10-26",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-206-41"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-06b622e228",
    "b": "SUSTAINABLE ENERGY ONE",
    "detalle": "Apoderado mancomunado",
    "fecha": "2026-08-14",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-156-28"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-b836e4ae51",
-   "b": "IBERICA RENOVABLES",
-   "detalle": "Apoderado mancomunado",
-   "fecha": "2026-10-26",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-206-41"
   },
   {
    "tipo": "historico",
@@ -1148879,6 +1149882,22 @@
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-14-41"
   },
   {
+   "tipo": "historico",
+   "a": "PF-858a435dde",
+   "b": "IBC SOLAR",
+   "detalle": "Revocaciones: Apo.Man.Soli",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-46"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-858a435dde",
+   "b": "IBC SOLAR",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-46"
+  },
+  {
    "tipo": "persona",
    "a": "PF-858a435dde",
    "b": "ENCE HUELVA SOLAR 10",
@@ -1148893,14 +1149912,6 @@
    "detalle": "Apo.Man.Soli",
    "fecha": "2025-01-22",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-14-41"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-858a435dde",
-   "b": "IBC SOLAR",
-   "detalle": "Apoderado mancomunado",
-   "fecha": "2024-10-03",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-191-46"
   },
   {
    "tipo": "control",
@@ -1149445,6 +1150456,22 @@
    "detalle": "Revocaciones: Apoderado",
    "fecha": "2026-01-20",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-12-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-9d8232704a",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-9d8232704a",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
   },
   {
    "tipo": "historico",
@@ -1154128,6 +1155155,46 @@
   },
   {
    "tipo": "historico",
+   "a": "PF-94ddc56d2d",
+   "b": "PARQUE EOLICO HINOJAL",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-94ddc56d2d",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-94ddc56d2d",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-94ddc56d2d",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-94ddc56d2d",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
    "a": "PF-7350f5f0a0",
    "b": "MONOCEROS SOLAR",
    "detalle": "Revocaciones: Apoderado",
@@ -1154168,6 +1155235,46 @@
   },
   {
    "tipo": "historico",
+   "a": "PF-7350f5f0a0",
+   "b": "PARQUE EOLICO HINOJAL",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-7350f5f0a0",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-7350f5f0a0",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-7350f5f0a0",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-7350f5f0a0",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
    "a": "PF-a09986aa2d",
    "b": "MONOCEROS SOLAR",
    "detalle": "Revocaciones: Apoderado",
@@ -1154181,6 +1155288,22 @@
    "detalle": "Revocaciones: Apoderado",
    "fecha": "2026-01-20",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-12-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-a09986aa2d",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-a09986aa2d",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
   },
   {
    "tipo": "historico",
@@ -1154200,6 +1155323,22 @@
   },
   {
    "tipo": "historico",
+   "a": "PF-11cddbd040",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-11cddbd040",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
    "a": "PF-9567d54b6c",
    "b": "MONOCEROS SOLAR",
    "detalle": "Revocaciones: Apoderado",
@@ -1154213,6 +1155352,22 @@
    "detalle": "Revocaciones: Apoderado",
    "fecha": "2026-01-20",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-12-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-9567d54b6c",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-9567d54b6c",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
   },
   {
    "tipo": "historico",
@@ -1154232,6 +1155387,22 @@
   },
   {
    "tipo": "historico",
+   "a": "PF-1a58778578",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-1a58778578",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
    "a": "PF-a077aa3c6d",
    "b": "MONOCEROS SOLAR",
    "detalle": "Revocaciones: Apoderado",
@@ -1154245,6 +1155416,22 @@
    "detalle": "Revocaciones: Apoderado",
    "fecha": "2026-01-20",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-12-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-a077aa3c6d",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-a077aa3c6d",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
   },
   {
    "tipo": "historico",
@@ -1154264,19 +1155451,43 @@
   },
   {
    "tipo": "historico",
-   "a": "PF-278d1ff98e",
-   "b": "MONOCEROS SOLAR",
+   "a": "PF-bed8172eb4",
+   "b": "EOLICA DE SIERRA MINISTRA",
    "detalle": "Revocaciones: Apoderado",
-   "fecha": "2026-01-20",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-12-28"
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-bed8172eb4",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
   },
   {
    "tipo": "historico",
    "a": "PF-278d1ff98e",
+   "b": "MONOCEROS SOLAR",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-01-20",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-12-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-278d1ff98e",
    "b": "LIPE SOLAR",
    "detalle": "Revocaciones: Apoderado",
    "fecha": "2026-01-20",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-12-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-278d1ff98e",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
   },
   {
    "tipo": "historico",
@@ -1154312,6 +1155523,46 @@
   },
   {
    "tipo": "historico",
+   "a": "PF-dea0f2fe3b",
+   "b": "PARQUE EOLICO HINOJAL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-dea0f2fe3b",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-dea0f2fe3b",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-dea0f2fe3b",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-dea0f2fe3b",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
    "a": "PF-aed4e64a05",
    "b": "MONOCEROS SOLAR",
    "detalle": "Revocaciones: Apoderado",
@@ -1154341,6 +1155592,30 @@
    "detalle": "Revocaciones: Apoderado",
    "fecha": "2026-01-20",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-12-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-aed4e64a05",
+   "b": "PARQUE EOLICO HINOJAL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-aed4e64a05",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-aed4e64a05",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
   },
   {
    "tipo": "historico",
@@ -1154357,6 +1155632,22 @@
    "detalle": "Revocaciones: Apoderado",
    "fecha": "2026-01-20",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-12-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-4f322a1a26",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-4f322a1a26",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
   },
   {
    "tipo": "persona",
@@ -1155824,6 +1157115,14 @@
   },
   {
    "tipo": "historico",
+   "a": "PF-f124a1cccd",
+   "b": "IBC SOLAR",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-46"
+  },
+  {
+   "tipo": "historico",
    "a": "PF-554895b739",
    "b": "DESARROLLOS RENOVABLES FV LANZA",
    "detalle": "Revocaciones: Apoderado solidario",
@@ -1156935,6 +1158234,30 @@
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-226-28"
   },
   {
+   "tipo": "historico",
+   "a": "PF-73747df2f4",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-73747df2f4",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-27029f82f7",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
    "tipo": "persona",
    "a": "PF-27029f82f7",
    "b": "ENERGIAS EOLICAS Y ECOLOGICAS 53",
@@ -1156949,14 +1158272,6 @@
    "detalle": "Apoderado mancomunado",
    "fecha": "2025-04-15",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-73-28"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-27029f82f7",
-   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
-   "detalle": "Apoderado",
-   "fecha": "2025-02-25",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-38-28"
   },
   {
    "tipo": "persona",
@@ -1159503,6 +1160818,30 @@
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-112-28"
   },
   {
+   "tipo": "historico",
+   "a": "PF-0ac1739625",
+   "b": "PARQUE EOLICO HINOJAL",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-0ac1739625",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-0ac1739625",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
    "tipo": "persona",
    "a": "PF-0ac1739625",
    "b": "ENERGIAS EOLICAS Y ECOLOGICAS 53",
@@ -1159513,31 +1160852,7 @@
   {
    "tipo": "persona",
    "a": "PF-0ac1739625",
-   "b": "EOLICA DE SIERRA MINISTRA",
-   "detalle": "Apoderado mancomunado",
-   "fecha": "2024-11-27",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-229-28"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-0ac1739625",
    "b": "PARC EOLIC MUDEFER",
-   "detalle": "Apoderado mancomunado",
-   "fecha": "2024-11-27",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-229-28"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-0ac1739625",
-   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
-   "detalle": "Apoderado mancomunado",
-   "fecha": "2024-12-03",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-233-28"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-0ac1739625",
-   "b": "PARQUE EOLICO HINOJAL",
    "detalle": "Apoderado mancomunado",
    "fecha": "2024-11-27",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-229-28"
@@ -1159592,6 +1160907,30 @@
   },
   {
    "tipo": "historico",
+   "a": "PF-37494467f8",
+   "b": "PARQUE EOLICO HINOJAL",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-37494467f8",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-37494467f8",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
    "a": "PF-af0147ed48",
    "b": "MONOCEROS SOLAR",
    "detalle": "Revocaciones: Apoderado mancomunado",
@@ -1159613,6 +1160952,30 @@
    "detalle": "Revocaciones: Apoderado mancomunado",
    "fecha": "2026-06-15",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-112-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-af0147ed48",
+   "b": "PARQUE EOLICO HINOJAL",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-af0147ed48",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-af0147ed48",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
   },
   {
    "tipo": "historico",
@@ -1159640,6 +1161003,30 @@
   },
   {
    "tipo": "historico",
+   "a": "PF-c6d0e931a0",
+   "b": "PARQUE EOLICO HINOJAL",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-c6d0e931a0",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-c6d0e931a0",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
    "a": "PF-af1890fe54",
    "b": "MONOCEROS SOLAR",
    "detalle": "Revocaciones: Apoderado mancomunado",
@@ -1159661,6 +1161048,30 @@
    "detalle": "Revocaciones: Apoderado mancomunado",
    "fecha": "2026-06-15",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-112-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-af1890fe54",
+   "b": "PARQUE EOLICO HINOJAL",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-af1890fe54",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-af1890fe54",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
   },
   {
    "tipo": "historico",
@@ -1159688,6 +1161099,30 @@
   },
   {
    "tipo": "historico",
+   "a": "PF-3ea02a2fbb",
+   "b": "PARQUE EOLICO HINOJAL",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-3ea02a2fbb",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-3ea02a2fbb",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
    "a": "PF-e9876f2abd",
    "b": "MONOCEROS SOLAR",
    "detalle": "Revocaciones: Apoderado mancomunado",
@@ -1159709,6 +1161144,30 @@
    "detalle": "Revocaciones: Apoderado mancomunado",
    "fecha": "2026-06-15",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-112-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-e9876f2abd",
+   "b": "PARQUE EOLICO HINOJAL",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-e9876f2abd",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-e9876f2abd",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
   },
   {
    "tipo": "persona",
@@ -1159721,31 +1161180,7 @@
   {
    "tipo": "persona",
    "a": "PF-e9876f2abd",
-   "b": "EOLICA DE SIERRA MINISTRA",
-   "detalle": "Apoderado mancomunado",
-   "fecha": "2024-11-27",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-229-28"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-e9876f2abd",
    "b": "PARC EOLIC MUDEFER",
-   "detalle": "Apoderado mancomunado",
-   "fecha": "2024-11-27",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-229-28"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-e9876f2abd",
-   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
-   "detalle": "Apoderado mancomunado",
-   "fecha": "2024-12-03",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-233-28"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-e9876f2abd",
-   "b": "PARQUE EOLICO HINOJAL",
    "detalle": "Apoderado mancomunado",
    "fecha": "2024-11-27",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-229-28"
@@ -1159799,6 +1161234,30 @@
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-112-28"
   },
   {
+   "tipo": "historico",
+   "a": "PF-0379fd9266",
+   "b": "PARQUE EOLICO HINOJAL",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-0379fd9266",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-0379fd9266",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
    "tipo": "persona",
    "a": "PF-0379fd9266",
    "b": "ENERGIAS EOLICAS Y ECOLOGICAS 53",
@@ -1159809,31 +1161268,7 @@
   {
    "tipo": "persona",
    "a": "PF-0379fd9266",
-   "b": "EOLICA DE SIERRA MINISTRA",
-   "detalle": "Apoderado mancomunado",
-   "fecha": "2024-11-27",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-229-28"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-0379fd9266",
    "b": "PARC EOLIC MUDEFER",
-   "detalle": "Apoderado mancomunado",
-   "fecha": "2024-11-27",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-229-28"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-0379fd9266",
-   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
-   "detalle": "Apoderado mancomunado",
-   "fecha": "2024-12-03",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-233-28"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-0379fd9266",
-   "b": "PARQUE EOLICO HINOJAL",
    "detalle": "Apoderado mancomunado",
    "fecha": "2024-11-27",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-229-28"
@@ -1159879,6 +1161314,30 @@
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-112-28"
   },
   {
+   "tipo": "historico",
+   "a": "PF-a622e8b53f",
+   "b": "PARQUE EOLICO HINOJAL",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-a622e8b53f",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-a622e8b53f",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
    "tipo": "persona",
    "a": "PF-a622e8b53f",
    "b": "ENERGIAS EOLICAS Y ECOLOGICAS 53",
@@ -1159889,31 +1161348,7 @@
   {
    "tipo": "persona",
    "a": "PF-a622e8b53f",
-   "b": "EOLICA DE SIERRA MINISTRA",
-   "detalle": "Apoderado mancomunado",
-   "fecha": "2024-11-27",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-229-28"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-a622e8b53f",
    "b": "PARC EOLIC MUDEFER",
-   "detalle": "Apoderado mancomunado",
-   "fecha": "2024-11-27",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-229-28"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-a622e8b53f",
-   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
-   "detalle": "Apoderado mancomunado",
-   "fecha": "2024-12-03",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-233-28"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-a622e8b53f",
-   "b": "PARQUE EOLICO HINOJAL",
    "detalle": "Apoderado mancomunado",
    "fecha": "2024-11-27",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-229-28"
@@ -1159968,6 +1161403,30 @@
   },
   {
    "tipo": "historico",
+   "a": "PF-92dd523a33",
+   "b": "PARQUE EOLICO HINOJAL",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-92dd523a33",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-92dd523a33",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
    "a": "PF-96d98e4b63",
    "b": "MONOCEROS SOLAR",
    "detalle": "Revocaciones: Apoderado mancomunado",
@@ -1159992,6 +1161451,30 @@
   },
   {
    "tipo": "historico",
+   "a": "PF-96d98e4b63",
+   "b": "PARQUE EOLICO HINOJAL",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-96d98e4b63",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-96d98e4b63",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
    "a": "PF-5dd02c8462",
    "b": "MONOCEROS SOLAR",
    "detalle": "Revocaciones: Apoderado mancomunado",
@@ -1160013,6 +1161496,30 @@
    "detalle": "Revocaciones: Apoderado mancomunado",
    "fecha": "2026-06-15",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-112-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-5dd02c8462",
+   "b": "PARQUE EOLICO HINOJAL",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-5dd02c8462",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-5dd02c8462",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
   },
   {
    "tipo": "persona",
@@ -1160025,31 +1161532,7 @@
   {
    "tipo": "persona",
    "a": "PF-5dd02c8462",
-   "b": "EOLICA DE SIERRA MINISTRA",
-   "detalle": "Apoderado mancomunado",
-   "fecha": "2024-11-27",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-229-28"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-5dd02c8462",
    "b": "PARC EOLIC MUDEFER",
-   "detalle": "Apoderado mancomunado",
-   "fecha": "2024-11-27",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-229-28"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-5dd02c8462",
-   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
-   "detalle": "Apoderado mancomunado",
-   "fecha": "2024-12-03",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-233-28"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-5dd02c8462",
-   "b": "PARQUE EOLICO HINOJAL",
    "detalle": "Apoderado mancomunado",
    "fecha": "2024-11-27",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-229-28"
@@ -1160104,6 +1161587,30 @@
   },
   {
    "tipo": "historico",
+   "a": "PF-5af943e9b4",
+   "b": "PARQUE EOLICO HINOJAL",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-5af943e9b4",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-5af943e9b4",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
    "a": "PF-fbb34366c4",
    "b": "MONOCEROS SOLAR",
    "detalle": "Revocaciones: Apoderado mancomunado",
@@ -1160125,6 +1161632,30 @@
    "detalle": "Revocaciones: Apoderado mancomunado",
    "fecha": "2026-06-15",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-112-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-fbb34366c4",
+   "b": "PARQUE EOLICO HINOJAL",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-fbb34366c4",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-fbb34366c4",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
   },
   {
    "tipo": "administra",
@@ -1161773,6 +1163304,30 @@
    "detalle": "Revocaciones: Apoderado",
    "fecha": "2026-01-20",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-12-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-cf25ab523c",
+   "b": "PARQUE EOLICO HINOJAL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-cf25ab523c",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-cf25ab523c",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
   },
   {
    "tipo": "persona",
@@ -1167373,6 +1168928,14 @@
    "detalle": "Apo.Man.Soli",
    "fecha": "2025-01-22",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-14-41"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-a451a5c37d",
+   "b": "IBC SOLAR",
+   "detalle": "Apoderado mancomunado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-46"
   },
   {
    "tipo": "historico",
@@ -1177225,6 +1178788,14 @@
   {
    "tipo": "persona",
    "a": "PF-af536e886d",
+   "b": "EOLICA ALTA ANOIA",
+   "detalle": "ADM.CONJUNTO",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-08"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-af536e886d",
    "b": "LUMBIER ENERGY JUDAS",
    "detalle": "ADM.CONJUNTO",
    "fecha": "2026-11-27",
@@ -1185007,6 +1186578,14 @@
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-100-48"
   },
   {
+   "tipo": "persona",
+   "a": "PF-dc142e368c",
+   "b": "IBERDROLA RENOVABLES ENERGIA",
+   "detalle": "Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-48"
+  },
+  {
    "tipo": "historico",
    "a": "PF-c0087b0230",
    "b": "BIORIG ENERGY",
@@ -1185429,6 +1187008,14 @@
    "detalle": "Apoderado mancomunado, Apoderado solidario",
    "fecha": "2025-10-27",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-205-28"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-52c0d419ba",
+   "b": "IBERDROLA RENOVABLES ENERGIA",
+   "detalle": "Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-48"
   },
   {
    "tipo": "persona",
@@ -1198039,6 +1199626,30 @@
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-110-28"
   },
   {
+   "tipo": "historico",
+   "a": "PF-4a99b2a08a",
+   "b": "PARQUE EOLICO HINOJAL",
+   "detalle": "Revocaciones: Apoderado solidario",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-4a99b2a08a",
+   "b": "EOLICA DE SIERRA MINISTRA",
+   "detalle": "Revocaciones: Apoderado solidario",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-4a99b2a08a",
+   "b": "PARQUE EOLICO ENERGIA PUERTOSOL",
+   "detalle": "Revocaciones: Apoderado solidario",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
+  },
+  {
    "tipo": "persona",
    "a": "PF-9d94f6716e",
    "b": "PSF LOS FRAILES",
@@ -1198069,6 +1199680,14 @@
    "detalle": "Apoderado",
    "fecha": "2026-06-16",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-113-48"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-c00cd299b4",
+   "b": "LOGRONO ECO ENERGIAS",
+   "detalle": "Apoderado",
+   "fecha": "2026-12-14",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-28"
   },
   {
    "tipo": "persona",
@@ -1201157,14 +1202776,6 @@
    "detalle": "Apoderado solidario",
    "fecha": "2026-08-13",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-155-41"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-5f5653eb3c",
-   "b": "IBERICA RENOVABLES",
-   "detalle": "Apoderado mancomunado",
-   "fecha": "2026-10-26",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-206-41"
   },
   {
    "tipo": "persona",
@@ -1217256,6 +1218867,11 @@
   },
   {
    "tipo": "conjunta",
+   "id": "AXIOMA ENERGIA ESPANA",
+   "sociedades": 2
+  },
+  {
+   "tipo": "conjunta",
    "id": "AXORA ENERGIA",
    "sociedades": 3
   },
@@ -1226992,7 +1228608,7 @@
   {
    "tipo": "conjunta",
    "id": "LIBIENERGY INDUS",
-   "sociedades": 3
+   "sociedades": 2
   },
   {
    "tipo": "conjunta",
@@ -1229331,6 +1230947,11 @@
   },
   {
    "tipo": "conjunta",
+   "id": "POLYPAL STORAGE SYSTEMS",
+   "sociedades": 2
+  },
+  {
+   "tipo": "conjunta",
    "id": "PONIENTE DESALACION",
    "sociedades": 3
   },
@@ -1230211,6 +1231832,16 @@
   },
   {
    "tipo": "conjunta",
+   "id": "REGENERA OPS NUEVE",
+   "sociedades": 2
+  },
+  {
+   "tipo": "conjunta",
+   "id": "REGENERA OPS SEIS",
+   "sociedades": 2
+  },
+  {
+   "tipo": "conjunta",
    "id": "RELUZCA ENERGIA",
    "sociedades": 3
   },
@@ -1230703,6 +1232334,11 @@
    "tipo": "conjunta",
    "id": "SALMON IMASDE AGRUPACION DE INTERES ECONOMICO",
    "sociedades": 1
+  },
+  {
+   "tipo": "conjunta",
+   "id": "SAMARINCHA ENERGIA",
+   "sociedades": 2
   },
   {
    "tipo": "conjunta",
@@ -1232276,11 +1233912,6 @@
   },
   {
    "tipo": "conjunta",
-   "id": "URBILIZA RENOVABLES",
-   "sociedades": 2
-  },
-  {
-   "tipo": "conjunta",
    "id": "URBION SOLAR",
    "sociedades": 2
   },
@@ -1233132,12 +1234763,12 @@
   {
    "tipo": "persona",
    "id": "PF-0a6614fb6c",
-   "sociedades": 297
+   "sociedades": 298
   },
   {
    "tipo": "sociedad",
    "id": "IGNIS EQUITY HOLDINGS",
-   "sociedades": 195
+   "sociedades": 196
   },
   {
    "tipo": "sociedad",
@@ -1233182,12 +1234813,12 @@
   {
    "tipo": "persona",
    "id": "PF-45144259b5",
-   "sociedades": 288
+   "sociedades": 287
   },
   {
    "tipo": "persona",
    "id": "PF-2ace2a59f4",
-   "sociedades": 395
+   "sociedades": 393
   },
   {
    "tipo": "sociedad",
@@ -1233397,7 +1235028,7 @@
   {
    "tipo": "persona",
    "id": "PF-33b81c4112",
-   "sociedades": 429
+   "sociedades": 427
   },
   {
    "tipo": "persona",
@@ -1233457,17 +1235088,17 @@
   {
    "tipo": "persona",
    "id": "PF-b13da05228",
-   "sociedades": 351
+   "sociedades": 349
   },
   {
    "tipo": "persona",
    "id": "PF-e23f3c61b6",
-   "sociedades": 350
+   "sociedades": 348
   },
   {
    "tipo": "persona",
    "id": "PF-231865a7ee",
-   "sociedades": 353
+   "sociedades": 350
   },
   {
    "tipo": "persona",
@@ -1233537,12 +1235168,12 @@
   {
    "tipo": "persona",
    "id": "PF-0e57d5a80b",
-   "sociedades": 55
+   "sociedades": 54
   },
   {
    "tipo": "persona",
    "id": "PF-c2c1cd5264",
-   "sociedades": 62
+   "sociedades": 61
   },
   {
    "tipo": "persona",
@@ -1233592,7 +1235223,7 @@
   {
    "tipo": "persona",
    "id": "PF-923228b5b8",
-   "sociedades": 354
+   "sociedades": 351
   },
   {
    "tipo": "persona",
@@ -1234062,7 +1235693,7 @@
   {
    "tipo": "persona",
    "id": "PF-ecde29ee7c",
-   "sociedades": 43
+   "sociedades": 42
   },
   {
    "tipo": "persona",
@@ -1234382,7 +1236013,7 @@
   {
    "tipo": "persona",
    "id": "PF-e4f5d62f7c",
-   "sociedades": 109
+   "sociedades": 107
   },
   {
    "tipo": "persona",
@@ -1234512,7 +1236143,7 @@
   {
    "tipo": "persona",
    "id": "PF-f3b3ad2987",
-   "sociedades": 153
+   "sociedades": 154
   },
   {
    "tipo": "persona",
@@ -1234667,7 +1236298,7 @@
   {
    "tipo": "persona",
    "id": "PF-6d088a2298",
-   "sociedades": 54
+   "sociedades": 51
   },
   {
    "tipo": "persona",
@@ -1234747,7 +1236378,7 @@
   {
    "tipo": "persona",
    "id": "PF-d5a115e2ee",
-   "sociedades": 48
+   "sociedades": 47
   },
   {
    "tipo": "sociedad",
@@ -1234847,7 +1236478,7 @@
   {
    "tipo": "persona",
    "id": "PF-98292fe9d9",
-   "sociedades": 119
+   "sociedades": 116
   },
   {
    "tipo": "persona",
@@ -1234987,7 +1236618,7 @@
   {
    "tipo": "persona",
    "id": "PF-bdcb239b9b",
-   "sociedades": 98
+   "sociedades": 96
   },
   {
    "tipo": "sociedad",
@@ -1235322,7 +1236953,7 @@
   {
    "tipo": "persona",
    "id": "PF-deccad2984",
-   "sociedades": 99
+   "sociedades": 96
   },
   {
    "tipo": "persona",
@@ -1235407,7 +1237038,7 @@
   {
    "tipo": "persona",
    "id": "PF-1365df8ec4",
-   "sociedades": 100
+   "sociedades": 97
   },
   {
    "tipo": "sociedad",
@@ -1235447,17 +1237078,17 @@
   {
    "tipo": "persona",
    "id": "PF-80207c3c66",
-   "sociedades": 103
+   "sociedades": 100
   },
   {
    "tipo": "persona",
    "id": "PF-a59a29dea6",
-   "sociedades": 101
+   "sociedades": 98
   },
   {
    "tipo": "persona",
    "id": "PF-26381af405",
-   "sociedades": 97
+   "sociedades": 95
   },
   {
    "tipo": "sociedad",
@@ -1235522,7 +1237153,7 @@
   {
    "tipo": "persona",
    "id": "PF-f8dc8c134b",
-   "sociedades": 97
+   "sociedades": 94
   },
   {
    "tipo": "sociedad",
@@ -1235582,7 +1237213,7 @@
   {
    "tipo": "persona",
    "id": "PF-21ed343704",
-   "sociedades": 86
+   "sociedades": 84
   },
   {
    "tipo": "persona",
@@ -1235597,7 +1237228,7 @@
   {
    "tipo": "persona",
    "id": "PF-38bef5f52b",
-   "sociedades": 109
+   "sociedades": 106
   },
   {
    "tipo": "sociedad",
@@ -1235627,7 +1237258,7 @@
   {
    "tipo": "persona",
    "id": "PF-675ca6cab6",
-   "sociedades": 78
+   "sociedades": 79
   },
   {
    "tipo": "persona",
@@ -1235667,7 +1237298,7 @@
   {
    "tipo": "persona",
    "id": "PF-868c00d762",
-   "sociedades": 95
+   "sociedades": 93
   },
   {
    "tipo": "sociedad",
@@ -1235707,12 +1237338,12 @@
   {
    "tipo": "persona",
    "id": "PF-6a3be94725",
-   "sociedades": 62
+   "sociedades": 61
   },
   {
    "tipo": "persona",
    "id": "PF-9c6d6404d9",
-   "sociedades": 95
+   "sociedades": 93
   },
   {
    "tipo": "persona",
@@ -1235732,7 +1237363,7 @@
   {
    "tipo": "persona",
    "id": "PF-f356000050",
-   "sociedades": 109
+   "sociedades": 106
   },
   {
    "tipo": "sociedad",
@@ -1235967,7 +1237598,7 @@
   {
    "tipo": "persona",
    "id": "PF-9d8232704a",
-   "sociedades": 95
+   "sociedades": 93
   },
   {
    "tipo": "persona",
@@ -1235992,62 +1237623,62 @@
   {
    "tipo": "persona",
    "id": "PF-94ddc56d2d",
-   "sociedades": 95
+   "sociedades": 92
   },
   {
    "tipo": "persona",
    "id": "PF-7350f5f0a0",
-   "sociedades": 96
+   "sociedades": 93
   },
   {
    "tipo": "persona",
    "id": "PF-a09986aa2d",
-   "sociedades": 95
+   "sociedades": 93
   },
   {
    "tipo": "persona",
    "id": "PF-11cddbd040",
-   "sociedades": 94
+   "sociedades": 92
   },
   {
    "tipo": "persona",
    "id": "PF-9567d54b6c",
-   "sociedades": 94
+   "sociedades": 92
   },
   {
    "tipo": "persona",
    "id": "PF-1a58778578",
-   "sociedades": 94
+   "sociedades": 92
   },
   {
    "tipo": "persona",
    "id": "PF-a077aa3c6d",
-   "sociedades": 94
+   "sociedades": 92
   },
   {
    "tipo": "persona",
    "id": "PF-bed8172eb4",
-   "sociedades": 95
+   "sociedades": 93
   },
   {
    "tipo": "persona",
    "id": "PF-278d1ff98e",
-   "sociedades": 69
+   "sociedades": 68
   },
   {
    "tipo": "persona",
    "id": "PF-dea0f2fe3b",
-   "sociedades": 108
+   "sociedades": 105
   },
   {
    "tipo": "persona",
    "id": "PF-aed4e64a05",
-   "sociedades": 67
+   "sociedades": 65
   },
   {
    "tipo": "persona",
    "id": "PF-4f322a1a26",
-   "sociedades": 94
+   "sociedades": 92
   },
   {
    "tipo": "sociedad",
@@ -1236057,7 +1237688,7 @@
   {
    "tipo": "persona",
    "id": "PF-73747df2f4",
-   "sociedades": 75
+   "sociedades": 74
   },
   {
    "tipo": "sociedad",
@@ -1236082,47 +1237713,47 @@
   {
    "tipo": "persona",
    "id": "PF-37494467f8",
-   "sociedades": 84
+   "sociedades": 81
   },
   {
    "tipo": "persona",
    "id": "PF-af0147ed48",
-   "sociedades": 82
+   "sociedades": 79
   },
   {
    "tipo": "persona",
    "id": "PF-c6d0e931a0",
-   "sociedades": 83
+   "sociedades": 80
   },
   {
    "tipo": "persona",
    "id": "PF-af1890fe54",
-   "sociedades": 83
+   "sociedades": 80
   },
   {
    "tipo": "persona",
    "id": "PF-3ea02a2fbb",
-   "sociedades": 84
+   "sociedades": 81
   },
   {
    "tipo": "persona",
    "id": "PF-92dd523a33",
-   "sociedades": 83
+   "sociedades": 80
   },
   {
    "tipo": "persona",
    "id": "PF-96d98e4b63",
-   "sociedades": 83
+   "sociedades": 80
   },
   {
    "tipo": "persona",
    "id": "PF-5af943e9b4",
-   "sociedades": 82
+   "sociedades": 79
   },
   {
    "tipo": "persona",
    "id": "PF-fbb34366c4",
-   "sociedades": 82
+   "sociedades": 79
   },
   {
    "tipo": "sociedad",
@@ -1236147,7 +1237778,7 @@
   {
    "tipo": "persona",
    "id": "PF-cf25ab523c",
-   "sociedades": 95
+   "sociedades": 92
   },
   {
    "tipo": "sociedad",
@@ -1236492,7 +1238123,7 @@
   {
    "tipo": "persona",
    "id": "PF-4a99b2a08a",
-   "sociedades": 67
+   "sociedades": 64
   },
   {
    "tipo": "persona",
@@ -1236582,16 +1238213,16 @@
   {
    "tipo": "domicilio",
    "id": "Calle Orense 34, Torre Norte, planta 10, CP 28020 Madrid",
-   "sociedades": 14
-  },
-  {
-   "tipo": "domicilio",
-   "id": "calle Ribera del Loira, 28, 28042, Madrid",
-   "sociedades": 9
+   "sociedades": 15
   },
   {
    "tipo": "domicilio",
    "id": "C/ Ribera del Loira, 60, 28042 Madrid",
+   "sociedades": 9
+  },
+  {
+   "tipo": "domicilio",
+   "id": "calle Ribera del Loira, 28, 28042, Madrid",
    "sociedades": 9
   },
   {
@@ -1236691,8 +1238322,8 @@
   },
   {
    "tipo": "domicilio",
-   "id": "PASEO DE LAS DELICIAS 3 4º I - CP 41001 (SEVILLA)",
-   "sociedades": 15
+   "id": "Paseo Cristóbal Colón, n.º 20, 41001 – Sevilla",
+   "sociedades": 61
   },
   {
    "tipo": "domicilio",
@@ -1236701,8 +1238332,8 @@
   },
   {
    "tipo": "domicilio",
-   "id": "Paseo Cristóbal Colón, n.º 20, 41001 – Sevilla",
-   "sociedades": 61
+   "id": "AVDA DE LA CONSTITUCION 34 1 - IZQUIERDA, CP 41001 (SEVILLA)",
+   "sociedades": 14
   },
   {
    "tipo": "domicilio",
@@ -1236711,8 +1238342,8 @@
   },
   {
    "tipo": "domicilio",
-   "id": "AVDA DE LA CONSTITUCION 34 1 - IZQUIERDA, CP 41001 (SEVILLA)",
-   "sociedades": 14
+   "id": "PASEO DE LAS DELICIAS 3 4º I - CP 41001 (SEVILLA)",
+   "sociedades": 15
   },
   {
    "tipo": "domicilio",
@@ -1236816,13 +1238447,8 @@
   },
   {
    "tipo": "domicilio",
-   "id": "C/ MARQUES DE MOLINS, 13 1º d 02001 (ALBACETE)",
-   "sociedades": 16
-  },
-  {
-   "tipo": "domicilio",
-   "id": "C/ MARQUES DE VILLORES, 8 2º 02001 (ALBACETE)",
-   "sociedades": 24
+   "id": "C/ MUELLE, 10 entreplanta dere 02001 (ALBACETE)",
+   "sociedades": 15
   },
   {
    "tipo": "domicilio",
@@ -1236836,8 +1238462,13 @@
   },
   {
    "tipo": "domicilio",
-   "id": "C/ MUELLE, 10 entreplanta dere 02001 (ALBACETE)",
-   "sociedades": 15
+   "id": "C/ MARQUES DE VILLORES, 8 2º 02001 (ALBACETE)",
+   "sociedades": 24
+  },
+  {
+   "tipo": "domicilio",
+   "id": "C/ MARQUES DE MOLINS, 13 1º d 02001 (ALBACETE)",
+   "sociedades": 16
   },
   {
    "tipo": "domicilio",
