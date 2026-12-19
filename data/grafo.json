@@ -1,10 +1,10 @@
 {
- "generado": "2026-12-18",
+ "generado": "2026-12-19",
  "umbral_mw": 50.0,
  "resumen": {
-  "actos_boe": 5551,
+  "actos_boe": 5552,
   "inscripciones_borme": 151385,
-  "sociedades": 6693,
+  "sociedades": 6694,
   "instalaciones": 2102,
   "grupos": 281,
   "indicios": 189
@@ -238357,6 +238357,20 @@
    ],
    "en_boe": false,
    "grupo": "ADEJE SOLAR"
+  },
+  "GLOBAL ATARAZANA": {
+   "id": "GLOBAL ATARAZANA",
+   "nombres": [
+    "Global Atarazana, SL"
+   ],
+   "nifs": [],
+   "domicilios": [],
+   "actos_boe": [
+    "BOE-A-2026-26649"
+   ],
+   "borme": [],
+   "en_boe": true,
+   "grupo": "GLOBAL ATARAZANA"
   },
   "GLOBAL AZABU": {
    "id": "GLOBAL AZABU",
@@ -1240188,12 +1240202,12 @@
   },
   {
    "tipo": "domicilio",
-   "id": "C/ Ribera del Loira, 60, 28042 Madrid",
+   "id": "calle Ribera del Loira, 28, 28042, Madrid",
    "sociedades": 9
   },
   {
    "tipo": "domicilio",
-   "id": "calle Ribera del Loira, 28, 28042, Madrid",
+   "id": "C/ Ribera del Loira, 60, 28042 Madrid",
    "sociedades": 9
   },
   {
@@ -1240258,13 +1240272,13 @@
   },
   {
    "tipo": "domicilio",
-   "id": "Paseo de la Castellana 91, planta 11, 28046 Madrid",
-   "sociedades": 23
+   "id": "Paseo de la Castellana 259 D, planta 46, Torre Espacio, 28046 Madrid",
+   "sociedades": 16
   },
   {
    "tipo": "domicilio",
-   "id": "Paseo de la Castellana 259 D, planta 46, Torre Espacio, 28046 Madrid",
-   "sociedades": 16
+   "id": "Paseo de la Castellana 91, planta 11, 28046 Madrid",
+   "sociedades": 23
   },
   {
    "tipo": "domicilio",
@@ -1240293,23 +1240307,13 @@
   },
   {
    "tipo": "domicilio",
-   "id": "C/ RIOJA 25 1 - IZQUIERDA, CODIGO POSTAL 41001 (SEVILLA)",
-   "sociedades": 95
-  },
-  {
-   "tipo": "domicilio",
    "id": "Paseo Cristóbal Colón, n.º 20, 41001 – Sevilla",
    "sociedades": 61
   },
   {
    "tipo": "domicilio",
-   "id": "PASEO DELICIAS 1 - CP 41001 (SEVILLA)",
-   "sociedades": 13
-  },
-  {
-   "tipo": "domicilio",
-   "id": "PASEO DE LAS DELICIAS 3 4º I - CP 41001 (SEVILLA)",
-   "sociedades": 15
+   "id": "C/ RIOJA 25 1 - IZQUIERDA, CODIGO POSTAL 41001 (SEVILLA)",
+   "sociedades": 95
   },
   {
    "tipo": "domicilio",
@@ -1240318,13 +1240322,23 @@
   },
   {
    "tipo": "domicilio",
-   "id": "Avda. Diego Martínez Barrio, n.º 4, planta 7, oficina 4B, edificio Viapol Center, 41013 (Sevilla) y NIF B-90475260",
-   "sociedades": 23
+   "id": "PASEO DE LAS DELICIAS 3 4º I - CP 41001 (SEVILLA)",
+   "sociedades": 15
+  },
+  {
+   "tipo": "domicilio",
+   "id": "PASEO DELICIAS 1 - CP 41001 (SEVILLA)",
+   "sociedades": 13
   },
   {
    "tipo": "domicilio",
    "id": "AVDA MANUEL SIUROT 59 1º D - CP 41013 (SEVILLA)",
    "sociedades": 25
+  },
+  {
+   "tipo": "domicilio",
+   "id": "Avda. Diego Martínez Barrio, n.º 4, planta 7, oficina 4B, edificio Viapol Center, 41013 (Sevilla) y NIF B-90475260",
+   "sociedades": 23
   },
   {
    "tipo": "domicilio",
@@ -1240363,13 +1240377,13 @@
   },
   {
    "tipo": "domicilio",
-   "id": "C/ ESPALDILLAS DOS 6 - CP 41500 (ALCALA DE GUADAIRA)",
-   "sociedades": 19
+   "id": "C/ IRLANDA ( 13 - EDIFICIO CHAPARREJO, 41500ALCALA DE GUADAIRA)",
+   "sociedades": 22
   },
   {
    "tipo": "domicilio",
-   "id": "C/ IRLANDA ( 13 - EDIFICIO CHAPARREJO, 41500ALCALA DE GUADAIRA)",
-   "sociedades": 22
+   "id": "C/ ESPALDILLAS DOS 6 - CP 41500 (ALCALA DE GUADAIRA)",
+   "sociedades": 19
   },
   {
    "tipo": "domicilio",
@@ -1240418,8 +1240432,8 @@
   },
   {
    "tipo": "domicilio",
-   "id": "C/ MARQUES DE MOLINS, 13 1º d 02001 (ALBACETE)",
-   "sociedades": 16
+   "id": "C/ MARQUES DE VILLORES, 8 2º 02001 (ALBACETE)",
+   "sociedades": 24
   },
   {
    "tipo": "domicilio",
@@ -1240428,13 +1240442,13 @@
   },
   {
    "tipo": "domicilio",
-   "id": "C/ MARQUES DE VILLORES, 8 2º 02001 (ALBACETE)",
-   "sociedades": 24
+   "id": "C/ MARQUES DE MOLINS, 2 3º iz 02001 (ALBACETE)",
+   "sociedades": 17
   },
   {
    "tipo": "domicilio",
-   "id": "C/ MARQUES DE MOLINS, 2 3º iz 02001 (ALBACETE)",
-   "sociedades": 17
+   "id": "C/ MARQUES DE MOLINS, 13 1º d 02001 (ALBACETE)",
+   "sociedades": 16
   },
   {
    "tipo": "domicilio",
