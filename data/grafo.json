@@ -1,11 +1,11 @@
 {
- "generado": "2026-12-22",
+ "generado": "2026-12-23",
  "umbral_mw": 50.0,
  "resumen": {
-  "actos_boe": 5557,
-  "inscripciones_borme": 151567,
-  "sociedades": 6696,
-  "instalaciones": 2105,
+  "actos_boe": 5559,
+  "inscripciones_borme": 151672,
+  "sociedades": 6695,
+  "instalaciones": 2106,
   "grupos": 281,
   "indicios": 189
  },
@@ -9925,7 +9925,6 @@
     "ENERGIAS RENOVABLES POLEO",
     "ENERGIAS RENOVABLES ROMEO",
     "ENERGIAS VERDES DE TENERIFE",
-    "ENERGYWORKS CARTAGENA",
     "EOLICA SAN CRISTOBAL",
     "EOLICAS DE EUSKADI",
     "FINCALIA AGROPECUARIA SIGLO XXI",
@@ -11263,7 +11262,6 @@
     "RENOVABLES DEL CAPITAN",
     "SALINAS ENERGIA SOLAR",
     "SMARTENERGY GROUP AG",
-    "SMARTENERGY SOL20120014",
     "SMARTENERGY SOL20120015"
    ],
    "en_boe": [
@@ -12194,7 +12192,6 @@
     "ASTURIAS ECO ENERGIAS",
     "AULIVER SOLAR",
     "AUSTRALIS ENERGIAS",
-    "AVILA ECO ENERGIAS",
     "AXIMA SERVICIOS ENERGETICOS EUSKADI",
     "BELLINGEN INVEST",
     "BENILDE SOLAR",
@@ -13029,6 +13026,38 @@
    ]
   },
   {
+   "id": "G-AVILA-ECO-ENERGIAS",
+   "sociedades": [
+    "AVILA ECO ENERGIAS",
+    "CROWIND",
+    "ENERGIA DE RIANSARES",
+    "ENERGIAS NATURALES MOLINOS DE CASTILLA",
+    "EOLIA WINDCO",
+    "EOLICA DE CARABUENA",
+    "EOLICA DE MEDINACELI",
+    "EXPLOTACIONES EOLICAS SIERRA DE ALCARAZ",
+    "FERGO GALICIA VENTO -P E MONDONEDO",
+    "INICIATIVAS EOLICAS DE ALPERA",
+    "LURIA DE ENERGIAS",
+    "PARC EOLIC SANT ANTONI",
+    "PARQUE EOLICO ALENTISQUE",
+    "PARQUE EOLICO CERRO OLIVA",
+    "PARQUE EOLICO MADRIDEJOS",
+    "SISTEMAS ENERGETICOS FUERTEVENTURA",
+    "TARRACO EOLICA LES GARRIGUES",
+    "TARRACO EOLICA LES GARRIGUES DOS",
+    "TARRACO EOLICA-ASCO",
+    "WIGEP ANDALUCIA"
+   ],
+   "en_boe": [
+    "EOLICA DE MEDINACELI",
+    "PARC EOLIC SANT ANTONI",
+    "PARQUE EOLICO ALENTISQUE",
+    "TARRACO EOLICA LES GARRIGUES",
+    "WIGEP ANDALUCIA"
+   ]
+  },
+  {
    "id": "G-ALDEBARAN-SERVICIOS-DE-MANTENIMIENTO-EOL",
    "sociedades": [
     "ALDEBARAN SERVICIOS DE MANTENIMIENTO EOLICO",
@@ -13057,37 +13086,6 @@
     "ICTIO SOLAR ORION",
     "NAVABUENA SOLAR",
     "SISTEMAS FOTOVOLTAICO DE LEVANTE"
-   ]
-  },
-  {
-   "id": "G-CROWIND",
-   "sociedades": [
-    "CROWIND",
-    "ENERGIA DE RIANSARES",
-    "ENERGIAS NATURALES MOLINOS DE CASTILLA",
-    "EOLIA WINDCO",
-    "EOLICA DE CARABUENA",
-    "EOLICA DE MEDINACELI",
-    "EXPLOTACIONES EOLICAS SIERRA DE ALCARAZ",
-    "FERGO GALICIA VENTO -P E MONDONEDO",
-    "INICIATIVAS EOLICAS DE ALPERA",
-    "LURIA DE ENERGIAS",
-    "PARC EOLIC SANT ANTONI",
-    "PARQUE EOLICO ALENTISQUE",
-    "PARQUE EOLICO CERRO OLIVA",
-    "PARQUE EOLICO MADRIDEJOS",
-    "SISTEMAS ENERGETICOS FUERTEVENTURA",
-    "TARRACO EOLICA LES GARRIGUES",
-    "TARRACO EOLICA LES GARRIGUES DOS",
-    "TARRACO EOLICA-ASCO",
-    "WIGEP ANDALUCIA"
-   ],
-   "en_boe": [
-    "EOLICA DE MEDINACELI",
-    "PARC EOLIC SANT ANTONI",
-    "PARQUE EOLICO ALENTISQUE",
-    "TARRACO EOLICA LES GARRIGUES",
-    "WIGEP ANDALUCIA"
    ]
   },
   {
@@ -29573,6 +29571,39 @@
    "en_boe": false,
    "grupo": "AGROWIND NAVARRA 2013"
   },
+  "ALFIZ SOLAR": {
+   "id": "ALFIZ SOLAR",
+   "nombres": [
+    "Alfiz Solar, SLU",
+    "ALFIZ SOLAR SL"
+   ],
+   "nifs": [
+    "B72491160"
+   ],
+   "domicilios": [
+    "calle Cardenal Marcelo Spínola, nº 4, 1º D, 28016, Madrid",
+    "C/ CARDENAL MARCELO SPINOLA 4 - PRIMERO DERECHA (MADRID)"
+   ],
+   "actos_boe": [
+    "BOE-B-2026-42168"
+   ],
+   "borme": [
+    {
+     "fecha": "2022-10-05",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-191-28",
+     "num": 439471,
+     "actos": [
+      "Constitución",
+      "Declaración de unipersonalidad",
+      "Socio único",
+      "Nombramientos",
+      "Datos registrales"
+     ]
+    }
+   ],
+   "en_boe": true,
+   "grupo": "ALFIZ SOLAR"
+  },
   "ALHAMBRA GREEN POWER": {
    "id": "ALHAMBRA GREEN POWER",
    "nombres": [
@@ -35100,6 +35131,16 @@
      "fecha": "2026-02-25",
      "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-38-28",
      "num": 98900,
+     "actos": [
+      "Ceses/Dimisiones",
+      "Nombramientos",
+      "Datos registrales"
+     ]
+    },
+    {
+     "fecha": "2026-12-23",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28",
+     "num": 580829,
      "actos": [
       "Ceses/Dimisiones",
       "Nombramientos",
@@ -41256,6 +41297,15 @@
       "Modificaciones estatutarias",
       "Datos registrales"
      ]
+    },
+    {
+     "fecha": "2026-12-23",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28",
+     "num": 580414,
+     "actos": [
+      "Nombramientos",
+      "Datos registrales"
+     ]
     }
    ],
    "en_boe": false,
@@ -41308,6 +41358,16 @@
      "num": 1099,
      "actos": [
       "Otros conceptos",
+      "Datos registrales"
+     ]
+    },
+    {
+     "fecha": "2026-12-23",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28",
+     "num": 580413,
+     "actos": [
+      "Ceses/Dimisiones",
+      "Nombramientos",
       "Datos registrales"
      ]
     }
@@ -52072,7 +52132,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "ALBACETE ECO ENERGIAS"
+   "grupo": "AVILA ECO ENERGIAS"
   },
   "AVINTIA ENERGIA": {
    "id": "AVINTIA ENERGIA",
@@ -93504,6 +93564,15 @@
       "Nombramientos",
       "Datos registrales"
      ]
+    },
+    {
+     "fecha": "2026-12-23",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-08",
+     "num": 579852,
+     "actos": [
+      "Revocaciones",
+      "Datos registrales"
+     ]
     }
    ],
    "en_boe": true,
@@ -98255,7 +98324,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "CROWIND"
+   "grupo": "AVILA ECO ENERGIAS"
   },
   "CRUCERO SOLAR": {
    "id": "CRUCERO SOLAR",
@@ -118469,6 +118538,16 @@
       "Reelecciones",
       "Datos registrales"
      ]
+    },
+    {
+     "fecha": "2026-12-23",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28",
+     "num": 580526,
+     "actos": [
+      "Ceses/Dimisiones",
+      "Nombramientos",
+      "Datos registrales"
+     ]
     }
    ],
    "en_boe": true,
@@ -120465,6 +120544,24 @@
      "num": 88679,
      "actos": [
       "Pérdida del carácter de unipersonalidad",
+      "Datos registrales"
+     ]
+    },
+    {
+     "fecha": "2026-12-23",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28",
+     "num": 580591,
+     "actos": [
+      "Nombramientos",
+      "Datos registrales"
+     ]
+    },
+    {
+     "fecha": "2026-12-23",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28",
+     "num": 580592,
+     "actos": [
+      "Nombramientos",
       "Datos registrales"
      ]
     }
@@ -134931,6 +135028,15 @@
       "Nombramientos",
       "Datos registrales"
      ]
+    },
+    {
+     "fecha": "2026-12-23",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-03",
+     "num": 578980,
+     "actos": [
+      "Fe de erratas",
+      "Datos registrales"
+     ]
     }
    ],
    "en_boe": true,
@@ -143983,7 +144089,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "CROWIND"
+   "grupo": "AVILA ECO ENERGIAS"
   },
   "ENERGIA DE SURIA": {
    "id": "ENERGIA DE SURIA",
@@ -149452,6 +149558,16 @@
       "Nombramientos",
       "Datos registrales"
      ]
+    },
+    {
+     "fecha": "2026-12-23",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28",
+     "num": 580476,
+     "actos": [
+      "Ceses/Dimisiones",
+      "Nombramientos",
+      "Datos registrales"
+     ]
     }
    ],
    "en_boe": false,
@@ -152343,6 +152459,18 @@
       "Sociedad unipersonal",
       "Datos registrales"
      ]
+    },
+    {
+     "fecha": "2026-12-23",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28",
+     "num": 580355,
+     "actos": [
+      "Ceses/Dimisiones",
+      "Nombramientos",
+      "Disolución",
+      "Extinción",
+      "Datos registrales"
+     ]
     }
    ],
    "en_boe": true,
@@ -153628,6 +153756,18 @@
       "Sociedad unipersonal",
       "Datos registrales"
      ]
+    },
+    {
+     "fecha": "2026-12-23",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28",
+     "num": 580342,
+     "actos": [
+      "Ceses/Dimisiones",
+      "Nombramientos",
+      "Disolución",
+      "Extinción",
+      "Datos registrales"
+     ]
     }
    ],
    "en_boe": true,
@@ -153721,6 +153861,18 @@
      "num": 154106,
      "actos": [
       "Sociedad unipersonal",
+      "Datos registrales"
+     ]
+    },
+    {
+     "fecha": "2026-12-23",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28",
+     "num": 580352,
+     "actos": [
+      "Ceses/Dimisiones",
+      "Nombramientos",
+      "Disolución",
+      "Extinción",
       "Datos registrales"
      ]
     }
@@ -158071,6 +158223,16 @@
       "Sociedad unipersonal",
       "Datos registrales"
      ]
+    },
+    {
+     "fecha": "2026-12-23",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28",
+     "num": 580478,
+     "actos": [
+      "Ceses/Dimisiones",
+      "Nombramientos",
+      "Datos registrales"
+     ]
     }
    ],
    "en_boe": true,
@@ -158622,6 +158784,16 @@
       "Sociedad unipersonal",
       "Datos registrales"
      ]
+    },
+    {
+     "fecha": "2026-12-23",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28",
+     "num": 580479,
+     "actos": [
+      "Ceses/Dimisiones",
+      "Nombramientos",
+      "Datos registrales"
+     ]
     }
    ],
    "en_boe": true,
@@ -158699,6 +158871,16 @@
      "num": 223752,
      "actos": [
       "Sociedad unipersonal",
+      "Datos registrales"
+     ]
+    },
+    {
+     "fecha": "2026-12-23",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28",
+     "num": 580480,
+     "actos": [
+      "Ceses/Dimisiones",
+      "Nombramientos",
       "Datos registrales"
      ]
     }
@@ -158915,6 +159097,16 @@
       "Sociedad unipersonal",
       "Datos registrales"
      ]
+    },
+    {
+     "fecha": "2026-12-23",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28",
+     "num": 580481,
+     "actos": [
+      "Ceses/Dimisiones",
+      "Nombramientos",
+      "Datos registrales"
+     ]
     }
    ],
    "en_boe": true,
@@ -159078,6 +159270,16 @@
      "num": 219744,
      "actos": [
       "Sociedad unipersonal",
+      "Datos registrales"
+     ]
+    },
+    {
+     "fecha": "2026-12-23",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28",
+     "num": 580484,
+     "actos": [
+      "Ceses/Dimisiones",
+      "Nombramientos",
       "Datos registrales"
      ]
     }
@@ -159546,6 +159748,16 @@
       "Sociedad unipersonal",
       "Datos registrales"
      ]
+    },
+    {
+     "fecha": "2026-12-23",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28",
+     "num": 580485,
+     "actos": [
+      "Ceses/Dimisiones",
+      "Nombramientos",
+      "Datos registrales"
+     ]
     }
    ],
    "en_boe": true,
@@ -159975,6 +160187,16 @@
      "num": 181743,
      "actos": [
       "Sociedad unipersonal",
+      "Datos registrales"
+     ]
+    },
+    {
+     "fecha": "2026-12-23",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28",
+     "num": 580486,
+     "actos": [
+      "Ceses/Dimisiones",
+      "Nombramientos",
       "Datos registrales"
      ]
     }
@@ -162567,7 +162789,8 @@
    "nombres": [
     "Energías Renovables de Ormonde 36, SL",
     "Energía Inagotable del Proyecto Jaime I, SLU",
-    "ENERGIAS RENOVABLES DE ORMONDE 36 SL"
+    "ENERGIAS RENOVABLES DE ORMONDE 36 SL",
+    "ENERGIA INAGOTABLE DEL PROYECTO JAIME I SL"
    ],
    "nifs": [],
    "domicilios": [],
@@ -162591,6 +162814,16 @@
      "num": 323505,
      "actos": [
       "Cambio de denominación social",
+      "Datos registrales"
+     ]
+    },
+    {
+     "fecha": "2026-12-23",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28",
+     "num": 580487,
+     "actos": [
+      "Ceses/Dimisiones",
+      "Nombramientos",
       "Datos registrales"
      ]
     }
@@ -168739,7 +168972,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "CROWIND"
+   "grupo": "AVILA ECO ENERGIAS"
   },
   "ENERGIAS RENOVABLES AGUIMES": {
    "id": "ENERGIAS RENOVABLES AGUIMES",
@@ -172574,14 +172807,28 @@
   "ENERGIAS RENOVABLES DE GLADIATEUR 3": {
    "id": "ENERGIAS RENOVABLES DE GLADIATEUR 3",
    "nombres": [
-    "Energías Renovables de Gladiateur 3, SL"
+    "Energías Renovables de Gladiateur 3, SL",
+    "ENERGIAS RENOVABLES DE GLADIATEUR 3 SL"
    ],
    "nifs": [],
    "domicilios": [],
    "actos_boe": [
     "BOE-A-2024-19052"
    ],
-   "borme": [],
+   "borme": [
+    {
+     "fecha": "2026-12-23",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28",
+     "num": 580340,
+     "actos": [
+      "Ceses/Dimisiones",
+      "Nombramientos",
+      "Disolución",
+      "Extinción",
+      "Datos registrales"
+     ]
+    }
+   ],
    "en_boe": true,
    "grupo": "ENERGIAS RENOVABLES DE GLADIATEUR 3"
   },
@@ -172785,14 +173032,28 @@
   "ENERGIAS RENOVABLES DE GLADIATEUR 4": {
    "id": "ENERGIAS RENOVABLES DE GLADIATEUR 4",
    "nombres": [
-    "Energías Renovables de Gladiateur 4, SL"
+    "Energías Renovables de Gladiateur 4, SL",
+    "ENERGIAS RENOVABLES DE GLADIATEUR 4 SL"
    ],
    "nifs": [],
    "domicilios": [],
    "actos_boe": [
     "BOE-A-2024-19053"
    ],
-   "borme": [],
+   "borme": [
+    {
+     "fecha": "2026-12-23",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28",
+     "num": 580341,
+     "actos": [
+      "Ceses/Dimisiones",
+      "Nombramientos",
+      "Disolución",
+      "Extinción",
+      "Datos registrales"
+     ]
+    }
+   ],
    "en_boe": true,
    "grupo": "ENERGIAS RENOVABLES DE GLADIATEUR 4"
   },
@@ -181413,419 +181674,6 @@
    "en_boe": false,
    "grupo": "AGUA Y ENERGIA DE GRANADA"
   },
-  "ENERGYWORKS CARTAGENA": {
-   "id": "ENERGYWORKS CARTAGENA",
-   "nombres": [
-    "ENERGYWORKS CARTAGENA SL"
-   ],
-   "nifs": [],
-   "domicilios": [],
-   "actos_boe": [],
-   "borme": [
-    {
-     "fecha": "2020-03-17",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-53-30",
-     "num": 121966,
-     "actos": [
-      "Revocaciones",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2020-06-19",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-117-30",
-     "num": 188116,
-     "actos": [
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2020-06-19",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-117-30",
-     "num": 188117,
-     "actos": [
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2020-06-19",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-117-30",
-     "num": 188118,
-     "actos": [
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2020-06-19",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-117-30",
-     "num": 188119,
-     "actos": [
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2020-06-23",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-119-30",
-     "num": 191337,
-     "actos": [
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2020-08-03",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-148-30",
-     "num": 251602,
-     "actos": [
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2020-10-23",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-206-30",
-     "num": 360789,
-     "actos": [
-      "Reelecciones",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2020-11-27",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-229-30",
-     "num": 417313,
-     "actos": [
-      "Nombramientos",
-      "Fe de erratas",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2020-12-03",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-233-30",
-     "num": 427086,
-     "actos": [
-      "Revocaciones",
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2021-03-09",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2021-46-30",
-     "num": 112144,
-     "actos": [
-      "Reelecciones",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2021-06-21",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2021-116-30",
-     "num": 300799,
-     "actos": [
-      "Revocaciones",
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2021-08-27",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2021-165-30",
-     "num": 400241,
-     "actos": [
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2021-08-27",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2021-165-30",
-     "num": 400242,
-     "actos": [
-      "Revocaciones",
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2022-04-29",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-82-30",
-     "num": 192787,
-     "actos": [
-      "Ceses/Dimisiones",
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2022-05-20",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-95-30",
-     "num": 227358,
-     "actos": [
-      "Revocaciones",
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2022-05-30",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-101-30",
-     "num": 245945,
-     "actos": [
-      "Revocaciones",
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2022-08-25",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-162-30",
-     "num": 392746,
-     "actos": [
-      "Revocaciones",
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2022-10-25",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-204-30",
-     "num": 468036,
-     "actos": [
-      "Revocaciones",
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2022-12-22",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-242-30",
-     "num": 561106,
-     "actos": [
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2023-02-14",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2023-31-30",
-     "num": 79007,
-     "actos": [
-      "Reelecciones",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2023-02-16",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2023-33-30",
-     "num": 83909,
-     "actos": [
-      "Otros conceptos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2023-03-13",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2023-50-30",
-     "num": 125568,
-     "actos": [
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2023-03-13",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2023-50-30",
-     "num": 125569,
-     "actos": [
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2023-08-29",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2023-164-30",
-     "num": 383604,
-     "actos": [
-      "Ceses/Dimisiones",
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2023-11-03",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2023-210-30",
-     "num": 468047,
-     "actos": [
-      "Revocaciones",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2024-03-22",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-59-30",
-     "num": 146811,
-     "actos": [
-      "Revocaciones",
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2024-03-27",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-62-30",
-     "num": 153836,
-     "actos": [
-      "Revocaciones",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2024-03-27",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-62-30",
-     "num": 153837,
-     "actos": [
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2024-08-06",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-150-30",
-     "num": 347661,
-     "actos": [
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2024-08-19",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-158-30",
-     "num": 363023,
-     "actos": [
-      "Reelecciones",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2024-09-26",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-186-30",
-     "num": 413446,
-     "actos": [
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2024-10-29",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-209-30",
-     "num": 462758,
-     "actos": [
-      "Revocaciones",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2025-04-02",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-64-30",
-     "num": 156120,
-     "actos": [
-      "Revocaciones",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2025-04-03",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-65-30",
-     "num": 158914,
-     "actos": [
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2025-08-26",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-161-30",
-     "num": 384318,
-     "actos": [
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2025-10-17",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-199-30",
-     "num": 455340,
-     "actos": [
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2025-11-11",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-215-30",
-     "num": 493988,
-     "actos": [
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2026-04-09",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-67-30",
-     "num": 174136,
-     "actos": [
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2026-04-09",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-67-30",
-     "num": 174137,
-     "actos": [
-      "Revocaciones",
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2026-04-09",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-67-30",
-     "num": 174138,
-     "actos": [
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2026-06-23",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-118-30",
-     "num": 298183,
-     "actos": [
-      "Revocaciones",
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2026-10-02",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-191-30",
-     "num": 440788,
-     "actos": [
-      "Reelecciones",
-      "Datos registrales"
-     ]
-    }
-   ],
-   "en_boe": false,
-   "grupo": "AIXEINDAR"
-  },
   "ENERLAND GENERACION SOLAR 3": {
    "id": "ENERLAND GENERACION SOLAR 3",
    "nombres": [
@@ -186021,7 +185869,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "CROWIND"
+   "grupo": "AVILA ECO ENERGIAS"
   },
   "EOLICA AIRCAN": {
    "id": "EOLICA AIRCAN",
@@ -186379,7 +186227,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "CROWIND"
+   "grupo": "AVILA ECO ENERGIAS"
   },
   "EOLICA DE CASTIL DE TIERRA": {
    "id": "EOLICA DE CASTIL DE TIERRA",
@@ -186596,7 +186444,7 @@
     }
    ],
    "en_boe": true,
-   "grupo": "CROWIND"
+   "grupo": "AVILA ECO ENERGIAS"
   },
   "EOLICA DE RADONA": {
    "id": "EOLICA DE RADONA",
@@ -188630,6 +188478,15 @@
      "actos": [
       "Revocaciones",
       "Nombramientos",
+      "Datos registrales"
+     ]
+    },
+    {
+     "fecha": "2026-12-23",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-08",
+     "num": 579468,
+     "actos": [
+      "Revocaciones",
       "Datos registrales"
      ]
     }
@@ -200932,7 +200789,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "CROWIND"
+   "grupo": "AVILA ECO ENERGIAS"
   },
   "EXPLOTACIONES EOLICAS SIERRA DE UTRERA": {
    "id": "EXPLOTACIONES EOLICAS SIERRA DE UTRERA",
@@ -202467,6 +202324,26 @@
       "Nombramientos",
       "Modificaciones estatutarias",
       "Otros conceptos",
+      "Datos registrales"
+     ]
+    },
+    {
+     "fecha": "2026-12-23",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-08",
+     "num": 579538,
+     "actos": [
+      "Revocaciones",
+      "Nombramientos",
+      "Otros conceptos",
+      "Datos registrales"
+     ]
+    },
+    {
+     "fecha": "2026-12-23",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-08",
+     "num": 579539,
+     "actos": [
+      "Modificaciones estatutarias",
       "Datos registrales"
      ]
     }
@@ -204305,7 +204182,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "CROWIND"
+   "grupo": "AVILA ECO ENERGIAS"
   },
   "FERNANDO SOL": {
    "id": "FERNANDO SOL",
@@ -277473,7 +277350,8 @@
     "BOE-A-2026-18635",
     "BOE-B-2026-30931",
     "BOE-A-2026-21854",
-    "BOE-B-2026-39470"
+    "BOE-B-2026-39470",
+    "BOE-A-2026-27030"
    ],
    "borme": [
     {
@@ -285231,7 +285109,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "CROWIND"
+   "grupo": "AVILA ECO ENERGIAS"
   },
   "INITEC ENERGIA": {
    "id": "INITEC ENERGIA",
@@ -306073,7 +305951,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "CROWIND"
+   "grupo": "AVILA ECO ENERGIAS"
   },
   "LUSIBERIA": {
    "id": "LUSIBERIA",
@@ -321214,6 +321092,24 @@
      "num": 509995,
      "actos": [
       "Modificaciones estatutarias",
+      "Datos registrales"
+     ]
+    },
+    {
+     "fecha": "2026-12-23",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-10",
+     "num": 579933,
+     "actos": [
+      "Revocaciones",
+      "Datos registrales"
+     ]
+    },
+    {
+     "fecha": "2026-12-23",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-10",
+     "num": 579934,
+     "actos": [
+      "Cambio de denominación social",
       "Datos registrales"
      ]
     }
@@ -337499,6 +337395,14 @@
      "actos": [
       "Nombramientos",
       "Datos registrales"
+     ]
+    },
+    {
+     "fecha": "2026-12-23",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28",
+     "num": 580379,
+     "actos": [
+      "Nombramientos"
      ]
     }
    ],
@@ -369120,7 +369024,7 @@
     }
    ],
    "en_boe": true,
-   "grupo": "CROWIND"
+   "grupo": "AVILA ECO ENERGIAS"
   },
   "PARC EOLIC SERRA VOLTORERA": {
    "id": "PARC EOLIC SERRA VOLTORERA",
@@ -370065,7 +369969,7 @@
     }
    ],
    "en_boe": true,
-   "grupo": "CROWIND"
+   "grupo": "AVILA ECO ENERGIAS"
   },
   "PARQUE EOLICO ALSA": {
    "id": "PARQUE EOLICO ALSA",
@@ -372447,7 +372351,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "CROWIND"
+   "grupo": "AVILA ECO ENERGIAS"
   },
   "PARQUE EOLICO CINSEIRO": {
    "id": "PARQUE EOLICO CINSEIRO",
@@ -376906,7 +376810,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "CROWIND"
+   "grupo": "AVILA ECO ENERGIAS"
   },
   "PARQUE EOLICO MAGAZ": {
    "id": "PARQUE EOLICO MAGAZ",
@@ -450127,7 +450031,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "CROWIND"
+   "grupo": "AVILA ECO ENERGIAS"
   },
   "SISTEMAS ENERGETICOS GOMERA": {
    "id": "SISTEMAS ENERGETICOS GOMERA",
@@ -454386,50 +454290,6 @@
    ],
    "en_boe": false,
    "grupo": "ES SMARTENERGY RWP 19020"
-  },
-  "SMARTENERGY SOL20120014": {
-   "id": "SMARTENERGY SOL20120014",
-   "nombres": [
-    "SMARTENERGY SOL20120014 SOCIEDAD LIMITADA"
-   ],
-   "nifs": [],
-   "domicilios": [
-    "PLAZA DEL AYUNTAMIENTO 27 4 (VALENCIA)"
-   ],
-   "actos_boe": [],
-   "borme": [
-    {
-     "fecha": "2021-12-30",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2021-249-28",
-     "num": 566699,
-     "actos": [
-      "Ceses/Dimisiones",
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2022-06-01",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-103-28",
-     "num": 252148,
-     "actos": [
-      "Ceses/Dimisiones",
-      "Nombramientos",
-      "Datos registrales"
-     ]
-    },
-    {
-     "fecha": "2023-11-23",
-     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2023-223-46",
-     "num": 500903,
-     "actos": [
-      "Cambio de domicilio social",
-      "Datos registrales"
-     ]
-    }
-   ],
-   "en_boe": false,
-   "grupo": "COMERCIAL SEIMEIRA III"
   },
   "SMARTENERGY SOL20120015": {
    "id": "SMARTENERGY SOL20120015",
@@ -460833,6 +460693,15 @@
      "num": 256750,
      "actos": [
       "Nombramientos",
+      "Datos registrales"
+     ]
+    },
+    {
+     "fecha": "2026-12-23",
+     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-42",
+     "num": 581057,
+     "actos": [
+      "Reelecciones",
       "Datos registrales"
      ]
     }
@@ -472538,7 +472407,7 @@
     }
    ],
    "en_boe": true,
-   "grupo": "CROWIND"
+   "grupo": "AVILA ECO ENERGIAS"
   },
   "TARRACO EOLICA LES GARRIGUES DOS": {
    "id": "TARRACO EOLICA LES GARRIGUES DOS",
@@ -472660,7 +472529,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "CROWIND"
+   "grupo": "AVILA ECO ENERGIAS"
   },
   "TARRACO EOLICA-ASCO": {
    "id": "TARRACO EOLICA-ASCO",
@@ -472819,7 +472688,7 @@
     }
    ],
    "en_boe": false,
-   "grupo": "CROWIND"
+   "grupo": "AVILA ECO ENERGIAS"
   },
   "TARRAGONA POWER": {
    "id": "TARRAGONA POWER",
@@ -495065,7 +494934,7 @@
     }
    ],
    "en_boe": true,
-   "grupo": "CROWIND"
+   "grupo": "AVILA ECO ENERGIAS"
   },
   "WILD SUN": {
    "id": "WILD SUN",
@@ -569579,10 +569448,16 @@
      "fecha": "2026-06-19",
      "acto": "expropiacion",
      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-20884"
+    },
+    {
+     "id": "BOE-A-2026-27030",
+     "fecha": "2026-12-23",
+     "acto": "autorizacion",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27030"
     }
    ],
    "primera": "2023-06-01",
-   "ultima": "2026-06-19"
+   "ultima": "2026-12-23"
   },
   "ZUNCHO": {
    "id": "ZUNCHO",
@@ -617133,6 +617008,63 @@
    ],
    "primera": "2026-12-22",
    "ultima": "2026-12-22"
+  },
+  "ALFIZ": {
+   "id": "ALFIZ",
+   "nombres": [
+    "Alfiz Solar"
+   ],
+   "mw": 52.8,
+   "tecnologias": [
+    "fotovoltaica"
+   ],
+   "titulares": [
+    "ALFIZ SOLAR"
+   ],
+   "expedientes": [
+    "PFOT-1240",
+    "PFOT-604",
+    "PFOT-184",
+    "PFOT-196",
+    "PFOT-195",
+    "PFOT-208",
+    "PFOT-ALM-065",
+    "PFOT-199"
+   ],
+   "acumulacion": true,
+   "colectoras": [
+    "villaflores|220/30",
+    "pozo i|220/30",
+    "noguera|T"
+   ],
+   "municipios": [
+    "Lupiana",
+    "Guadalajara",
+    "Horche",
+    "Centenera",
+    "Yebes",
+    "Valderachas",
+    "Anchuelo",
+    "Villalbilla",
+    "Torres de la Alameda",
+    "Loeches",
+    "Mejorada del Campo",
+    "San Fernando de Henares",
+    "Torrejón de Ardoz"
+   ],
+   "provincias": [
+    "Guadalajara"
+   ],
+   "actos": [
+    {
+     "id": "BOE-B-2026-42168",
+     "fecha": "2026-12-23",
+     "acto": "informacion_publica",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42168"
+    }
+   ],
+   "primera": "2026-12-23",
+   "ultima": "2026-12-23"
   }
  },
  "evidencias": [
@@ -718091,6 +718023,14 @@
   {
    "tipo": "participa",
    "a": "IGNIS DESARROLLO",
+   "b": "ALFIZ SOLAR",
+   "detalle": "Socio único",
+   "fecha": "2022-10-05",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-191-28"
+  },
+  {
+   "tipo": "participa",
+   "a": "IGNIS DESARROLLO",
    "b": "ALISIO SOLAR",
    "detalle": "Socio único",
    "fecha": "2022-05-12",
@@ -745513,6 +745453,46 @@
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-241-28"
   },
   {
+   "tipo": "historico",
+   "a": "FERNANDO SOL",
+   "b": "ENERGIAS RENOVABLES DE GLADIATEUR 3",
+   "detalle": "Ceses/Dimisiones: Adm. único",
+   "fecha": "2026-12-23",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "FERNANDO SOL",
+   "b": "ENERGIAS RENOVABLES DE GLADIATEUR 4",
+   "detalle": "Ceses/Dimisiones: Adm. único",
+   "fecha": "2026-12-23",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "FERNANDO SOL",
+   "b": "ENERGIA INAGOTABLE DE GOMEISA",
+   "detalle": "Ceses/Dimisiones: Adm. único",
+   "fecha": "2026-12-23",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "FERNANDO SOL",
+   "b": "ENERGIA INAGOTABLE DE HADAR",
+   "detalle": "Ceses/Dimisiones: Adm. único",
+   "fecha": "2026-12-23",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "FERNANDO SOL",
+   "b": "ENERGIA INAGOTABLE DE FORNAX",
+   "detalle": "Ceses/Dimisiones: Adm. único",
+   "fecha": "2026-12-23",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28"
+  },
+  {
    "tipo": "control",
    "a": "FERNANDO SOL",
    "b": "BLUE HOLDCO RENOVABLES",
@@ -762553,6 +762533,14 @@
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2021-237-31"
   },
   {
+   "tipo": "historico",
+   "a": "PF-92ff3073dd",
+   "b": "EOLICA LA CONCA 3",
+   "detalle": "Revocaciones: APOD.SOL/MAN",
+   "fecha": "2026-12-23",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-08"
+  },
+  {
    "tipo": "persona",
    "a": "PF-92ff3073dd",
    "b": "AZAGRA ENERGY QUEL",
@@ -770473,6 +770461,22 @@
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2023-173-28"
   },
   {
+   "tipo": "persona",
+   "a": "PF-a50ce8c3b0",
+   "b": "GENERAL DE EDIFICIOS Y SOLARES",
+   "detalle": "Apo.Man.Soli, Apoderado",
+   "fecha": "2020-03-24",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-58-28"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-a50ce8c3b0",
+   "b": "NATURGY ENERGY GROUP",
+   "detalle": "Apo.Man.Soli",
+   "fecha": "2020-09-15",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-179-28"
+  },
+  {
    "tipo": "historico",
    "a": "PF-a1c32b7d05",
    "b": "GENERAL DE EDIFICIOS Y SOLARES",
@@ -771807,22 +771811,6 @@
    "detalle": "Apoderado",
    "fecha": "2022-04-11",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-70-28"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-be22fc5761",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Revocaciones: Apoderado mancomunado",
-   "fecha": "2020-03-17",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-53-30"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-948d89eae6",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Revocaciones: Apoderado mancomunado",
-   "fecha": "2020-03-17",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-53-30"
   },
   {
    "tipo": "historico",
@@ -777247,6 +777235,118 @@
    "detalle": "Ceses/Dimisiones: Representante",
    "fecha": "2026-12-18",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-241-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-f721fcfdd1",
+   "b": "ENERGIAS RENOVABLES DE GLADIATEUR 3",
+   "detalle": "Ceses/Dimisiones: Representante",
+   "fecha": "2026-12-23",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-f721fcfdd1",
+   "b": "ENERGIAS RENOVABLES DE GLADIATEUR 4",
+   "detalle": "Ceses/Dimisiones: Representante",
+   "fecha": "2026-12-23",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-f721fcfdd1",
+   "b": "ENERGIA INAGOTABLE DE GOMEISA",
+   "detalle": "Ceses/Dimisiones: Representante",
+   "fecha": "2026-12-23",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-f721fcfdd1",
+   "b": "ENERGIA INAGOTABLE DE HADAR",
+   "detalle": "Ceses/Dimisiones: Representante",
+   "fecha": "2026-12-23",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-f721fcfdd1",
+   "b": "ENERGIA INAGOTABLE DE FORNAX",
+   "detalle": "Ceses/Dimisiones: Representante",
+   "fecha": "2026-12-23",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-f721fcfdd1",
+   "b": "ENERGIA INAGOTABLE DE BOLIVIANITA",
+   "detalle": "Ceses/Dimisiones: Representante",
+   "fecha": "2026-12-23",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-f721fcfdd1",
+   "b": "ENERGIA INAGOTABLE DE OTHAR",
+   "detalle": "Ceses/Dimisiones: Representante",
+   "fecha": "2026-12-23",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-f721fcfdd1",
+   "b": "ENERGIA INAGOTABLE DE PRIAMO",
+   "detalle": "Ceses/Dimisiones: Representante",
+   "fecha": "2026-12-23",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-f721fcfdd1",
+   "b": "ENERGIA INAGOTABLE DE PROMITOR",
+   "detalle": "Ceses/Dimisiones: Representante",
+   "fecha": "2026-12-23",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-f721fcfdd1",
+   "b": "ENERGIA INAGOTABLE DE QUIRITE",
+   "detalle": "Ceses/Dimisiones: Representante",
+   "fecha": "2026-12-23",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-f721fcfdd1",
+   "b": "ENERGIA INAGOTABLE DE RECARANO",
+   "detalle": "Ceses/Dimisiones: Representante",
+   "fecha": "2026-12-23",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-f721fcfdd1",
+   "b": "ENERGIA INAGOTABLE DE RYU",
+   "detalle": "Ceses/Dimisiones: Representante",
+   "fecha": "2026-12-23",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-f721fcfdd1",
+   "b": "ENERGIA INAGOTABLE DE SAYA",
+   "detalle": "Ceses/Dimisiones: Representante",
+   "fecha": "2026-12-23",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-f721fcfdd1",
+   "b": "ENERGIA INAGOTABLE DEL PROYECTO JAIME I",
+   "detalle": "Ceses/Dimisiones: Representante",
+   "fecha": "2026-12-23",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28"
   },
   {
    "tipo": "historico",
@@ -833145,142 +833245,6 @@
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-116-28"
   },
   {
-   "tipo": "historico",
-   "a": "PF-79f4f25dd0",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Ceses/Dimisiones: Adm. mancomunado",
-   "fecha": "2022-04-29",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-82-30"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-79f4f25dd0",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Revocaciones: Apoderado solidario",
-   "fecha": "2022-05-20",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-95-30"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-79f4f25dd0",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Revocaciones: Apoderado mancomunado",
-   "fecha": "2022-05-30",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-101-30"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-79f4f25dd0",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Revocaciones: Apoderado solidario",
-   "fecha": "2022-05-30",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-101-30"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-79f4f25dd0",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Revocaciones: Apoderado mancomunado",
-   "fecha": "2022-05-30",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-101-30"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-79f4f25dd0",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Revocaciones: Apoderado mancomunado",
-   "fecha": "2022-08-25",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-162-30"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-79f4f25dd0",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Revocaciones: Apoderado mancomunado",
-   "fecha": "2022-08-25",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-162-30"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-79f4f25dd0",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Revocaciones: Apoderado mancomunado",
-   "fecha": "2022-08-25",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-162-30"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-6497d72dc1",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Revocaciones: Apoderado mancomunado",
-   "fecha": "2022-05-30",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-101-30"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-6497d72dc1",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Revocaciones: Apoderado solidario",
-   "fecha": "2022-05-30",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-101-30"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-6497d72dc1",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Revocaciones: Apoderado mancomunado",
-   "fecha": "2022-05-30",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-101-30"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-2488351d82",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Ceses/Dimisiones: Adm. mancomunado",
-   "fecha": "2022-04-29",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-82-30"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-2488351d82",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Revocaciones: Apoderado solidario",
-   "fecha": "2022-05-20",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-95-30"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-2488351d82",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Revocaciones: Apoderado mancomunado",
-   "fecha": "2022-05-30",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-101-30"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-2488351d82",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Revocaciones: Apoderado solidario",
-   "fecha": "2022-05-30",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-101-30"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-6b61a9327e",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Revocaciones: Apoderado mancomunado",
-   "fecha": "2023-11-03",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2023-210-30"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-207312e457",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Revocaciones: Apoderado mancomunado",
-   "fecha": "2025-04-02",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-64-30"
-  },
-  {
    "tipo": "persona",
    "a": "PF-2eaf2f530a",
    "b": "ENERGIAS ALTERNATIVAS DE LAS ISLAS",
@@ -834119,78 +834083,6 @@
    "detalle": "Adm. único",
    "fecha": "2020-06-24",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-120-28"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-f4e6fad989",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Revocaciones: Apoderado mancomunado",
-   "fecha": "2022-05-30",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-101-30"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-f4e6fad989",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Revocaciones: Apoderado solidario",
-   "fecha": "2022-05-30",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-101-30"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-f4e6fad989",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Revocaciones: Apoderado mancomunado",
-   "fecha": "2024-03-27",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-62-30"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-0aa96b9850",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Revocaciones: Apoderado mancomunado",
-   "fecha": "2022-05-30",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-101-30"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-0aa96b9850",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Revocaciones: Apoderado solidario",
-   "fecha": "2022-05-30",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-101-30"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-5e69636b2a",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Revocaciones: Apoderado mancomunado",
-   "fecha": "2022-05-30",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-101-30"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-5e69636b2a",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Revocaciones: Apoderado solidario",
-   "fecha": "2022-05-30",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-101-30"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-dd1f44308e",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Revocaciones: Apoderado solidario",
-   "fecha": "2022-05-30",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-101-30"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-73570c94f4",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Revocaciones: Apoderado solidario",
-   "fecha": "2021-06-21",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2021-116-30"
   },
   {
    "tipo": "historico",
@@ -856775,30 +856667,6 @@
    "detalle": "Revocaciones: Apoderado",
    "fecha": "2022-08-12",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-154-28"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-1ac617d9e3",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Revocaciones: Apoderado solidario",
-   "fecha": "2022-10-25",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-204-30"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-8c9b4b8c67",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Revocaciones: Apoderado solidario",
-   "fecha": "2022-08-25",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-162-30"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-e13ce0ba0d",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Revocaciones: Apoderado solidario",
-   "fecha": "2022-10-25",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-204-30"
   },
   {
    "tipo": "historico",
@@ -906714,30 +906582,6 @@
   },
   {
    "tipo": "historico",
-   "a": "PF-2cb9fc6cad",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Revocaciones: Apoderado solidario",
-   "fecha": "2020-12-03",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-233-30"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-25ffed84ad",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Revocaciones: Apoderado solidario",
-   "fecha": "2021-06-21",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2021-116-30"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-ade4a122a9",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Revocaciones: Apoderado solidario",
-   "fecha": "2021-08-27",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2021-165-30"
-  },
-  {
-   "tipo": "historico",
    "a": "PF-21c28f35d4",
    "b": "EDP ENERGIA",
    "detalle": "Revocaciones: Apoderado solidario",
@@ -908231,14 +908075,6 @@
    "detalle": "Socio único",
    "fecha": "2020-12-10",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-236-28"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-bf89bc9626",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Revocaciones: Apoderado solidario",
-   "fecha": "2025-04-02",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-64-30"
   },
   {
    "tipo": "historico",
@@ -914097,6 +913933,14 @@
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-157-08"
   },
   {
+   "tipo": "historico",
+   "a": "PF-b99ae57d61",
+   "b": "FACTOR ENERGIA",
+   "detalle": "Revocaciones: Adm. único",
+   "fecha": "2026-12-23",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-08"
+  },
+  {
    "tipo": "persona",
    "a": "PF-b99ae57d61",
    "b": "ALIANZA DE INGENIERIA Y DESARROLLO RENOVABLE",
@@ -914108,9 +913952,9 @@
    "tipo": "persona",
    "a": "PF-b99ae57d61",
    "b": "FACTOR ENERGIA",
-   "detalle": "Adm. único",
-   "fecha": "2026-08-17",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-157-08"
+   "detalle": "Consejero, Consejero delegado solidario",
+   "fecha": "2022-08-10",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-152-08"
   },
   {
    "tipo": "persona",
@@ -946513,17 +946357,33 @@
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-44-28"
   },
   {
-   "tipo": "persona",
+   "tipo": "historico",
    "a": "PF-9c7b3717df",
-   "b": "AMBER SOLAR POWER DIEZ",
-   "detalle": "Consejero, Consejero delegado mancomunado, Presidente",
-   "fecha": "2025-01-28",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-18-28"
+   "b": "AMBER SOLAR POWER NUEVE",
+   "detalle": "Ceses/Dimisiones: Consejero",
+   "fecha": "2026-12-23",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-9c7b3717df",
+   "b": "AMBER SOLAR POWER NUEVE",
+   "detalle": "Ceses/Dimisiones: Presidente",
+   "fecha": "2026-12-23",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-9c7b3717df",
+   "b": "AMBER SOLAR POWER NUEVE",
+   "detalle": "Ceses/Dimisiones: Consejero delegado mancomunado",
+   "fecha": "2026-12-23",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28"
   },
   {
    "tipo": "persona",
    "a": "PF-9c7b3717df",
-   "b": "AMBER SOLAR POWER NUEVE",
+   "b": "AMBER SOLAR POWER DIEZ",
    "detalle": "Consejero, Consejero delegado mancomunado, Presidente",
    "fecha": "2025-01-28",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-18-28"
@@ -946591,6 +946451,14 @@
    "detalle": "Revocaciones: Apoderado solidario",
    "fecha": "2025-03-05",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-44-28"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-268ddd1f00",
+   "b": "AMBER SOLAR POWER NUEVE",
+   "detalle": "Consejero, Consejero delegado mancomunado, Presidente",
+   "fecha": "2026-12-23",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28"
   },
   {
    "tipo": "persona",
@@ -968401,12 +968269,12 @@
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-136-28"
   },
   {
-   "tipo": "persona",
+   "tipo": "historico",
    "a": "PF-8ae76d5862",
    "b": "ARBA ENERGY INTERNATIONAL",
-   "detalle": "Adm. único",
-   "fecha": "2023-02-21",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2023-36-28"
+   "detalle": "Ceses/Dimisiones: Adm. único",
+   "fecha": "2026-12-23",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28"
   },
   {
    "tipo": "persona",
@@ -971275,6 +971143,14 @@
   {
    "tipo": "persona",
    "a": "PF-756e76d6d9",
+   "b": "ARBA ENERGIAS RENOVABLES",
+   "detalle": "Apoderado",
+   "fecha": "2026-12-23",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-756e76d6d9",
    "b": "ARBA ENERGY INTERNATIONAL",
    "detalle": "Apoderado",
    "fecha": "2023-03-10",
@@ -972055,14 +971931,6 @@
    "detalle": "Revocaciones: Apoderado",
    "fecha": "2021-12-20",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2021-241-28"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-ac53d8f32a",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Revocaciones: Apo.Man.Soli",
-   "fecha": "2022-05-30",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-101-30"
   },
   {
    "tipo": "historico",
@@ -986410,22 +986278,6 @@
   },
   {
    "tipo": "historico",
-   "a": "PF-608e9a676b",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Revocaciones: Apoderado solidario",
-   "fecha": "2024-10-29",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-209-30"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-608e9a676b",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Revocaciones: Apoderado solidario",
-   "fecha": "2024-10-29",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-209-30"
-  },
-  {
-   "tipo": "historico",
    "a": "PF-ff695f4623",
    "b": "PROYECTO SOLKW UNO",
    "detalle": "Revocaciones: Apoderado",
@@ -998307,26 +998159,10 @@
   {
    "tipo": "historico",
    "a": "PF-abe5ca5ffb",
-   "b": "SMARTENERGY SOL20120014",
-   "detalle": "Ceses/Dimisiones: Adm. mancomunado",
-   "fecha": "2021-12-30",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2021-249-28"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-abe5ca5ffb",
    "b": "SALINAS ENERGIA SOLAR",
    "detalle": "Ceses/Dimisiones: Adm. mancomunado",
    "fecha": "2022-05-30",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-101-28"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-abe5ca5ffb",
-   "b": "SMARTENERGY SOL20120014",
-   "detalle": "Ceses/Dimisiones: Adm. mancomunado",
-   "fecha": "2022-06-01",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-103-28"
   },
   {
    "tipo": "historico",
@@ -998348,14 +998184,6 @@
    "tipo": "persona",
    "a": "PF-e01d5907b1",
    "b": "SALINAS ENERGIA SOLAR",
-   "detalle": "Adm. mancomunado",
-   "fecha": "2021-12-30",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2021-249-28"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-e01d5907b1",
-   "b": "SMARTENERGY SOL20120014",
    "detalle": "Adm. mancomunado",
    "fecha": "2021-12-30",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2021-249-28"
@@ -1000111,6 +999939,14 @@
    "detalle": "Adm. único",
    "fecha": "2025-10-13",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-195-28"
+  },
+  {
+   "tipo": "persona",
+   "a": "PF-2513ae89c6",
+   "b": "ARBA ENERGY INTERNATIONAL",
+   "detalle": "Adm. único",
+   "fecha": "2026-12-23",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28"
   },
   {
    "tipo": "persona",
@@ -1002391,6 +1002227,14 @@
    "detalle": "Adm. único, Socio único",
    "fecha": "2022-04-21",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-76-15"
+  },
+  {
+   "tipo": "participa",
+   "a": "IGNIS ENERGY HOLDINGS",
+   "b": "ALFIZ SOLAR",
+   "detalle": "Adm. único",
+   "fecha": "2022-10-05",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-191-28"
   },
   {
    "tipo": "participa",
@@ -1005319,14 +1005163,6 @@
    "detalle": "APODERAD.SOL, Apoderado solidario",
    "fecha": "2023-01-02",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2023-1-46"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-8d35bf6e28",
-   "b": "SMARTENERGY SOL20120014",
-   "detalle": "Ceses/Dimisiones: Adm. mancomunado",
-   "fecha": "2021-12-30",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2021-249-28"
   },
   {
    "tipo": "historico",
@@ -1010105,6 +1009941,14 @@
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-213-28"
   },
   {
+   "tipo": "historico",
+   "a": "PF-2f1476752e",
+   "b": "METKA EGN SOLAR 2",
+   "detalle": "Revocaciones: Apoderado solidario",
+   "fecha": "2026-12-23",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-10"
+  },
+  {
    "tipo": "persona",
    "a": "PF-2f1476752e",
    "b": "METKA EGN SOLAR 1",
@@ -1010167,14 +1010011,6 @@
    "detalle": "Apoderado",
    "fecha": "2022-03-07",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-45-31"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-2f1476752e",
-   "b": "METKA EGN SOLAR 2",
-   "detalle": "Apoderado solidario",
-   "fecha": "2022-06-22",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-118-10"
   },
   {
    "tipo": "persona",
@@ -1025858,30 +1025694,6 @@
   },
   {
    "tipo": "historico",
-   "a": "PF-559bb4e9e6",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Ceses/Dimisiones: Adm. mancomunado",
-   "fecha": "2023-08-29",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2023-164-30"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-559bb4e9e6",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Revocaciones: Apoderado solidario",
-   "fecha": "2023-11-03",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2023-210-30"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-47af963aea",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Adm. mancomunado, Apo.Man.Soli, Apoderado mancomunado, Apoderado solidario",
-   "fecha": "2022-04-29",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-82-30"
-  },
-  {
-   "tipo": "historico",
    "a": "PF-15e778bb46",
    "b": "GARNATA GREEN ENERGIA",
    "detalle": "Ceses/Dimisiones: Adm. único",
@@ -1030303,14 +1030115,6 @@
    "detalle": "Apoderado solidario",
    "fecha": "2022-05-30",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-101-28"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-0794378f67",
-   "b": "SMARTENERGY SOL20120014",
-   "detalle": "Apoderado",
-   "fecha": "2022-06-01",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-103-28"
   },
   {
    "tipo": "historico",
@@ -1039266,6 +1039070,14 @@
   },
   {
    "tipo": "historico",
+   "a": "PF-8d64c03e4c",
+   "b": "COMIOLICA",
+   "detalle": "Revocaciones: APODERAD.SOL",
+   "fecha": "2026-12-23",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-08"
+  },
+  {
+   "tipo": "historico",
    "a": "PF-42f3c8c16c",
    "b": "COASTAL ENERGY COMPANY",
    "detalle": "Revocaciones: Apoderado",
@@ -1040935,14 +1040747,6 @@
    "detalle": "Apoderado",
    "fecha": "2023-12-22",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2023-242-28"
-  },
-  {
-   "tipo": "gestion",
-   "a": "IBERDROLA ENERGIA ESPANA",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Apoderado solidario",
-   "fecha": "2024-03-22",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-59-30"
   },
   {
    "tipo": "gestion",
@@ -1046527,22 +1046331,6 @@
    "detalle": "Adm. único",
    "fecha": "2026-06-22",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-117-08"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-2bee09ab62",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Revocaciones: Apoderado solidario",
-   "fecha": "2024-10-29",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-209-30"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-bfd5ceef7c",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Revocaciones: Apoderado solidario",
-   "fecha": "2025-04-02",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-64-30"
   },
   {
    "tipo": "historico",
@@ -1069179,14 +1068967,6 @@
   {
    "tipo": "persona",
    "a": "PF-4bee81f223",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Apoderado solidario",
-   "fecha": "2022-12-22",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-242-30"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-4bee81f223",
    "b": "IBERDROLA RENOVABLES CASTILLA LA MANCHA",
    "detalle": "Apoderado",
    "fecha": "2023-02-13",
@@ -1084906,14 +1084686,6 @@
   },
   {
    "tipo": "historico",
-   "a": "PF-9885f6ebff",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Revocaciones: Apoderado",
-   "fecha": "2026-06-23",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-118-30"
-  },
-  {
-   "tipo": "historico",
    "a": "PF-1da7ed6724",
    "b": "RENOVABLES SAMCA",
    "detalle": "Revocaciones: Apoderado",
@@ -1085015,6 +1084787,14 @@
    "detalle": "Ceses/Dimisiones: Adm. solidario",
    "fecha": "2026-12-17",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-240-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-7f42fe2ed6",
+   "b": "AMBER SOLAR POWER NUEVE",
+   "detalle": "Ceses/Dimisiones: Consejero",
+   "fecha": "2026-12-23",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28"
   },
   {
    "tipo": "historico",
@@ -1108897,6 +1108677,14 @@
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-132-28"
   },
   {
+   "tipo": "historico",
+   "a": "PF-ea03de458b",
+   "b": "DESARROLLOS SOLARES COLON 50 MW",
+   "detalle": "Ceses/Dimisiones: Adm. mancomunado",
+   "fecha": "2026-12-23",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28"
+  },
+  {
    "tipo": "persona",
    "a": "PF-ea03de458b",
    "b": "ACAMAR RENOVABLE",
@@ -1108919,14 +1108707,6 @@
    "detalle": "Apoderado mancomunado",
    "fecha": "2026-10-08",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-195-28"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-ea03de458b",
-   "b": "DESARROLLOS SOLARES COLON 50 MW",
-   "detalle": "Adm. mancomunado",
-   "fecha": "2025-05-09",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-87-28"
   },
   {
    "tipo": "persona",
@@ -1110367,6 +1110147,14 @@
    "detalle": "Revocaciones: Apoderado",
    "fecha": "2026-11-05",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-213-28"
+  },
+  {
+   "tipo": "historico",
+   "a": "PF-2ec65487c1",
+   "b": "DESARROLLOS SOLARES COLON 50 MW",
+   "detalle": "Ceses/Dimisiones: Adm. mancomunado",
+   "fecha": "2026-12-23",
+   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-28"
   },
   {
    "tipo": "historico",
@@ -1154561,14 +1154349,6 @@
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-30-28"
   },
   {
-   "tipo": "historico",
-   "a": "PF-07ffbd8cfc",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Revocaciones: Apoderado solidario",
-   "fecha": "2026-04-09",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-67-30"
-  },
-  {
    "tipo": "persona",
    "a": "PF-07ffbd8cfc",
    "b": "ENERGIAS EOLICAS DE CUENCA",
@@ -1154681,14 +1154461,6 @@
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-175-38"
   },
   {
-   "tipo": "historico",
-   "a": "PF-a113267e08",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Revocaciones: Apoderado",
-   "fecha": "2026-04-09",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-67-30"
-  },
-  {
    "tipo": "persona",
    "a": "PF-a113267e08",
    "b": "ENERGIAS EOLICAS DE CUENCA",
@@ -1154799,14 +1154571,6 @@
    "detalle": "Apoderado solidario",
    "fecha": "2024-09-11",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-175-38"
-  },
-  {
-   "tipo": "historico",
-   "a": "PF-9c2475a52e",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Revocaciones: Apoderado solidario",
-   "fecha": "2026-04-09",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-67-30"
   },
   {
    "tipo": "persona",
@@ -1160591,14 +1160355,6 @@
    "detalle": "Apoderado solidario",
    "fecha": "2026-02-26",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-39-38"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-554895b739",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Apoderado solidario",
-   "fecha": "2025-11-11",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-215-30"
   },
   {
    "tipo": "persona",
@@ -1176361,14 +1176117,6 @@
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-60-28"
   },
   {
-   "tipo": "persona",
-   "a": "PF-489575cf13",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Apoderado solidario",
-   "fecha": "2025-04-03",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-65-30"
-  },
-  {
    "tipo": "historico",
    "a": "PF-4b2573cd90",
    "b": "ASTENDONG",
@@ -1190361,14 +1190109,6 @@
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-149-28"
   },
   {
-   "tipo": "persona",
-   "a": "PF-950fd04779",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Apoderado mancomunado, Apoderado solidario",
-   "fecha": "2025-10-17",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-199-30"
-  },
-  {
    "tipo": "control",
    "a": "PXOG MUIRHILL LIMITED",
    "b": "TARBA ENERGIA",
@@ -1193571,14 +1193311,6 @@
   {
    "tipo": "persona",
    "a": "PF-06bae1bafa",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Apoderado solidario",
-   "fecha": "2025-11-11",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-215-30"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-06bae1bafa",
    "b": "FOTOVOLTAICA VARADERO",
    "detalle": "Apoderado solidario",
    "fecha": "2026-04-09",
@@ -1193799,14 +1193531,6 @@
    "detalle": "Apoderado solidario",
    "fecha": "2026-02-26",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-39-38"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-83f12c7ea8",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Apoderado solidario",
-   "fecha": "2025-11-11",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-215-30"
   },
   {
    "tipo": "persona",
@@ -1194031,14 +1193755,6 @@
    "detalle": "Apoderado solidario",
    "fecha": "2026-02-26",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-39-38"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-da0972d036",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Apoderado solidario",
-   "fecha": "2025-11-11",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-215-30"
   },
   {
    "tipo": "persona",
@@ -1199884,7 +1199600,7 @@
    "tipo": "persona",
    "a": "PF-e399940974",
    "b": "DESARROLLOS SOLARES COLON 50 MW",
-   "detalle": "Apoderado",
+   "detalle": "Adm. mancomunado, Apoderado",
    "fecha": "2026-05-18",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-92-28"
   },
@@ -1201130,38 +1200846,6 @@
   },
   {
    "tipo": "persona",
-   "a": "PF-85fd9acbfb",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Apo.Man.Soli",
-   "fecha": "2026-04-09",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-67-30"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-94838d84f1",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Apo.Man.Soli",
-   "fecha": "2026-04-09",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-67-30"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-41d1a2528f",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Apo.Man.Soli",
-   "fecha": "2026-04-09",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-67-30"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-d07bf86d40",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Apo.Man.Soli",
-   "fecha": "2026-04-09",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-67-30"
-  },
-  {
-   "tipo": "persona",
    "a": "PF-47272b80ea",
    "b": "CENTRAL SOLAR TERMOELECTRICA CACERES",
    "detalle": "Apoderado",
@@ -1201242,22 +1200926,6 @@
   },
   {
    "tipo": "persona",
-   "a": "PF-68a09284ce",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Apo.Man.Soli",
-   "fecha": "2026-04-09",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-67-30"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-5b54a649ee",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Apo.Man.Soli",
-   "fecha": "2026-04-09",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-67-30"
-  },
-  {
-   "tipo": "persona",
    "a": "PF-5b54a649ee",
    "b": "IBERDROLA RENOVABLES CASTILLA LA MANCHA",
    "detalle": "Apoderado mancomunado, Apoderado solidario",
@@ -1201267,26 +1200935,10 @@
   {
    "tipo": "persona",
    "a": "PF-aec4ba5d16",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Apoderado solidario",
-   "fecha": "2026-04-09",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-67-30"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-aec4ba5d16",
    "b": "IBERDROLA RENOVABLES CASTILLA LA MANCHA",
    "detalle": "Apoderado mancomunado",
    "fecha": "2026-04-29",
    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-81-45"
-  },
-  {
-   "tipo": "persona",
-   "a": "PF-a004f6308b",
-   "b": "ENERGYWORKS CARTAGENA",
-   "detalle": "Apoderado solidario",
-   "fecha": "2026-04-09",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-67-30"
   },
   {
    "tipo": "persona",
@@ -1230278,7 +1229930,7 @@
   {
    "tipo": "conjunta",
    "id": "GT-GENERA RENOVABLES",
-   "sociedades": 2
+   "sociedades": 3
   },
   {
    "tipo": "conjunta",
@@ -1239453,7 +1239105,7 @@
   {
    "tipo": "persona",
    "id": "PF-f721fcfdd1",
-   "sociedades": 728
+   "sociedades": 714
   },
   {
    "tipo": "sociedad",
@@ -1241058,7 +1240710,7 @@
   {
    "tipo": "persona",
    "id": "PF-7f42fe2ed6",
-   "sociedades": 51
+   "sociedades": 50
   },
   {
    "tipo": "persona",
@@ -1242158,7 +1241810,7 @@
   {
    "tipo": "persona",
    "id": "PF-278e535237",
-   "sociedades": 85
+   "sociedades": 100
   },
   {
    "tipo": "persona",
@@ -1242332,13 +1241984,13 @@
   },
   {
    "tipo": "domicilio",
-   "id": "Paseo de la Castellana 91, planta 11, 28046 Madrid",
-   "sociedades": 23
+   "id": "Paseo de la Castellana 259 D, planta 46, Torre Espacio, 28046 Madrid",
+   "sociedades": 16
   },
   {
    "tipo": "domicilio",
-   "id": "Paseo de la Castellana 259 D, planta 46, Torre Espacio, 28046 Madrid",
-   "sociedades": 16
+   "id": "Paseo de la Castellana 91, planta 11, 28046 Madrid",
+   "sociedades": 23
   },
   {
    "tipo": "domicilio",
@@ -1242357,13 +1242009,18 @@
   },
   {
    "tipo": "domicilio",
-   "id": "C/ Cardenal Marcelo Spínola 4, 1ºD 28016 Madrid",
-   "sociedades": 45
+   "id": "calle Cardenal Marcelo Spinola 42, planta 5, CP 28016 Madrid",
+   "sociedades": 14
   },
   {
    "tipo": "domicilio",
-   "id": "calle Cardenal Marcelo Spinola 42, planta 5, CP 28016 Madrid",
-   "sociedades": 14
+   "id": "C/ Cardenal Marcelo Spínola 4, 1ºD 28016 Madrid",
+   "sociedades": 46
+  },
+  {
+   "tipo": "domicilio",
+   "id": "Paseo Cristóbal Colón, n.º 20, 41001 – Sevilla",
+   "sociedades": 61
   },
   {
    "tipo": "domicilio",
@@ -1242377,8 +1242034,8 @@
   },
   {
    "tipo": "domicilio",
-   "id": "Paseo Cristóbal Colón, n.º 20, 41001 – Sevilla",
-   "sociedades": 61
+   "id": "AVDA DE LA CONSTITUCION 34 1 - IZQUIERDA, CP 41001 (SEVILLA)",
+   "sociedades": 14
   },
   {
    "tipo": "domicilio",
@@ -1242387,18 +1242044,13 @@
   },
   {
    "tipo": "domicilio",
-   "id": "AVDA DE LA CONSTITUCION 34 1 - IZQUIERDA, CP 41001 (SEVILLA)",
-   "sociedades": 14
+   "id": "Avda. Diego Martínez Barrio, n.º 4, planta 7, oficina 4B, edificio Viapol Center, 41013 (Sevilla) y NIF B-90475260",
+   "sociedades": 23
   },
   {
    "tipo": "domicilio",
    "id": "AVDA MANUEL SIUROT 59 1º D - CP 41013 (SEVILLA)",
    "sociedades": 25
-  },
-  {
-   "tipo": "domicilio",
-   "id": "Avda. Diego Martínez Barrio, n.º 4, planta 7, oficina 4B, edificio Viapol Center, 41013 (Sevilla) y NIF B-90475260",
-   "sociedades": 23
   },
   {
    "tipo": "domicilio",
@@ -1242417,13 +1242069,13 @@
   },
   {
    "tipo": "domicilio",
-   "id": "C/ DEL CURA, 7 02002 (ALBACETE)",
-   "sociedades": 22
+   "id": "c/ Teodoro Camino 17, CP 02002 Albacete",
+   "sociedades": 39
   },
   {
    "tipo": "domicilio",
-   "id": "c/ Teodoro Camino 17, CP 02002 Albacete",
-   "sociedades": 39
+   "id": "C/ DEL CURA, 7 02002 (ALBACETE)",
+   "sociedades": 22
   },
   {
    "tipo": "domicilio",
@@ -1242492,8 +1242144,13 @@
   },
   {
    "tipo": "domicilio",
-   "id": "C/ MARQUES DE VILLORES, 8 2º 02001 (ALBACETE)",
-   "sociedades": 24
+   "id": "C/ MUELLE, 10 entreplanta dere 02001 (ALBACETE)",
+   "sociedades": 15
+  },
+  {
+   "tipo": "domicilio",
+   "id": "C/ MARQUES DE MOLINS, 2 3º iz 02001 (ALBACETE)",
+   "sociedades": 17
   },
   {
    "tipo": "domicilio",
@@ -1242502,18 +1242159,13 @@
   },
   {
    "tipo": "domicilio",
-   "id": "C/ MUELLE, 10 entreplanta dere 02001 (ALBACETE)",
-   "sociedades": 15
+   "id": "C/ MARQUES DE VILLORES, 8 2º 02001 (ALBACETE)",
+   "sociedades": 24
   },
   {
    "tipo": "domicilio",
    "id": "PSAJE LODARES, 3 2º dere 02001 (ALBACETE)",
    "sociedades": 9
-  },
-  {
-   "tipo": "domicilio",
-   "id": "C/ MARQUES DE MOLINS, 2 3º iz 02001 (ALBACETE)",
-   "sociedades": 17
   },
   {
    "tipo": "domicilio",
